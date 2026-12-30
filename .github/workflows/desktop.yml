@@ -34,8 +34,15 @@ jobs:
         working-directory: Textra
       - run: dotnet run --project tests/Textra.App.HeadlessTests -c Release --no-build -- --start-screen
         working-directory: Textra
-      - if: runner.os == 'Windows'
+      - name: Install Typst for PDF tests and the Windows package
+        if: runner.os == 'Windows'
         working-directory: Textra
+        run: ./tools/get-typst.ps1
+      - name: Run engine tests
+        if: runner.os == 'Windows'
+        working-directory: Textra
+        env:
+          TEXTRA_TYPST: ${{ github.workspace }}/Textra/tools/bin/typst.exe
         run: dotnet test --project tests/Textra.Engine.Tests -c Release --no-build
       - if: github.event_name == 'push' && runner.os == 'Windows'
         working-directory: Textra
