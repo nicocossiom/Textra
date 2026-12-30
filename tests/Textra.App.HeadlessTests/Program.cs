@@ -28,6 +28,9 @@ void Check(bool ok, string description)
 {
     if (!ok) throw new InvalidOperationException(description);
 }
+Check(Ui.PlatformGesture("Ctrl+Shift+P") == (OperatingSystem.IsMacOS() ? "Cmd+Shift+P" : "Ctrl+Shift+P"), "Command palette shortcut");
+Check(Ui.PlatformGesture("Ctrl+Tab") == "Ctrl+Tab", "Keep system app switching separate");
+Check(Ui.Gesture(new KeyEventArgs { Key = Key.P, KeyModifiers = KeyModifiers.Meta | KeyModifiers.Shift }) == "Cmd+Shift+P", "Record Command shortcut");
 void Pump() => Dispatcher.UIThread.RunJobs();
 Pump();
 if (args is ["--upstream" or "--sdk", var fixtures])

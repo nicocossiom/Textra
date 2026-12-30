@@ -41,6 +41,13 @@ internal static class Screenshot
 
     public static void Save(Window window, string file)
     {
+        if (!OperatingSystem.IsWindows())
+        {
+            using var bitmap = new RenderTargetBitmap(PixelSize.FromSize(window.Bounds.Size, 1));
+            bitmap.Render(window);
+            bitmap.Save(file, PngBitmapEncoderOptions.Default);
+            return;
+        }
         var hwnd = window.TryGetPlatformHandle()!.Handle;
         GetWindowRect(hwnd, out var r);
         int width = r.Right - r.Left, height = r.Bottom - r.Top;

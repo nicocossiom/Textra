@@ -319,7 +319,7 @@ internal sealed partial class NativeVisualEditor
                 ReplaceRange("");
                 return true;
             }
-            if (e.KeyModifiers == KeyModifiers.Control && e.Key is Key.C or Key.X)
+            if (e.KeyModifiers == Ui.Primary && e.Key is Key.C or Key.X)
             {
                 var tsv = string.Join(_nl, _selectedCells.GroupBy(item => item.Cell!.Row)
                     .Select(row => string.Join('\t', row.Select(item => item.Model.Text))));
@@ -331,7 +331,7 @@ internal sealed partial class NativeVisualEditor
         }
         if (VimMode is not ("" or "insert")) return false;
         int i = _fields.IndexOf(f);
-        if (e.KeyModifiers == KeyModifiers.Control && e.Key == Key.A)
+        if (e.KeyModifiers == Ui.Primary && e.Key == Key.A)
         {
             if (f.Kind is "codeBlock" or "figure") { f.Box?.SelectAll(); return true; }
             _wholeDocument = true;
@@ -364,7 +364,7 @@ internal sealed partial class NativeVisualEditor
             return true;
         }
         if (_endSelection == null) return false;
-        if (e.KeyModifiers == KeyModifiers.Control && e.Key is Key.C or Key.X)
+        if (e.KeyModifiers == Ui.Primary && e.Key is Key.C or Key.X)
         {
             var (first, last) = OrderedRange();
             var value = string.Join(_nl, _fields.Skip(first.Field).Take(last.Field - first.Field + 1).Select(SelectedTextOf));

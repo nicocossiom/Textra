@@ -116,7 +116,7 @@ internal sealed record Assistant(string Id, string Name, string Program, string 
             folders.AddRange((path ?? "").Split(Path.PathSeparator, StringSplitOptions.RemoveEmptyEntries).Select(f => Environment.ExpandEnvironmentVariables(f.Trim())));
         folders.AddRange(more ?? []);
         foreach (var folder in folders.Distinct(StringComparer.OrdinalIgnoreCase))
-            foreach (var extension in new[] { ".exe", ".cmd", ".bat" })
+            foreach (var extension in OperatingSystem.IsWindows() ? new[] { ".exe", ".cmd", ".bat" } : new[] { "" })
             {
                 var file = Path.Combine(folder, name + extension);
                 if (File.Exists(file)) return file;
@@ -128,7 +128,7 @@ internal sealed record Assistant(string Id, string Name, string Program, string 
     private static async Task Run(string program, bool required, params string[] arguments)
     {
         // .cmd and .bat (npm and pnpm installs) go through cmd
-        var script = !program.EndsWith(".exe", StringComparison.OrdinalIgnoreCase);
+        var script = OperatingSystem.IsWindows() && !program.EndsWith(".exe", StringComparison.OrdinalIgnoreCase);
         var info = new ProcessStartInfo(script ? "cmd.exe" : program)
         {
             UseShellExecute = false, CreateNoWindow = true, RedirectStandardOutput = true, RedirectStandardError = true, RedirectStandardInput = true,

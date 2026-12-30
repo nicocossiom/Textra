@@ -1400,12 +1400,14 @@ internal sealed partial class NativeVisualEditor : ScrollViewer
         }
         if (NativeMermaid.IsCompleting(box) && e.Key is Key.Tab or Key.Enter or Key.Escape or Key.Up or Key.Down) return;
         if (e.Key == Key.Tab) { Tab(field, e.KeyModifiers.HasFlag(KeyModifiers.Shift)); e.Handled = true; return; }
-        if (e.Key == Key.V && e.KeyModifiers == KeyModifiers.Control && VimMode is "" or "insert") { Paste(field); e.Handled = true; return; }
+        if (e.Key == Key.V && e.KeyModifiers == Ui.Primary && VimMode is "" or "insert") { Paste(field); e.Handled = true; return; }
         if (VimKey(e)) { e.Handled = true; return; }
         if (e.Key is Key.Left or Key.Right or Key.Home or Key.End or Key.Up or Key.Down) field.Model.Pending = null;
         if (e.Key is not (Key.Up or Key.Down)) _tableGoalCol = null;
         int start = Math.Min(box.SelectionStart, box.SelectionEnd), end = Math.Max(box.SelectionStart, box.SelectionEnd);
-        if (e.KeyModifiers == KeyModifiers.Control && e.Key is Key.B or Key.I or Key.Z or Key.Y)
+        if (e.KeyModifiers == (KeyModifiers.Meta | KeyModifiers.Shift) && e.Key == Key.Z && OperatingSystem.IsMacOS())
+            Format("redo");
+        else if (e.KeyModifiers == Ui.Primary && e.Key is Key.B or Key.I or Key.Z or Key.Y)
             Format(e.Key switch { Key.B => "bold", Key.I => "italic", Key.Z => "undo", _ => "redo" });
         else if (e.Key == Key.Enter && field.Kind == "cell") Edit(index + 1);
         else if (e.KeyModifiers != KeyModifiers.None) return;

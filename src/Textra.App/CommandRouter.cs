@@ -13,10 +13,13 @@ internal sealed class CommandRouter
     }
     public Command? Find(string id) => _byId.GetValueOrDefault(id);
 
+    internal static string GestureOf(Command command, Settings settings) =>
+        settings.Shortcuts.GetValueOrDefault(command.Id, Ui.PlatformGesture(command.Gesture));
+
     public Command? Shortcut(string gesture, Settings settings)
     {
         foreach (var command in _byId.Values)
-            if (settings.Shortcuts.GetValueOrDefault(command.Id, command.Gesture) == gesture) return command;
+            if (GestureOf(command, settings) == gesture) return command;
         return null;
     }
 

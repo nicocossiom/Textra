@@ -21,7 +21,7 @@ internal sealed class WindowCommands(MainWindow shell)
 
     internal IReadOnlyList<Command> Commands => Router.All;
 
-    internal string GestureOf(Command o) => shell.CurrentSettings.Shortcuts.GetValueOrDefault(o.Id, o.Gesture);
+    internal string GestureOf(Command o) => CommandRouter.GestureOf(o, shell.CurrentSettings);
     internal string GestureOf(string id) => Router.Find(id) is { } o ? GestureOf(o) : "";
 
     internal string Help(string id)

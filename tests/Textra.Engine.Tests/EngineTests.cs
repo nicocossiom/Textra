@@ -307,6 +307,8 @@ public sealed class FusionTests
             Directory.CreateDirectory(root);
             await Git.Execute(root, "init", "-q", "--bare", "-b", "main", server);
             await Git.Execute(root, "clone", "-q", server, a);
+            await Git.Execute(a, "config", "user.name", "Prueba");
+            await Git.Execute(a, "config", "user.email", "prueba@example.invalid");
             File.WriteAllText(Path.Combine(a, "tema.md"), "# Tema\n\nPrimer párrafo.\n\nSegundo párrafo.\n\nTercero.\n");
             await G(a, "add", "-A");
             await G(a, "commit", "-qm", "base");
@@ -340,8 +342,6 @@ public sealed class FusionTests
             Assert.Equal(("# Tema", "Segundo párrafo."), Fusion.Context(chunks, 0));
             var final = Fusion.Join(chunks, [Choice.Mine]);
             await git.Resolve("tema.md", final);
-            await Git.Execute(a, "config", "user.name", "Prueba");
-            await Git.Execute(a, "config", "user.email", "prueba@example.invalid");
             var remoteBefore = await Git.Execute(server, "rev-parse", "main");
             await git.FinishMerge();
             Assert.Equal(remoteBefore, await Git.Execute(server, "rev-parse", "main"));
@@ -367,6 +367,8 @@ public sealed class FusionTests
             Directory.CreateDirectory(root);
             await Git.Execute(root, "init", "-q", "--bare", "-b", "main", server);
             await Git.Execute(root, "clone", "-q", server, a);
+            await Git.Execute(a, "config", "user.name", "Prueba");
+            await Git.Execute(a, "config", "user.email", "prueba@example.invalid");
             File.WriteAllText(Path.Combine(a, "tema.md"), "# Tema\n\nTexto.\n");
             await G(a, "add", "-A");
             await G(a, "commit", "-qm", "base");

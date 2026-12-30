@@ -91,12 +91,12 @@ public partial class MainWindow : Window
     // Synthetic drags must never take or release the desktop's Win32 mouse capture.
     internal void CaptureMouse(nint handle)
     {
-        if (Automation == null) SetCapture(handle);
+        if (OperatingSystem.IsWindows() && Automation == null) SetCapture(handle);
     }
 
     internal void ReleaseMouse()
     {
-        if (Automation == null) ReleaseCapture();
+        if (OperatingSystem.IsWindows() && Automation == null) ReleaseCapture();
     }
 
     internal const string Shared = TopicDocument.Shared;

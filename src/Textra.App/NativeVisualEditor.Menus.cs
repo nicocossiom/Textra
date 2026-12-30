@@ -536,7 +536,7 @@ internal sealed partial class NativeVisualEditor
     {
         if (e.Source is not Visual v || v.FindAncestorOfType<VisualField>(true) is not { } box) return;
         if (box.Model.At(box.CaretIndex).Token is { Marker: >= 0 } token) EditCondition(token.Marker);
-        else if (e.KeyModifiers.HasFlag(KeyModifiers.Control) && box.Model.At(box.CaretIndex).Link is { } target)
+        else if (e.KeyModifiers.HasFlag(Ui.Primary) && box.Model.At(box.CaretIndex).Link is { } target)
             Open?.Invoke(target);
     }
 

@@ -419,7 +419,7 @@ internal sealed partial class GitWorkspace
         commit.Click += (_, _) => _ = shell.Try(() => Commit(false, false));
         box.KeyDown += (_, e) =>
         {
-            if (e.Key == Key.Enter && e.KeyModifiers.HasFlag(KeyModifiers.Control)) { e.Handled = true; _ = shell.Try(() => Commit(false, false)); }
+            if (e.Key == Key.Enter && e.KeyModifiers.HasFlag(Ui.Primary)) { e.Handled = true; _ = shell.Try(() => Commit(false, false)); }
         };
         Button? more = null;
         more = Ui.Button("More", L.T("Work_MoreCommit"), () =>
@@ -616,7 +616,7 @@ internal sealed partial class GitWorkspace
 
         internal void Select(int index, KeyModifiers modifiers)
         {
-            bool control = modifiers.HasFlag(KeyModifiers.Control);
+            bool control = modifiers.HasFlag(Ui.Primary);
             bool range = modifiers.HasFlag(KeyModifiers.Shift) && _anchor >= 0;
             for (int i = 0; i < _rows.Count; i++)
             {
@@ -638,7 +638,7 @@ internal sealed partial class GitWorkspace
                 if (point.IsRightButtonPressed && button.Classes.Contains("picked")) return;
                 if (!point.IsLeftButtonPressed && !point.IsRightButtonPressed) return;
                 Select(index, e.KeyModifiers);
-                if (point.IsLeftButtonPressed && (e.KeyModifiers & (KeyModifiers.Control | KeyModifiers.Shift)) != 0)
+                if (point.IsLeftButtonPressed && (e.KeyModifiers & (Ui.Primary | KeyModifiers.Shift)) != 0)
                 {
                     button.Focus();
                     e.Handled = true;
