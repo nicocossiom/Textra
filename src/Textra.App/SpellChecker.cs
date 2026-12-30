@@ -51,6 +51,7 @@ public sealed class WindowsSpellChecker : ISpellCheck
 
     private ISpellChecker? SpellChecker()
     {
+        if (!OperatingSystem.IsWindows()) return null;
         _perThread ??= [];
         if (_perThread.TryGetValue(_language, out var c)) return c;
         try
@@ -72,7 +73,7 @@ public sealed class WindowsSpellChecker : ISpellCheck
 
     public IEnumerable<(int Start, int Length)> Errors(string text)
     {
-        if (text.Length == 0) return [];
+        if (!OperatingSystem.IsWindows() || text.Length == 0) return [];
         if (Checked.TryGetValue((_language, text), out var known)) return known;
         var c = SpellChecker();
         if (c == null) return [];
@@ -99,12 +100,14 @@ public sealed class WindowsSpellChecker : ISpellCheck
 
     public IReadOnlyList<string> Suggestions(string word)
     {
+        if (!OperatingSystem.IsWindows()) return [];
         if (Suggested.TryGetValue((_language, word), out var cached)) return cached;
         var result = Fetch(word);
         if (Suggested.Count >= MaxSuggestedEntries) Suggested.Clear();
         return Suggested[(_language, word)] = result.Count == 0 ? [] : [.. result];
     }
 
+    [System.Runtime.Versioning.SupportedOSPlatform("windows")]
     private List<string> Fetch(string word)
     {
         var c = SpellChecker();

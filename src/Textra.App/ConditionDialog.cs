@@ -226,7 +226,7 @@ public static partial class ConditionDialog
         // Enter in the box adds a condition; Ctrl+Enter accepts
         v.KeyDown += (_, e) =>
         {
-            if (e.Key == Avalonia.Input.Key.Enter && e.KeyModifiers.HasFlag(Avalonia.Input.KeyModifiers.Control)) ok.RaiseEvent(new Avalonia.Interactivity.RoutedEventArgs(Button.ClickEvent));
+            if (e.Key == Avalonia.Input.Key.Enter && e.KeyModifiers.HasFlag(Ui.Primary)) ok.RaiseEvent(new Avalonia.Interactivity.RoutedEventArgs(Button.ClickEvent));
         };
         v.Opened += (_, _) => tokens.FocusInput();
         await v.ShowDialog(owner);

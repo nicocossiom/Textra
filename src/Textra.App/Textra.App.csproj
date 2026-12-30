@@ -2,7 +2,7 @@
 
   <PropertyGroup>
     <OutputType>WinExe</OutputType>
-    <TargetFramework>net10.0-windows10.0.19041.0</TargetFramework>
+    <TargetFramework>net10.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <AssemblyName>Textra.Desktop</AssemblyName>
@@ -59,7 +59,7 @@
     <!-- the textra plugin for Claude Code and Codex: a marketplace the app installs from, in plugin\ -->
     <None Include="..\..\plugin\**" LinkBase="plugin" CopyToOutputDirectory="PreserveNewest" />
     <!-- typst.exe ships next to the app (tools/get-typst.ps1). -->
-    <None Include="..\..\tools\bin\typst.exe" Link="typst.exe" CopyToOutputDirectory="PreserveNewest" Condition="Exists('..\..\tools\bin\typst.exe')" />
+    <None Include="..\..\tools\bin\typst.exe" Link="typst.exe" CopyToOutputDirectory="PreserveNewest" Condition="('$(RuntimeIdentifier)' == '' Or $(RuntimeIdentifier.StartsWith('win-'))) And Exists('..\..\tools\bin\typst.exe')" />
   </ItemGroup>
 
   <ItemGroup>

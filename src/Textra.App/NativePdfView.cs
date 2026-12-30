@@ -152,7 +152,7 @@ internal sealed class NativePdfView : Control, IPdfView, IDisposable
         _scroll.ScrollChanged += (_, _) => UpdatePages();
         _scroll.AddHandler(PointerWheelChangedEvent, (_, e) =>
         {
-            if (!e.KeyModifiers.HasFlag(KeyModifiers.Control)) return;
+            if (!e.KeyModifiers.HasFlag(Ui.Primary)) return;
             Resize(_zoom * Math.Pow(1.1, e.Delta.Y), e.GetPosition(_scroll).Y);
             e.Handled = true;
         }, Avalonia.Interactivity.RoutingStrategies.Tunnel);
@@ -174,7 +174,7 @@ internal sealed class NativePdfView : Control, IPdfView, IDisposable
         PointerReleased += (_, e) => e.Pointer.Capture(null);
         _scroll.KeyDown += async (_, e) =>
         {
-            if (e.Key == Key.C && e.KeyModifiers.HasFlag(KeyModifiers.Control) && _selection is { } s &&
+            if (e.Key == Key.C && e.KeyModifiers.HasFlag(Ui.Primary) && _selection is { } s &&
                 _pages.TryGetValue(s.Page, out var p) && TopLevel.GetTopLevel(this)?.Clipboard is { } clipboard)
             {
                 e.Handled = true;

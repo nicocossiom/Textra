@@ -312,7 +312,7 @@ public sealed class VersionBox : StackPanel
 
     public bool IsValid => Text.Length == 0 || Valid.IsMatch(Text);
 
-    public new void Focus() => _box.Focus();
+    public void Focus() => _box.Focus();
 
     /// <summary>The next version raising part <paramref name="part"/> (0 major, 1 minor), with the same number of parts.</summary>
     public static string Next(string version, int part)

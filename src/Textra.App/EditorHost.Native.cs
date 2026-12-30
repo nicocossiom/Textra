@@ -127,7 +127,7 @@ internal sealed partial class EditorHost
         string ShortcutOf(string id) => shortcuts?.FirstOrDefault(pair => pair.Value == id).Key ?? "";
         string Tip(string title, string? shortcut = null)
         {
-            var g = shortcut == null ? "" : shortcut.Contains('.') ? ShortcutOf(shortcut) : shortcut;
+            var g = shortcut == null ? "" : shortcut.Contains('.') ? ShortcutOf(shortcut) : Ui.PlatformGesture(shortcut);
             return g.Length > 0 ? $"{title} ({g})" : title;
         }
         var blockChoices = BlockChoiceIds.Select(id => new[] { id, L.Native($"slash.{id}.label") }).ToArray();
@@ -143,7 +143,7 @@ internal sealed partial class EditorHost
         {
             Entry("block", L.Native("tb.blockType"), choices: blockChoices),
             Entry("undo", L.Native("tb.undo"), "Ctrl+Z"),
-            Entry("redo", L.Native("tb.redo"), "Ctrl+Y"),
+            Entry("redo", L.Native("tb.redo"), OperatingSystem.IsMacOS() ? "Cmd+Shift+Z" : "Ctrl+Y"),
             Entry("bold", L.Native("tb.bold"), "Ctrl+B"),
             Entry("italic", L.Native("tb.italic"), "Ctrl+I"),
             Entry("link", L.Native("slash.link.label"), "insert.link"),
@@ -171,7 +171,7 @@ internal sealed partial class EditorHost
             type = "tools",
             items,
             visual = ToolbarIcons["visual"],
-            visualTitle = L.Native("tb.backToVisual") + " (Ctrl+E)"
+            visualTitle = Tip(L.Native("tb.backToVisual"), "Ctrl+E")
         });
     }
 

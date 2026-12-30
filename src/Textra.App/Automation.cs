@@ -107,7 +107,8 @@ public sealed class EditorService(MainWindow window) : IEditorService
         var rest = key;
         while (true)
         {
-            if (rest.StartsWith("Ctrl+", StringComparison.Ordinal)) { modifiers |= KeyModifiers.Control; rest = rest[5..]; }
+            if (rest.StartsWith("Cmd+", StringComparison.Ordinal)) { modifiers |= KeyModifiers.Meta; rest = rest[4..]; }
+            else if (rest.StartsWith("Ctrl+", StringComparison.Ordinal)) { modifiers |= KeyModifiers.Control; rest = rest[5..]; }
             else if (rest.StartsWith("Alt+", StringComparison.Ordinal)) { modifiers |= KeyModifiers.Alt; rest = rest[4..]; }
             else if (rest.StartsWith("Shift+", StringComparison.Ordinal)) { modifiers |= KeyModifiers.Shift; rest = rest[6..]; }
             else break;

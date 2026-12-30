@@ -1,0 +1,82 @@
+name: Desktop
+on:
+  pull_request:
+    branches: [develop, main]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: Textra
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: nicocossiom/tessera
+          ref: 12327d47c82f0fc396167a3588fd49da59e5a588
+          path: tessera
+          persist-credentials: false
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 10.0.x
+      - run: dotnet build Textra.slnx -c Release
+        working-directory: Textra
+      - run: dotnet run --project tests/Textra.App.HeadlessTests -c Release --no-build -- --start-screen
+        working-directory: Textra
+      - if: runner.os == 'Windows'
+        working-directory: Textra
+        run: dotnet test --project tests/Textra.Engine.Tests -c Release --no-build
+      - if: github.event_name == 'push' && runner.os == 'Windows'
+        working-directory: Textra
+        run: |
+          dotnet publish src/Textra.App -c Release -r win-x64 --self-contained -p:DebugType=None -o publish/win-x64
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          Compress-Archive publish/win-x64/* publish/Textra-win-x64.zip
+      - if: github.event_name == 'push' && runner.os == 'Linux'
+        working-directory: Textra
+        run: python3 tools/package-desktop.py linux-x64
+      - if: github.event_name == 'push' && runner.os == 'macOS'
+        working-directory: Textra
+        run: python3 tools/package-desktop.py osx-arm64 osx-x64
+      - if: github.event_name == 'push'
+        uses: actions/upload-artifact@v4
+        with:
+          name: desktop-${{ runner.os }}
+          path: Textra/publish/Textra-*
+          if-no-files-found: error
+
+  gate:
+    name: Desktop build
+    runs-on: ubuntu-latest
+    needs: build
+    if: always()
+    steps:
+      - run: test "${{ needs.build.result }}" = success
+
+  release:
+    needs: gate
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: desktop-*
+          merge-multiple: true
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "desktop-${GITHUB_RUN_NUMBER}" Textra-* \
+            --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --generate-notes

@@ -9,11 +9,8 @@ internal static class Program
     public static int Main(string[] args)
     {
         // install, update and uninstall with Velopack: handles its commands and exits; otherwise it does nothing
-        Velopack.VelopackApp.Build()
-            .OnAfterInstallFastCallback(_ => CommandLinePath.Add())
-            .OnBeforeUninstallFastCallback(_ => CommandLinePath.Remove())
-            .Run();
-        try { if (CommandLinePath.Installed) CommandLinePath.Add(); } catch (Exception e) when (e is UnauthorizedAccessException or IOException or System.Security.SecurityException) { }
+        if (OperatingSystem.IsWindows()) StartWindowsUpdater();
+        else Velopack.VelopackApp.Build().Run();
         L.Init();
         // an error nothing caught closes the app: it is written to app.log first, to know why
         AppDomain.CurrentDomain.UnhandledException += (_, e) => MainWindow.Register($"closed by an error: {e.ExceptionObject}");
@@ -30,6 +27,17 @@ internal static class Program
             MainWindow.Register($"closed by an error: {e}");
             throw;
         }
+    }
+
+    [System.Runtime.Versioning.SupportedOSPlatform("windows")]
+    private static void StartWindowsUpdater()
+    {
+        Velopack.VelopackApp.Build()
+            .OnAfterInstallFastCallback(_ => CommandLinePath.Add())
+            .OnBeforeUninstallFastCallback(_ => CommandLinePath.Remove())
+            .Run();
+        try { if (CommandLinePath.Installed) CommandLinePath.Add(); }
+        catch (Exception e) when (e is UnauthorizedAccessException or IOException or System.Security.SecurityException) { }
     }
 
     public static AppBuilder BuildAvaloniaApp()

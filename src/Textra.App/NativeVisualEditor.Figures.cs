@@ -435,9 +435,10 @@ internal sealed partial class NativeVisualEditor
                 {
                     if (e.Key == Key.Escape) FinishResize(false);
                 }
-                else if (e.KeyModifiers == KeyModifiers.Control && e.Key is Key.C or Key.X) CopyBlock(_slots.IndexOf(field.Slot), e.Key == Key.X);
-                else if (e.KeyModifiers == KeyModifiers.Control && e.Key == Key.V) Paste(field, _slots.IndexOf(field.Slot)+1);
-                else if (e.KeyModifiers == KeyModifiers.Control && e.Key is Key.Z or Key.Y) History(e.Key == Key.Z);
+                else if (e.KeyModifiers == Ui.Primary && e.Key is Key.C or Key.X) CopyBlock(_slots.IndexOf(field.Slot), e.Key == Key.X);
+                else if (e.KeyModifiers == Ui.Primary && e.Key == Key.V) Paste(field, _slots.IndexOf(field.Slot)+1);
+                else if (OperatingSystem.IsMacOS() && e.KeyModifiers == (KeyModifiers.Meta | KeyModifiers.Shift) && e.Key == Key.Z) History(false);
+                else if (e.KeyModifiers == Ui.Primary && e.Key is Key.Z or Key.Y) History(e.Key == Key.Z);
                 else if (e.KeyModifiers != KeyModifiers.None) return;
                 else if (e.Key == Key.F2) EditCaption();
                 else if (e.Key == Key.Space) field.Zoom?.Invoke();

@@ -190,10 +190,11 @@ internal sealed class SettingsDialog(MainWindow shell)
     /// </summary>
     private static string CliProgram()
     {
-        var beside = Path.Combine(AppContext.BaseDirectory, "textra.exe");
+        var executable = OperatingSystem.IsWindows() ? "textra.exe" : "textra";
+        var beside = Path.Combine(AppContext.BaseDirectory, executable);
         if (File.Exists(beside)) return $"\"{beside}\"";
         foreach (var folder in (Environment.GetEnvironmentVariable("PATH") ?? "").Split(Path.PathSeparator, StringSplitOptions.RemoveEmptyEntries))
-            if (File.Exists(Path.Combine(folder.Trim(), "textra.exe"))) return "textra";
+            if (File.Exists(Path.Combine(folder.Trim(), executable))) return "textra";
         for (var d = new DirectoryInfo(AppContext.BaseDirectory); d != null; d = d.Parent)
         {
             var project = Path.Combine(d.FullName, "src", "Textra.Cli", "Textra.Cli.csproj");

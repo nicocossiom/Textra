@@ -71,7 +71,7 @@ internal sealed partial class EditorGroups
         if (list.Count < 2) return;
         var chosen = step > 0 ? 1 : list.Count - 1;
         // quick press: Ctrl is already released, go back to the previous one without showing the window
-        if (!CtrlPressed && !KeepTabSwitcher)
+        if (OperatingSystem.IsWindows() && !CtrlPressed && !KeepTabSwitcher)
         {
             await ChooseEntry(list[chosen]);
             return;
@@ -185,7 +185,7 @@ internal sealed partial class EditorGroups
         _tabSwitcherState = () => string.Join('|', list.Select((a, k) => k == chosen ? a.RelativePath + "*" : a.RelativePath));
         try
         {
-            clock.Start();
+            if (OperatingSystem.IsWindows()) clock.Start();
             await v.Show(root);
         }
         finally

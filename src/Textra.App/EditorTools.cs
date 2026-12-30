@@ -425,7 +425,14 @@ internal sealed partial class EditorTools(MainWindow shell)
             r = await Task.Run(() => HelpAndManual.Export(project.Load(name), target));
         shell.Report(L.F("Hm_Exported", Path.GetFileName(r.Output)));
         if (await Dialogs.Confirm(shell, L.T("Command_ExportHm"), HmSummary(r), L.T("Hm_ShowFolder"), L.T("Common_Close")))
-            System.Diagnostics.Process.Start(new System.Diagnostics.ProcessStartInfo("explorer.exe", $"/select,\"{r.Output}\"") { UseShellExecute = true });
+        {
+            var reveal = OperatingSystem.IsWindows()
+                ? new System.Diagnostics.ProcessStartInfo("explorer.exe", $"/select,\"{r.Output}\"")
+                : OperatingSystem.IsMacOS()
+                    ? new System.Diagnostics.ProcessStartInfo("open") { ArgumentList = { "-R", r.Output } }
+                    : new System.Diagnostics.ProcessStartInfo("xdg-open") { ArgumentList = { Path.GetDirectoryName(r.Output)! } };
+            System.Diagnostics.Process.Start(reveal);
+        }
     }
 
     /// <summary>An anchor at the cursor: links to «topic.md#name» lead there.</summary>

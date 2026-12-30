@@ -81,6 +81,7 @@ internal sealed partial class EditorGroups
     /// </summary>
     private void PrepareMove(GroupWindow v)
     {
+        if (!OperatingSystem.IsWindows()) return;
         var g = v.Group;
         var start = default(PixelPoint);
         var moving = false;

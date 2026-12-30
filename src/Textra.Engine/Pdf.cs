@@ -455,7 +455,7 @@ public sealed class Typst
     /// <summary>typst.exe: given by TEXTRA_TYPST, next to the app or on the PATH.</summary>
     public static string Executable()
     {
-        var candidates = new[] { Environment.GetEnvironmentVariable("TEXTRA_TYPST"), Path.Combine(AppContext.BaseDirectory, "typst.exe") };
+        var candidates = new[] { Environment.GetEnvironmentVariable("TEXTRA_TYPST"), Path.Combine(AppContext.BaseDirectory, OperatingSystem.IsWindows() ? "typst.exe" : "typst") };
         return candidates.FirstOrDefault(c => c != null && File.Exists(c)) ?? "typst";
     }
 

@@ -9,6 +9,13 @@ namespace Textra.App;
 /// <summary>Common pieces: icons by name, icon buttons, menus and keys.</summary>
 public static class Ui
 {
+    internal static KeyModifiers Primary => OperatingSystem.IsMacOS() ? KeyModifiers.Meta : KeyModifiers.Control;
+
+    // Keep Control for tab switching. Command+Tab belongs to macOS.
+    internal static string PlatformGesture(string gesture) =>
+        OperatingSystem.IsMacOS() && gesture is not ("Ctrl+Tab" or "Ctrl+Shift+Tab")
+            ? gesture.Replace("Ctrl+", "Cmd+") : gesture;
+
     public static Geometry Icon(string name) =>
         Application.Current!.TryGetResource("Mdi." + name, null, out var g) && g is Geometry geometry
             ? geometry
@@ -83,7 +90,7 @@ public static class Ui
         if (icon != null) m.Icon = Render(icon);
         if (!string.IsNullOrEmpty(gesture))
         {
-            try { m.InputGesture = KeyGesture.Parse(gesture.Replace(",", "OemComma")); }
+            try { m.InputGesture = KeyGesture.Parse(gesture.Replace("Cmd+", "Meta+").Replace(",", "OemComma")); }
             catch (ArgumentException) { }
         }
         m.Click += (_, _) => action();
@@ -109,7 +116,7 @@ public static class Ui
             _ => e.Key.ToString(),
         };
         var m = e.KeyModifiers;
-        return (m.HasFlag(KeyModifiers.Control) ? "Ctrl+" : "") + (m.HasFlag(KeyModifiers.Alt) ? "Alt+" : "")
+        return (m.HasFlag(KeyModifiers.Meta) ? "Cmd+" : "") + (m.HasFlag(KeyModifiers.Control) ? "Ctrl+" : "") + (m.HasFlag(KeyModifiers.Alt) ? "Alt+" : "")
             + (m.HasFlag(KeyModifiers.Shift) ? "Shift+" : "") + pressedKey;
     }
 }
