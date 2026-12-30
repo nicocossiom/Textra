@@ -1,0 +1,69 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows10.0.19041.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>Textra.Desktop</AssemblyName>
+    <RootNamespace>Textra.App</RootNamespace>
+    <Product>Textra</Product>
+    <Version>0.1.0</Version>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>Assets\dove.ico</ApplicationIcon>
+    <AvaloniaUseCompiledBindingsByDefault>false</AvaloniaUseCompiledBindingsByDefault>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AngleSharp" Version="1.11.4" />
+    <PackageReference Include="Avalonia" Version="12.1.6" />
+    <PackageReference Include="Avalonia.Controls.ColorPicker" Version="12.1.6" />
+    <PackageReference Include="Avalonia.Controls.WebView" Version="12.1.2" />
+    <PackageReference Include="Avalonia.AvaloniaEdit" Version="12.0.0" />
+    <PackageReference Include="AvaloniaEdit.TextMate" Version="12.0.0" />
+    <PackageReference Include="DiffPlex" Version="1.9.0" />
+    <PackageReference Include="PdfPig" Version="0.1.11" />
+    <PackageReference Include="Svg.Skia" Version="3.2.1" />
+    <PackageReference Include="TextMateSharp" Version="2.0.3" />
+    <PackageReference Include="TextMateSharp.Grammars" Version="2.0.3" />
+    <PackageReference Include="Avalonia.Desktop" Version="12.1.6" />
+    <PackageReference Include="Avalonia.Fonts.Inter" Version="12.1.6" />
+    <PackageReference Include="Avalonia.Themes.Fluent" Version="12.1.6" />
+    <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.2" />
+    <PackageReference Include="System.Security.Cryptography.ProtectedData" Version="10.0.0" />
+    <PackageReference Include="Velopack" Version="1.2.161" />
+  </ItemGroup>
+
+  <!-- where updates come from: this project's editor/v* releases (optional publisher configuration) -->
+  <ItemGroup>
+    <AssemblyMetadata Include="UpdatesGitLab" Condition="'$(UpdatesGitLab)' != ''" Value="$(UpdatesGitLab)" />
+  </ItemGroup>
+
+  <!-- Public OAuth registrations. Build properties and per-host settings can override these IDs. -->
+  <PropertyGroup>
+    <GitHubClientId Condition="'$(GitHubClientId)' == ''">Ov23li3kGF2Tjg2H2bqX</GitHubClientId>
+    <GitLabClientId Condition="'$(GitLabClientId)' == ''">618a1b3abe50ccc5e8ffe34c7c68d357b5b67151597dde398f6551b8ca9eecb5</GitLabClientId>
+  </PropertyGroup>
+  <ItemGroup>
+    <AssemblyMetadata Include="GitHubOAuth" Value="$(GitHubClientId)" Condition="'$(GitHubClientId)' != ''" />
+    <AssemblyMetadata Include="GitLabOAuth.gitlab.com" Value="$(GitLabClientId)" Condition="'$(GitLabClientId)' != ''" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="Textra.App.HeadlessTests" />
+    <ProjectReference Include="..\Textra.Engine\Textra.Engine.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <AvaloniaResource Include="Assets\**" />
+    <!-- the textra plugin for Claude Code and Codex: a marketplace the app installs from, in plugin\ -->
+    <None Include="..\..\plugin\**" LinkBase="plugin" CopyToOutputDirectory="PreserveNewest" />
+    <!-- typst.exe ships next to the app (tools/get-typst.ps1). -->
+    <None Include="..\..\tools\bin\typst.exe" Link="typst.exe" CopyToOutputDirectory="PreserveNewest" Condition="Exists('..\..\tools\bin\typst.exe')" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="$(TesseraRoot)/src/Tessera.Editor/Tessera.Editor.csproj" />
+  </ItemGroup>
+
+</Project>

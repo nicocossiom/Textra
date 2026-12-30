@@ -1,0 +1,1567 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="About_Components" xml:space="preserve"><value>Components: {0}.</value></data>
+  <data name="About_Copyright" xml:space="preserve"><value>Textra · {0}</value></data>
+  <data name="About_Title" xml:space="preserve"><value>About</value></data>
+  <data name="About_Version" xml:space="preserve"><value>Version {0}</value></data>
+  <data name="Ago_Days" xml:space="preserve"><value>{0} days ago</value></data>
+  <data name="Ago_Hours" xml:space="preserve"><value>{0} h ago</value></data>
+  <data name="Ago_JustNow" xml:space="preserve"><value>just now</value></data>
+  <data name="Ago_Minutes" xml:space="preserve"><value>{0} min ago</value></data>
+  <data name="Ago_Yesterday" xml:space="preserve"><value>yesterday</value></data>
+  <data name="Ai_Assistant" xml:space="preserve"><value>Assistant</value></data>
+  <data name="Ai_ConnectedSince" xml:space="preserve"><value>connected {0}</value></data>
+  <data name="Ai_GetAssistant" xml:space="preserve"><value>Install {0}</value></data>
+  <data name="Ai_Installed" xml:space="preserve"><value>textra plugin installed in {0}.</value></data>
+  <data name="Ai_Installing" xml:space="preserve"><value>Installing the plugin…</value></data>
+  <data name="Ai_InstallPlugin" xml:space="preserve"><value>Install the plugin</value></data>
+  <data name="Ai_LastCall" xml:space="preserve"><value>{0} {1}</value></data>
+  <data name="Ai_NoCommandLine" xml:space="preserve"><value>The textra command is not on the PATH, so the plugin cannot start its server. The installed app adds it; after installing it, restart the assistant.</value></data>
+  <data name="Ai_NoProject" xml:space="preserve"><value>no project</value></data>
+  <data name="Ai_NotInstalled" xml:space="preserve"><value>{0} is not installed on this computer.</value></data>
+  <data name="Ai_PluginHelp" xml:space="preserve"><value>With the textra plugin, Claude Code and Codex can read and write topics, check the manual and build the help and the PDF. It works in the project folder the assistant is opened in.</value></data>
+  <data name="Ai_PluginInstalled" xml:space="preserve"><value>The textra plugin is installed</value></data>
+  <data name="Ai_PluginInstalledVersion" xml:space="preserve"><value>The textra plugin is installed (version {0})</value></data>
+  <data name="Ai_PluginMissing" xml:space="preserve"><value>The textra plugin is not installed</value></data>
+  <data name="Ai_PluginOutdated" xml:space="preserve"><value>Version {0} is installed; this app brings {1}</value></data>
+  <data name="Ai_RemovePlugin" xml:space="preserve"><value>Uninstall</value></data>
+  <data name="Ai_Removing" xml:space="preserve"><value>Uninstalling the plugin…</value></data>
+  <data name="Ai_RestartAssistant" xml:space="preserve"><value>Assistant sessions opened before installing it pick it up when restarted.</value></data>
+  <data name="Ai_StatusMany" xml:space="preserve"><value>{0} assistants</value></data>
+  <data name="Ai_StatusOther" xml:space="preserve"><value>{0} in other projects</value></data>
+  <data name="Ai_StatusTitle" xml:space="preserve"><value>Assistants connected through the textra plugin:</value></data>
+  <data name="Ai_ToolBuild" xml:space="preserve"><value>built the help and the PDF</value></data>
+  <data name="Ai_ToolCheck" xml:space="preserve"><value>checked the manual</value></data>
+  <data name="Ai_ToolList" xml:space="preserve"><value>looked at the contents</value></data>
+  <data name="Ai_ToolNew" xml:space="preserve"><value>created a topic</value></data>
+  <data name="Ai_ToolRead" xml:space="preserve"><value>read a topic</value></data>
+  <data name="Ai_ToolWrite" xml:space="preserve"><value>changed a topic</value></data>
+  <data name="Ai_UpdateTo" xml:space="preserve"><value>Update to {0}</value></data>
+  <data name="Changes_Deleted" xml:space="preserve"><value>Deleted</value></data>
+  <data name="Changes_DiscardGroup" xml:space="preserve"><value>Discard all changes at this level — {0} ({1})</value></data>
+  <data name="Changes_DiscardStagedWarning" xml:space="preserve"><value>This also discards any unstaged edits to the listed files.</value></data>
+  <data name="Changes_Discard" xml:space="preserve"><value>Discard Changes</value></data>
+  <data name="Changes_DiscardButton" xml:space="preserve"><value>Discard</value></data>
+  <data name="Changes_DiscardConfirm" xml:space="preserve"><value>{0} This can't be undone.</value></data>
+  <data name="Changes_DiscardDeleted" xml:space="preserve"><value>“{0}” goes back to how it was in the last commit.</value></data>
+  <data name="Changes_DiscardItem" xml:space="preserve"><value>Discard changes to {0}</value></data>
+  <data name="Changes_DiscardModified" xml:space="preserve"><value>The changes to “{0}” since the last commit will be lost.</value></data>
+  <data name="Changes_DiscardNew" xml:space="preserve"><value>“{0}” is new: the file will be deleted.</value></data>
+  <data name="Changes_DiscardUnstaged" xml:space="preserve"><value>The changes to «{0}» that are not staged are lost; what is staged stays.</value></data>
+  <data name="Changes_Modified" xml:space="preserve"><value>Modified</value></data>
+  <data name="Changes_New" xml:space="preserve"><value>New</value></data>
+  <data name="Changes_OtherFiles" xml:space="preserve"><value>Other files</value></data>
+  <data name="Changes_OtherManualFiles" xml:space="preserve"><value>Other files of the manual</value></data>
+  <data name="Changes_RowName" xml:space="preserve"><value>Change {0} {1}</value></data>
+  <data name="Changes_StagedRowName" xml:space="preserve"><value>Staged {0} {1}</value></data>
+  <data name="ChangesWindow_Files" xml:space="preserve"><value>{0} files</value></data>
+  <data name="ChangesWindow_OneFile" xml:space="preserve"><value>1 file</value></data>
+  <data name="Chm_Generated" xml:space="preserve"><value>CHM help generated: {0}</value></data>
+  <data name="Chm_GeneratedAt" xml:space="preserve"><value>The CHM help is in:
+{0}</value></data>
+  <data name="Chm_Generating" xml:space="preserve"><value>Generating the CHM help…</value></data>
+  <data name="Command_ChangesSinceEdition" xml:space="preserve"><value>Changes since an edition…</value></data>
+  <data name="Command_Compare" xml:space="preserve"><value>Compare versions…</value></data>
+  <data name="Command_ExportChm" xml:space="preserve"><value>Export CHM help</value></data>
+  <data name="Command_ExportHm" xml:space="preserve"><value>Export the manual to Help &amp; Manual</value></data>
+  <data name="Command_Fetch" xml:space="preserve"><value>Fetch</value></data>
+  <data name="Command_ImportHm" xml:space="preserve"><value>Import a Help &amp; Manual project</value></data>
+  <data name="Command_IncludeChapter" xml:space="preserve"><value>Include shared chapter</value></data>
+  <data name="Command_InsertAnchor" xml:space="preserve"><value>Anchor</value></data>
+  <data name="Command_Push" xml:space="preserve"><value>Push</value></data>
+  <data name="Command_SettingsAi" xml:space="preserve"><value>AI assistants</value></data>
+  <data name="Command_ShareChapter" xml:space="preserve"><value>Make shared chapter</value></data>
+  <data name="Command_ShowShared" xml:space="preserve"><value>Show the Shared panel</value></data>
+  <data name="Command_ToggleBlame" xml:space="preserve"><value>Show or hide who changed each line (inline blame)</value></data>
+  <data name="Command_TopicConditions" xml:space="preserve"><value>Topic conditions</value></data>
+  <data name="Command_TopicHistory" xml:space="preserve"><value>Topic history</value></data>
+  <data name="CommandGroup_Application" xml:space="preserve"><value>Application</value></data>
+  <data name="CommandGroup_Edit" xml:space="preserve"><value>Edit</value></data>
+  <data name="CommandGroup_Go" xml:space="preserve"><value>Go</value></data>
+  <data name="CommandGroup_Insert" xml:space="preserve"><value>Insert</value></data>
+  <data name="CommandGroup_Project" xml:space="preserve"><value>Project</value></data>
+  <data name="CommandGroup_Topics" xml:space="preserve"><value>Topics</value></data>
+  <data name="CommandGroup_View" xml:space="preserve"><value>View</value></data>
+  <data name="CommandGroup_Work" xml:space="preserve"><value>Git</value></data>
+  <data name="Command_About" xml:space="preserve"><value>About</value></data>
+  <data name="Command_AddRepeatedWords" xml:space="preserve"><value>Add repeated words to the dictionary</value></data>
+  <data name="Command_Appearance" xml:space="preserve"><value>Appearance: {0}</value></data>
+  <data name="Command_AppearanceSystem" xml:space="preserve"><value>Appearance: system</value></data>
+  <data name="Command_BackToMainWindow" xml:space="preserve"><value>Back to the main window</value></data>
+  <data name="Command_Bold" xml:space="preserve"><value>Bold</value></data>
+  <data name="Command_CheckForUpdates" xml:space="preserve"><value>Check for updates</value></data>
+  <data name="Command_CloseGroup" xml:space="preserve"><value>Close group</value></data>
+  <data name="Command_CloseTab" xml:space="preserve"><value>Close tab</value></data>
+  <data name="Command_Commit" xml:space="preserve"><value>Commit</value></data>
+  <data name="Command_CommitToNewBranch" xml:space="preserve"><value>Commit to a new branch</value></data>
+  <data name="Command_CreateMergeRequest" xml:space="preserve"><value>Create merge request</value></data>
+  <data name="Command_DeleteTopic" xml:space="preserve"><value>Delete topic</value></data>
+  <data name="Command_DownloadManual" xml:space="preserve"><value>Download a manual</value></data>
+  <data name="Command_EditShared" xml:space="preserve"><value>Edit reusable snippet</value></data>
+  <data name="Command_GeneratePdfPreview" xml:space="preserve"><value>Generate the PDF preview</value></data>
+  <data name="Command_StartScreen" xml:space="preserve"><value>Show start screen</value></data>
+  <data name="Command_GoToGroup" xml:space="preserve"><value>Go to group {0}</value></data>
+  <data name="Command_GoToTopic" xml:space="preserve"><value>Go to a topic</value></data>
+  <data name="Command_HowItWorks" xml:space="preserve"><value>How it works</value></data>
+  <data name="Command_InsertCondition" xml:space="preserve"><value>Conditional block</value></data>
+  <data name="Command_InsertFigure" xml:space="preserve"><value>Figure from file</value></data>
+  <data name="Command_InsertLink" xml:space="preserve"><value>Link to a topic</value></data>
+  <data name="Command_InsertReference" xml:space="preserve"><value>Reference to a figure</value></data>
+  <data name="Command_InsertShared" xml:space="preserve"><value>Reusable snippet</value></data>
+  <data name="Command_InsertVariable" xml:space="preserve"><value>Variable</value></data>
+  <data name="Command_JoinGroups" xml:space="preserve"><value>Join all groups</value></data>
+  <data name="Command_KeyboardShortcuts" xml:space="preserve"><value>Keyboard shortcuts</value></data>
+  <data name="Command_ManualData" xml:space="preserve"><value>Manual details</value></data>
+  <data name="Command_MoveToNewWindow" xml:space="preserve"><value>Move tab to a new window</value></data>
+  <data name="Command_MoveToNextGroup" xml:space="preserve"><value>Move tab to next group</value></data>
+  <data name="Command_NewBranch" xml:space="preserve"><value>New branch</value></data>
+  <data name="Command_NewProject" xml:space="preserve"><value>New project</value></data>
+  <data name="Command_NewSubtopic" xml:space="preserve"><value>New subtopic</value></data>
+  <data name="Command_NewTopic" xml:space="preserve"><value>New topic</value></data>
+  <data name="Command_NewWindow" xml:space="preserve"><value>New window</value></data>
+  <data name="Command_NextTab" xml:space="preserve"><value>Next tab</value></data>
+  <data name="Command_OpenProjectFolder" xml:space="preserve"><value>Open project folder</value></data>
+  <data name="Command_PendingMergeRequests" xml:space="preserve"><value>Pending merge requests</value></data>
+  <data name="Command_PreviousTab" xml:space="preserve"><value>Previous tab</value></data>
+  <data name="Command_PublishEdition" xml:space="preserve"><value>Prepare and publish from main…</value></data>
+  <data name="Command_PublishToGitLab" xml:space="preserve"><value>Upload the project to GitLab</value></data>
+  <data name="Command_Pull" xml:space="preserve"><value>Pull</value></data>
+  <data name="Command_RenameTopic" xml:space="preserve"><value>Change topic title</value></data>
+  <data name="Command_ResolveConflicts" xml:space="preserve"><value>Resolve conflicts</value></data>
+  <data name="Command_SearchAll" xml:space="preserve"><value>Search topics, figures and commands</value></data>
+  <data name="Command_SearchProject" xml:space="preserve"><value>Search in project</value></data>
+  <data name="Command_Settings" xml:space="preserve"><value>Settings</value></data>
+  <data name="Command_ShowAllCommands" xml:space="preserve"><value>Show all commands</value></data>
+  <data name="Command_ShowCommits" xml:space="preserve"><value>Project commits</value></data>
+  <data name="Command_ShowImages" xml:space="preserve"><value>Images panel</value></data>
+  <data name="Command_ShowIndex" xml:space="preserve"><value>Index</value></data>
+  <data name="Command_ShowMergeRequests" xml:space="preserve"><value>Merge requests</value></data>
+  <data name="Command_ShowWork" xml:space="preserve"><value>Git panel</value></data>
+  <data name="Command_SplitDown" xml:space="preserve"><value>Split editor down</value></data>
+  <data name="Command_SplitRight" xml:space="preserve"><value>Split editor right</value></data>
+  <data name="Command_SwitchTab" xml:space="preserve"><value>Switch to another open topic</value></data>
+  <data name="Command_SwitchTabBack" xml:space="preserve"><value>Switch to another open topic, backwards</value></data>
+  <data name="Command_ToggleMode" xml:space="preserve"><value>Toggle visual editor and Markdown</value></data>
+  <data name="Command_TogglePreview" xml:space="preserve"><value>Show or hide the preview</value></data>
+  <data name="Command_ToggleProblems" xml:space="preserve"><value>Show or hide problems</value></data>
+  <data name="Command_ToggleSidebar" xml:space="preserve"><value>Show or hide the side bar</value></data>
+  <data name="Command_ToggleVim" xml:space="preserve"><value>Turn Vim mode on or off</value></data>
+  <data name="Common_Add" xml:space="preserve"><value>Add</value></data>
+  <data name="Common_AtLine" xml:space="preserve"><value>{0}, line {1}</value></data>
+  <data name="Common_Cancel" xml:space="preserve"><value>Cancel</value></data>
+  <data name="Common_Choose" xml:space="preserve"><value>Choose</value></data>
+  <data name="Common_Close" xml:space="preserve"><value>Close</value></data>
+  <data name="Common_Continue" xml:space="preserve"><value>Continue</value></data>
+  <data name="Common_CouldNotComplete" xml:space="preserve"><value>The action could not be completed</value></data>
+  <data name="Common_Create" xml:space="preserve"><value>Create</value></data>
+  <data name="Common_Delete" xml:space="preserve"><value>Delete</value></data>
+  <data name="Common_Description" xml:space="preserve"><value>Description</value></data>
+  <data name="Common_Edit" xml:space="preserve"><value>Edit</value></data>
+  <data name="Common_Go" xml:space="preserve"><value>Go</value></data>
+  <data name="Common_Insert" xml:space="preserve"><value>Insert</value></data>
+  <data name="Common_Next" xml:space="preserve"><value>Next</value></data>
+  <data name="Common_No" xml:space="preserve"><value>No</value></data>
+  <data name="Common_Open" xml:space="preserve"><value>Open</value></data>
+  <data name="Common_Refresh" xml:space="preserve"><value>Refresh</value></data>
+  <data name="Common_Restore" xml:space="preserve"><value>Restore</value></data>
+  <data name="Common_Save" xml:space="preserve"><value>Save</value></data>
+  <data name="Common_Search" xml:space="preserve"><value>Search</value></data>
+  <data name="Common_Send" xml:space="preserve"><value>Send</value></data>
+  <data name="Common_Title" xml:space="preserve"><value>Title</value></data>
+  <data name="Common_Yes" xml:space="preserve"><value>Yes</value></data>
+  <data name="Compare_Branch" xml:space="preserve"><value>Branch {0}</value></data>
+  <data name="Compare_Button" xml:space="preserve"><value>Compare</value></data>
+  <data name="Compare_Commit" xml:space="preserve"><value>Commit {0} · {1}</value></data>
+  <data name="Compare_CommitWithNow" xml:space="preserve"><value>«{0}» → now</value></data>
+  <data name="Compare_Edition" xml:space="preserve"><value>{0} · {1}</value></data>
+  <data name="Compare_EditionField" xml:space="preserve"><value>Edition</value></data>
+  <data name="Compare_From" xml:space="preserve"><value>From (before)</value></data>
+  <data name="Compare_Heading" xml:space="preserve"><value>{0} → {1}</value></data>
+  <data name="Compare_NoChanges" xml:space="preserve"><value>No differences</value></data>
+  <data name="Compare_NoEditions" xml:space="preserve"><value>«{0}» has no editions yet: they are created with «Publicar release en GitLab…».</value></data>
+  <data name="Compare_Now" xml:space="preserve"><value>Now (working copy)</value></data>
+  <data name="Compare_RemoteBranch" xml:space="preserve"><value>Branch {0} (server)</value></data>
+  <data name="Compare_SinceEdition" xml:space="preserve"><value>{0}: changes since {1}</value></data>
+  <data name="Compare_SinceEditionTitle" xml:space="preserve"><value>Changes since an edition</value></data>
+  <data name="Compare_SinceFork" xml:space="preserve"><value>since the branches parted</value></data>
+  <data name="Compare_Tag" xml:space="preserve"><value>Edition {0} · {1}</value></data>
+  <data name="Compare_Title" xml:space="preserve"><value>Compare versions</value></data>
+  <data name="Compare_To" xml:space="preserve"><value>To (after)</value></data>
+  <data name="Compare_WindowTitle" xml:space="preserve"><value>Differences between versions</value></data>
+  <data name="Compare_With" xml:space="preserve"><value>Compare with…</value></data>
+  <data name="Compare_WithNow" xml:space="preserve"><value>Compare with now</value></data>
+  <data name="Conditions_ActiveHere" xml:space="preserve"><value>active here</value></data>
+  <data name="Conditions_ActiveHereList" xml:space="preserve"><value>Active in this manual: {0}</value></data>
+  <data name="Conditions_AddElse" xml:space="preserve"><value>Add a part for the other manuals (otherwise)</value></data>
+  <data name="Conditions_Choose" xml:space="preserve"><value>Conditions</value></data>
+  <data name="Conditions_EditTitle" xml:space="preserve"><value>Conditional Block</value></data>
+  <data name="Conditions_EveryManual" xml:space="preserve"><value>Published in every manual, «{0}» included.</value></data>
+  <data name="Conditions_HideHelp" xml:space="preserve"><value>The text is published in every manual except those where any of these conditions is active.</value></data>
+  <data name="Conditions_HideIf" xml:space="preserve"><value>Hide if</value></data>
+  <data name="Conditions_NoneActiveHere" xml:space="preserve"><value>This manual has no active conditions. They are turned on in Manual details.</value></data>
+  <data name="Conditions_NoneChosen" xml:space="preserve"><value>Choose at least one condition.</value></data>
+  <data name="Conditions_NotPublished" xml:space="preserve"><value>Not published in «{0}».</value></data>
+  <data name="Conditions_ProjectConditions" xml:space="preserve"><value>Conditions of the project</value></data>
+  <data name="Conditions_ProjectVariables" xml:space="preserve"><value>Variables of the project (published when the manual has that value)</value></data>
+  <data name="Conditions_Published" xml:space="preserve"><value>Published in «{0}».</value></data>
+  <data name="Conditions_Remove" xml:space="preserve"><value>Remove Condition</value></data>
+  <data name="Conditions_RemoveHelp" xml:space="preserve"><value>The block's markers go away; its text stays and is published everywhere.</value></data>
+  <data name="Conditions_ShowHelp" xml:space="preserve"><value>The text is published only in the manuals where any of these conditions is active.</value></data>
+  <data name="Conditions_ShowIf" xml:space="preserve"><value>Show only if</value></data>
+  <data name="Conditions_TopicHelp" xml:space="preserve"><value>The topic and its subtopics are published only in the manuals where any of these conditions is active. With none, in every manual.</value></data>
+  <data name="Conditions_TopicTitle" xml:space="preserve"><value>Topic Conditions</value></data>
+  <data name="Conditions_TypeOrChoose" xml:space="preserve"><value>Type a condition…</value></data>
+  <data name="Conditions_TypeOrChooseVariables" xml:space="preserve"><value>Type a condition or a variable…</value></data>
+  <data name="Conditions_ValueHere" xml:space="preserve"><value>value in this manual</value></data>
+  <data name="Conditions_Variable" xml:space="preserve"><value>variable</value></data>
+  <data name="Conflicts_AllResolved" xml:space="preserve"><value>All resolutions are already staged in Git. The merge still needs a local commit. Choose Finish merge to create it. Pushing is optional.</value></data>
+  <data name="Conflicts_Before" xml:space="preserve"><value>Before</value></data>
+  <data name="Conflicts_ByHandName" xml:space="preserve"><value>Conflict {0}: manual text</value></data>
+  <data name="Conflicts_CancelUpdate" xml:space="preserve"><value>Abort merge…</value></data>
+  <data name="Conflicts_CancelUpdateMessage" xml:space="preserve"><value>Git will abort the merge and try to restore the previous files. You will lose your resolution choices and may lose other edits made during the merge.</value></data>
+  <data name="Conflicts_ChangedOnBothSides" xml:space="preserve"><value>The file has changed on both sides and cannot be merged piece by piece.</value></data>
+  <data name="Conflicts_Counter" xml:space="preserve"><value>Conflict {0} of {1}</value></data>
+  <data name="Conflicts_DeletedHere" xml:space="preserve"><value>This file was deleted here and it has changed on the server.</value></data>
+  <data name="Conflicts_DeletedOnServer" xml:space="preserve"><value>The server deleted this file and it has changed here.</value></data>
+  <data name="Conflicts_EditByHand" xml:space="preserve"><value>Edit manually</value></data>
+  <data name="Conflicts_FinishMerge" xml:space="preserve"><value>Finish merge…</value></data>
+  <data name="Conflicts_Intro" xml:space="preserve"><value>Changes without conflicts are already merged. For each conflict, choose which version to keep.</value></data>
+  <data name="Conflicts_KeepBoth" xml:space="preserve"><value>Keep both</value></data>
+  <data name="Conflicts_KeepMine" xml:space="preserve"><value>Keep mine</value></data>
+  <data name="Conflicts_KeepMineDeleted" xml:space="preserve"><value>Keep mine (deleted)</value></data>
+  <data name="Conflicts_KeepResolving" xml:space="preserve"><value>Keep resolving</value></data>
+  <data name="Conflicts_KeyTip" xml:space="preserve"><value>Key {0}</value></data>
+  <data name="Conflicts_KeysHint" xml:space="preserve"><value>Keys 1 to 4: choose in the highlighted conflict. N: next conflict.</value></data>
+  <data name="Conflicts_Mine" xml:space="preserve"><value>My version</value></data>
+  <data name="Conflicts_Nothing" xml:space="preserve"><value>(nothing)</value></data>
+  <data name="Conflicts_OptionName" xml:space="preserve"><value>Conflict {0}: {1}</value></data>
+  <data name="Conflicts_Server" xml:space="preserve"><value>Server version</value></data>
+  <data name="Conflicts_TakeServer" xml:space="preserve"><value>Take the server's</value></data>
+  <data name="Conflicts_TakeServerDeleted" xml:space="preserve"><value>Take the server's (deleted)</value></data>
+  <data name="Conflicts_Title" xml:space="preserve"><value>Resolve conflicts with the server</value></data>
+  <data name="Details_ActiveConditions" xml:space="preserve"><value>Active conditions</value></data>
+  <data name="Details_AddVariable" xml:space="preserve"><value>Add variable</value></data>
+  <data name="Details_AddVersion" xml:space="preserve"><value>Add version</value></data>
+  <data name="Details_ConditionsHint" xml:space="preserve"><value>The conditional text and topics for these conditions are published in this manual; the rest are left out.</value></data>
+  <data name="Details_Cover" xml:space="preserve"><value>Cover</value></data>
+  <data name="Details_DeclareVariables" xml:space="preserve"><value>Declare variables…</value></data>
+  <data name="Details_Description" xml:space="preserve"><value>Description</value></data>
+  <data name="Details_DescriptionPlaceholder" xml:space="preserve"><value>What changed, in as much detail as needed (optional).</value></data>
+  <data name="Details_Document" xml:space="preserve"><value>Document</value></data>
+  <data name="Details_EditVersion" xml:space="preserve"><value>Edit Version</value></data>
+  <data name="Details_Help" xml:space="preserve"><value>Help</value></data>
+  <data name="Details_HelpTitleHint" xml:space="preserve"><value>Shown at the top of the help and in the browser's tab.</value></data>
+  <data name="Details_History" xml:space="preserve"><value>Version history</value></data>
+  <data name="Details_HistoryHint" xml:space="preserve"><value>The versions of the document, newest first. The PDF's status sheet lists their titles.</value></data>
+  <data name="Details_KeywordIndex" xml:space="preserve"><value>Alphabetical index of the topics' keywords at the end of the PDF</value></data>
+  <data name="Details_MakeCurrent" xml:space="preserve"><value>Make it the document's current version and date</value></data>
+  <data name="Details_ManageVariables" xml:space="preserve"><value>Project variables…</value></data>
+  <data name="Details_Name" xml:space="preserve"><value>Name</value></data>
+  <data name="Details_NewVersion" xml:space="preserve"><value>New Version</value></data>
+  <data name="Details_NoneInProject" xml:space="preserve"><value>None.</value></data>
+  <data name="Details_NoProjectVariables" xml:space="preserve"><value>The project does not declare any variables yet. Declare them once, with their type, and each manual sets its values here.</value></data>
+  <data name="Details_NoTitle" xml:space="preserve"><value>(no title)</value></data>
+  <data name="Details_NoVersions" xml:space="preserve"><value>No versions yet.</value></data>
+  <data name="Details_OtherVariables" xml:space="preserve"><value>Other variables of this manual (not declared in the project; declare them to give them a type)</value></data>
+  <data name="Details_Pdf" xml:space="preserve"><value>PDF</value></data>
+  <data name="Details_ProjectConditions" xml:space="preserve"><value>Active in every manual of the project (project.yml)</value></data>
+  <data name="Details_Signatures" xml:space="preserve"><value>Signatures</value></data>
+  <data name="Details_Title" xml:space="preserve"><value>Title</value></data>
+  <data name="Details_TitleHint" xml:space="preserve"><value>One line: it is what the PDF's status sheet shows.</value></data>
+  <data name="Details_TitlePlaceholder" xml:space="preserve"><value>For example: New export to PDF</value></data>
+  <data name="Details_Value" xml:space="preserve"><value>Value</value></data>
+  <data name="Details_Variables" xml:space="preserve"><value>Variables</value></data>
+  <data name="Details_VariablesAndConditions" xml:space="preserve"><value>Variables and conditions</value></data>
+  <data name="Details_VariablesHint" xml:space="preserve"><value>The values this manual uses. Left empty, the project's default value is used.</value></data>
+  <data name="Dialogs_NoDifferences" xml:space="preserve"><value>No differences.</value></data>
+  <data name="Explain_ChangesSinceEdition" xml:space="preserve"><value>What changed in the open manual since one of its editions (the last one by default).</value></data>
+  <data name="Explain_Commit" xml:space="preserve"><value>Commits what is staged, with a message that says what changed. With nothing staged, it offers to commit every change.</value></data>
+  <data name="Explain_CommitToNewBranch" xml:space="preserve"><value>Moves the changes to a new branch and makes the first commit there.</value></data>
+  <data name="Explain_Compare" xml:space="preserve"><value>Compares two points: a commit, a branch, an edition or the working copy, with each topic's changes rendered.</value></data>
+  <data name="Explain_CreateMergeRequest" xml:space="preserve"><value>Pushes the branch to GitLab and asks another person to review it and merge it into main.</value></data>
+  <data name="Explain_Fetch" xml:space="preserve"><value>git fetch: reads the branches and commits on GitLab without changing anything here.</value></data>
+  <data name="Explain_NewBranch" xml:space="preserve"><value>Starts a branch: a working copy apart from main that nobody sees until it is pushed.</value></data>
+  <data name="Explain_PendingMergeRequests" xml:space="preserve"><value>Merge requests waiting for review.</value></data>
+  <data name="Explain_PublishEdition" xml:space="preserve"><value>Builds the help and the PDF of the open manual from main, tags the commit and publishes a GitLab release with those files.</value></data>
+  <data name="Explain_Pull" xml:space="preserve"><value>git pull: brings the new commits of this branch from GitLab and merges them with yours.</value></data>
+  <data name="Explain_Push" xml:space="preserve"><value>git push: sends this branch's commits to GitLab (a new branch is created there).</value></data>
+  <data name="Explain_ResolveConflicts" xml:space="preserve"><value>Chooses, for each merge conflict, which version of the text stays.</value></data>
+  <data name="Explain_ShowCommits" xml:space="preserve"><value>All the project's commits, newest first.</value></data>
+  <data name="Explain_ShowIndex" xml:space="preserve"><value>The manual's index: its topics in reading order.</value></data>
+  <data name="Explain_ShowMergeRequests" xml:space="preserve"><value>Merge requests waiting for review.</value></data>
+  <data name="Explain_ShowWork" xml:space="preserve"><value>The current branch, the uncommitted changes and what to do next.</value></data>
+  <data name="Git_ChangeIdentity" xml:space="preserve"><value>Change name and email…</value></data>
+  <data name="Git_CheckAgain" xml:space="preserve"><value>Check again</value></data>
+  <data name="Git_IdentityEmail" xml:space="preserve"><value>Email</value></data>
+  <data name="Git_IdentityHelp" xml:space="preserve"><value>Git signs every change with this name and email. They are kept for every repository on this computer.</value></data>
+  <data name="Git_IdentityName" xml:space="preserve"><value>Name</value></data>
+  <data name="Git_IdentityTitle" xml:space="preserve"><value>Git name and email</value></data>
+  <data name="Git_Install" xml:space="preserve"><value>Download Git</value></data>
+  <data name="Git_InstallHelp" xml:space="preserve"><value>After installing it, restart the app or press Check again.</value></data>
+  <data name="Git_Later" xml:space="preserve"><value>Later</value></data>
+  <data name="Git_RemoteChecking" xml:space="preserve"><value>Checking the connection to the server…</value></data>
+  <data name="Git_RemoteCredentialsWork" xml:space="preserve"><value>Connected to {0} over HTTPS, with Git's saved credentials.</value></data>
+  <data name="Git_RemoteNone" xml:space="preserve"><value>The project has no server.</value></data>
+  <data name="Git_RemoteNoSession" xml:space="preserve"><value>Cannot connect to {0}: sign in to GitLab to push and pull changes.</value></data>
+  <data name="Git_RemoteSessionFails" xml:space="preserve"><value>{0} does not accept the GitLab session: sign in again.</value></data>
+  <data name="Git_RemoteSessionWorks" xml:space="preserve"><value>Connected to {0} over HTTPS, with the GitLab session.</value></data>
+  <data name="Git_RemoteSshFails" xml:space="preserve"><value>Cannot connect to {0} over SSH. Over HTTPS the app's GitLab session is used.</value></data>
+  <data name="Git_RemoteSshNote" xml:space="preserve"><value>Over SSH the app does not use the GitLab session: if the key has a passphrase, the SSH agent must have it loaded.</value></data>
+  <data name="Git_RemoteSshWorks" xml:space="preserve"><value>Connected to {0} over SSH, with your key.</value></data>
+  <data name="Git_SetIdentity" xml:space="preserve"><value>Set name and email…</value></data>
+  <data name="Git_SetupMissing" xml:space="preserve"><value>Git is not installed. It is needed to save versions and send them to GitLab.</value></data>
+  <data name="Git_SetupNoIdentity" xml:space="preserve"><value>Git does not know which name and email to sign changes with.</value></data>
+  <data name="Git_SetupReady" xml:space="preserve"><value>Git {0}. Changes are signed as {1} &lt;{2}&gt;.</value></data>
+  <data name="Git_SetupTitle" xml:space="preserve"><value>Git</value></data>
+  <data name="Git_UseHttps" xml:space="preserve"><value>Use HTTPS</value></data>
+  <data name="Groups_EditorDidNotStart" xml:space="preserve"><value>The new group's editor did not start.</value></data>
+  <data name="Groups_GroupName" xml:space="preserve"><value>Group {0}</value></data>
+  <data name="History_Merge" xml:space="preserve"><value>merge</value></data>
+  <data name="History_Since" xml:space="preserve"><value>Since «{0}»</value></data>
+  <data name="History_SinceTitle" xml:space="preserve"><value>«{0}» Since a Version</value></data>
+  <data name="History_Today" xml:space="preserve"><value>Today</value></data>
+  <data name="History_TopicHint" xml:space="preserve"><value>Each saved version of the topic. See what it changed, compare the topic then with how it is now, or bring it back.</value></data>
+  <data name="History_TopicTitle" xml:space="preserve"><value>History of «{0}»</value></data>
+  <data name="History_Uncommitted" xml:space="preserve"><value>Comparison with the latest commit</value></data>
+  <data name="History_UncommittedTitle" xml:space="preserve"><value>Uncommitted changes</value></data>
+  <data name="History_VersionTitle" xml:space="preserve"><value>Version: {0}</value></data>
+  <data name="History_WhatChanged" xml:space="preserve"><value>What this version changed</value></data>
+  <data name="Hm_Conditions" xml:space="preserve"><value>Conditions: {0}.</value></data>
+  <data name="Hm_Counts" xml:space="preserve"><value>{0} topics and {1} images.</value></data>
+  <data name="Hm_Exported" xml:space="preserve"><value>{0} exported.</value></data>
+  <data name="Hm_Exporting" xml:space="preserve"><value>Exporting to Help &amp; Manual…</value></data>
+  <data name="Hm_Imported" xml:space="preserve"><value>Manual {0} imported.</value></data>
+  <data name="Hm_Importing" xml:space="preserve"><value>Importing the Help &amp; Manual project…</value></data>
+  <data name="Hm_MoreNotes" xml:space="preserve"><value>And {0} more of the same kinds.</value></data>
+  <data name="Hm_Notes" xml:space="preserve"><value>What could not be carried over as it was:</value></data>
+  <data name="Hm_ShowFolder" xml:space="preserve"><value>Show in folder</value></data>
+  <data name="Images_Caption" xml:space="preserve"><value>Figure caption</value></data>
+  <data name="Images_CopyPath" xml:space="preserve"><value>Copy Path</value></data>
+  <data name="Images_DeleteFolder" xml:space="preserve"><value>Delete Folder</value></data>
+  <data name="Images_DropHere" xml:space="preserve"><value>Drop an image here to move it to this folder</value></data>
+  <data name="Images_Figure" xml:space="preserve"><value>Figure {0}</value></data>
+  <data name="Images_Filter" xml:space="preserve"><value>Filter images</value></data>
+  <data name="Images_FolderExists" xml:space="preserve"><value>images/{0} already exists.</value></data>
+  <data name="Images_FolderName" xml:space="preserve"><value>Folder {0}</value></data>
+  <data name="Images_FolderNameField" xml:space="preserve"><value>Folder name</value></data>
+  <data name="Images_FolderRenamed" xml:space="preserve"><value>Folder images/{0} renamed to images/{1}</value></data>
+  <data name="Images_Grid" xml:space="preserve"><value>Grid</value></data>
+  <data name="Images_InsertAsFigure" xml:space="preserve"><value>Insert as Figure</value></data>
+  <data name="Images_InsertFigure" xml:space="preserve"><value>Insert Figure</value></data>
+  <data name="Images_InsertReference" xml:space="preserve"><value>Insert Reference</value></data>
+  <data name="Images_InvalidFolderName" xml:space="preserve"><value>The folder name isn't valid.</value></data>
+  <data name="Images_List" xml:space="preserve"><value>List</value></data>
+  <data name="Images_MoveToFolder" xml:space="preserve"><value>Move to Folder</value></data>
+  <data name="Images_Moved" xml:space="preserve"><value>{0} moved to images/{1}</value></data>
+  <data name="Images_NameInImages" xml:space="preserve"><value>Name inside images/ (subfolders allowed)</value></data>
+  <data name="Images_NewFolder" xml:space="preserve"><value>New Folder</value></data>
+  <data name="Images_NewFolderMenu" xml:space="preserve"><value>New Folder…</value></data>
+  <data name="Images_NoCaption" xml:space="preserve"><value>No caption</value></data>
+  <data name="Images_NotUsed" xml:space="preserve"><value>{0} isn't used in any published topic.</value></data>
+  <data name="Images_OnlyUnused" xml:space="preserve"><value>Only unused images</value></data>
+  <data name="Images_RenameButton" xml:space="preserve"><value>Rename</value></data>
+  <data name="Images_RenameFolder" xml:space="preserve"><value>Rename Folder</value></data>
+  <data name="Images_RenameFolderMenu" xml:space="preserve"><value>Rename Folder…</value></data>
+  <data name="Images_RenameOrMove" xml:space="preserve"><value>Rename or Move…</value></data>
+  <data name="Images_RenameOrMoveTitle" xml:space="preserve"><value>Rename or Move</value></data>
+  <data name="Images_Renamed" xml:space="preserve"><value>Image and references updated</value></data>
+  <data name="Images_Replace" xml:space="preserve"><value>Replace…</value></data>
+  <data name="Images_Share" xml:space="preserve"><value>Share with Other Manuals</value></data>
+  <data name="Images_ShareButton" xml:space="preserve"><value>Share</value></data>
+  <data name="Images_ShareConfirm" xml:space="preserve"><value>«{0}» moves to the project's shared/images folder, where every manual can use it. The links to it are updated.</value></data>
+  <data name="Images_Shared" xml:space="preserve"><value>«{0}» is now shared</value></data>
+  <data name="Images_ShareTitle" xml:space="preserve"><value>Share Image</value></data>
+  <data name="Images_ShowUsages" xml:space="preserve"><value>Show Where It's Used</value></data>
+  <data name="Images_ThumbnailSize" xml:space="preserve"><value>Thumbnail size</value></data>
+  <data name="Images_Unreadable" xml:space="preserve"><value>can't be read</value></data>
+  <data name="Images_Unused" xml:space="preserve"><value>Unused</value></data>
+  <data name="Images_UsageFigure" xml:space="preserve"><value>Figure · line {0}</value></data>
+  <data name="Images_UsageReference" xml:space="preserve"><value>Reference · line {0}</value></data>
+  <data name="Images_Usages" xml:space="preserve"><value>Where It's Used</value></data>
+  <data name="Inputs_BadVersion" xml:space="preserve"><value>A version is numbers separated by dots: 1.0, 2.1.3…</value></data>
+  <data name="Inputs_ByDefault" xml:space="preserve"><value>Default: {0}</value></data>
+  <data name="Inputs_Create" xml:space="preserve"><value>Add «{0}»</value></data>
+  <data name="Inputs_MajorVersion" xml:space="preserve"><value>{0} major</value></data>
+  <data name="Inputs_MinorVersion" xml:space="preserve"><value>{0} minor</value></data>
+  <data name="Inputs_NotADate" xml:space="preserve"><value>Not a date.</value></data>
+  <data name="Inputs_NotAnOption" xml:space="preserve"><value>Not one of the variable's options.</value></data>
+  <data name="Inputs_NotANumber" xml:space="preserve"><value>Write a number.</value></data>
+  <data name="Inputs_NotAVersion" xml:space="preserve"><value>Write a version such as 2.1 or 3.0.4.</value></data>
+  <data name="Inputs_NoValue" xml:space="preserve"><value>No value</value></data>
+  <data name="Inputs_Remove" xml:space="preserve"><value>Remove «{0}»</value></data>
+  <data name="Inputs_RemoveRow" xml:space="preserve"><value>Remove row</value></data>
+  <data name="Palette_Commands" xml:space="preserve"><value>COMMANDS</value></data>
+  <data name="Palette_Figures" xml:space="preserve"><value>FIGURES</value></data>
+  <data name="Palette_Hint" xml:space="preserve"><value>&gt;  commands     #  topics      @  figures      ↑↓  move      Enter  open</value></data>
+  <data name="Palette_Placeholder" xml:space="preserve"><value>Search topics, figures and commands</value></data>
+  <data name="Palette_Recent" xml:space="preserve"><value>RECENT</value></data>
+  <data name="Palette_Title" xml:space="preserve"><value>Search</value></data>
+  <data name="Palette_Topics" xml:space="preserve"><value>TOPICS</value></data>
+  <data name="Panels_MoreActions" xml:space="preserve"><value>More actions</value></data>
+  <data name="Preview_BusyFullHelp" xml:space="preserve"><value>preparing the full help</value></data>
+  <data name="Preview_BusyPdf" xml:space="preserve"><value>generating the PDF</value></data>
+  <data name="Preview_Follow" xml:space="preserve"><value>Follow</value></data>
+  <data name="Preview_FollowTip" xml:space="preserve"><value>The preview goes where the editor is, and the editor where the preview is scrolled to. Off: each stays where you leave it.</value></data>
+  <data name="Preview_FullHelp" xml:space="preserve"><value>Full help</value></data>
+  <data name="Preview_FullHelpTip" xml:space="preserve"><value>View the topic inside the full help, with its index and search</value></data>
+  <data name="Preview_GeneratePdf" xml:space="preserve"><value>Generate PDF</value></data>
+  <data name="Preview_GeneratingPdf" xml:space="preserve"><value>Generating PDF…</value></data>
+  <data name="Preview_NoPdf" xml:space="preserve"><value>Generating the PDF…</value></data>
+  <data name="Preview_PdfGenerated" xml:space="preserve"><value>PDF generated</value></data>
+  <data name="Preview_RegeneratePdf" xml:space="preserve"><value>Generate the PDF again</value></data>
+  <data name="Preview_SharedContent" xml:space="preserve"><value>A reusable snippet is shown inside the topics that insert it.</value></data>
+  <data name="Problems_AddAllInManual" xml:space="preserve"><value>Add All Words in This Manual…</value></data>
+  <data name="Problems_AddAllInManualToDictionary" xml:space="preserve"><value>Add All Words in the Manual to the Dictionary…</value></data>
+  <data name="Problems_AddAllInTopicToDictionary" xml:space="preserve"><value>Add All Words in This Topic to the Dictionary…</value></data>
+  <data name="Problems_AddCaption" xml:space="preserve"><value>Add Caption…</value></data>
+  <data name="Problems_AddRepeated" xml:space="preserve"><value>Add Words Repeated 3 or More Times to the Dictionary…</value></data>
+  <data name="Problems_AddRepeatedCount" xml:space="preserve"><value>Add Words Repeated 3 or More Times to the Dictionary ({0})…</value></data>
+  <data name="Problems_AddRepeatedTitle_One" xml:space="preserve"><value>Add 1 word to the project dictionary: {0}</value></data>
+  <data name="Problems_AddRepeatedTitle_Other" xml:space="preserve"><value>Add {0} words to the project dictionary: {1}</value></data>
+  <data name="Problems_AddToDictionary" xml:space="preserve"><value>Add to Project Dictionary</value></data>
+  <data name="Problems_AddWordsConfirm_One" xml:space="preserve"><value>1 word will be added to dictionary.txt:
+
+{0}</value></data>
+  <data name="Problems_AddWordsConfirm_Other" xml:space="preserve"><value>{0} words will be added to dictionary.txt:
+
+{1}</value></data>
+  <data name="Problems_AllOfKindInProject" xml:space="preserve"><value>All of This Kind in the Project…</value></data>
+  <data name="Problems_Apply" xml:space="preserve"><value>Apply</value></data>
+  <data name="Problems_ApplyInManual" xml:space="preserve"><value>Apply to All in the Manual…</value></data>
+  <data name="Problems_ApplyInProject" xml:space="preserve"><value>Apply to the Whole Project…</value></data>
+  <data name="Problems_ApplyInTopic" xml:space="preserve"><value>Apply to All in This Topic…</value></data>
+  <data name="Problems_ApplyToTopics" xml:space="preserve"><value>Apply to {0} topics</value></data>
+  <data name="Problems_ByTopic" xml:space="preserve"><value>By topic</value></data>
+  <data name="Problems_ByType" xml:space="preserve"><value>By type</value></data>
+  <data name="Problems_ChangeTo" xml:space="preserve"><value>Change to “{0}”</value></data>
+  <data name="Problems_ChooseFigure" xml:space="preserve"><value>Choose Figure…</value></data>
+  <data name="Problems_ChooseTarget" xml:space="preserve"><value>Choose Target…</value></data>
+  <data name="Problems_CopyMessage" xml:space="preserve"><value>Copy Message</value></data>
+  <data name="Problems_Corrected" xml:space="preserve"><value>“{0}” changed to “{1}”</value></data>
+  <data name="Problems_DeleteCount" xml:space="preserve"><value>Delete {0}</value></data>
+  <data name="Problems_DeleteImage" xml:space="preserve"><value>Delete Image</value></data>
+  <data name="Problems_DeleteImageConfirm" xml:space="preserve"><value>{0} will be deleted.</value></data>
+  <data name="Problems_DeleteUnused" xml:space="preserve"><value>Delete Unused Images</value></data>
+  <data name="Problems_FigureOption" xml:space="preserve"><value>Figure {0}: {1}</value></data>
+  <data name="Problems_Fix" xml:space="preserve"><value>Fix</value></data>
+  <data name="Problems_FixApplied" xml:space="preserve"><value>Fix applied</value></data>
+  <data name="Problems_FixAppliedToTopics" xml:space="preserve"><value>Fix applied to {0} topics</value></data>
+  <data name="Problems_FixHere" xml:space="preserve"><value>Only here</value></data>
+  <data name="Problems_FixName" xml:space="preserve"><value>Fix: {0}</value></data>
+  <data name="Problems_ApplyFixIn" xml:space="preserve"><value>Apply “{0}” in…</value></data>
+  <data name="Problems_GoTo" xml:space="preserve"><value>Go to Problem</value></data>
+  <data name="Problems_GroupTip" xml:space="preserve"><value>Group problems: {0}</value></data>
+  <data name="Problems_InThisManual" xml:space="preserve"><value>In This Manual…</value></data>
+  <data name="Problems_InThisTopic" xml:space="preserve"><value>In This Topic…</value></data>
+  <data name="Problems_InWholeManual" xml:space="preserve"><value>In the Whole Manual…</value></data>
+  <data name="Problems_InWholeProject" xml:space="preserve"><value>In the Whole Project…</value></data>
+  <data name="Problems_KindMissing" xml:space="preserve"><value>Missing images</value></data>
+  <data name="Problems_KindNoCaption" xml:space="preserve"><value>Figures without a caption</value></data>
+  <data name="Problems_KindSpelling" xml:space="preserve"><value>Spelling</value></data>
+  <data name="Problems_KindUnused" xml:space="preserve"><value>Unused images</value></data>
+  <data name="Problems_Link" xml:space="preserve"><value>Link</value></data>
+  <data name="Problems_LinkTarget" xml:space="preserve"><value>Link Target</value></data>
+  <data name="Problems_Manual" xml:space="preserve"><value>Manual</value></data>
+  <data name="Problems_MissingImage" xml:space="preserve"><value>Missing image {0}</value></data>
+  <data name="Problems_NoAutoFixes" xml:space="preserve"><value>No automatic fixes pending</value></data>
+  <data name="Problems_NoCaption" xml:space="preserve"><value>Figure without a caption</value></data>
+  <data name="Problems_NoGrouping" xml:space="preserve"><value>No grouping</value></data>
+  <data name="Problems_NoRepeated" xml:space="preserve"><value>No words outside the dictionary are repeated 3 or more times</value></data>
+  <data name="Problems_None" xml:space="preserve"><value>No problems</value></data>
+  <data name="Problems_NoneFiltered" xml:space="preserve"><value>Filters hide all problems. Turn on a filter with a nonzero count.</value></data>
+  <data name="Problems_NoneTopic" xml:space="preserve"><value>No problems in this topic</value></data>
+  <data name="Problems_Scope" xml:space="preserve"><value>Problem scope</value></data>
+  <data name="Problems_NothingToChange" xml:space="preserve"><value>Nothing to change</value></data>
+  <data name="Problems_ReferencedFigure" xml:space="preserve"><value>Referenced Figure</value></data>
+  <data name="Problems_SampleMore" xml:space="preserve"><value>{0} and {1} more</value></data>
+  <data name="Problems_ScopeManual" xml:space="preserve"><value>Whole manual</value></data>
+  <data name="Problems_ScopeTopic" xml:space="preserve"><value>This topic</value></data>
+  <data name="Problems_ShowErrors" xml:space="preserve"><value>Show errors ({0})</value></data>
+  <data name="Problems_ShowNotes" xml:space="preserve"><value>Show suggestions and notes ({0})</value></data>
+  <data name="Problems_ShowSpelling" xml:space="preserve"><value>Show words that aren't in the dictionary ({0})</value></data>
+  <data name="Problems_ShowWarnings" xml:space="preserve"><value>Show warnings ({0})</value></data>
+  <data name="Problems_UnusedImage" xml:space="preserve"><value>Unused image: {0}</value></data>
+  <data name="Problems_WordAdded" xml:space="preserve"><value>“{0}” added to the project dictionary</value></data>
+  <data name="Problems_WordsAdded_One" xml:space="preserve"><value>1 word added to the project dictionary</value></data>
+  <data name="Problems_WordsAdded_Other" xml:space="preserve"><value>{0} words added to the project dictionary</value></data>
+  <data name="Publish_Changes" xml:space="preserve"><value>Changes</value></data>
+  <data name="Publish_ChangesLabel" xml:space="preserve"><value>Changes (for the status sheet and the delivery)</value></data>
+  <data name="Publish_ChangesMissing" xml:space="preserve"><value>Describe the changes first.</value></data>
+  <data name="Publish_CheckError" xml:space="preserve"><value>Error: {0}</value></data>
+  <data name="Publish_CheckNote" xml:space="preserve"><value>Note: {0}</value></data>
+  <data name="Publish_CheckWarning" xml:space="preserve"><value>Warning: {0}</value></data>
+  <data name="Publish_Checks" xml:space="preserve"><value>Checks</value></data>
+  <data name="Publish_Confirm" xml:space="preserve"><value>Commit and tag edition {0}? If origin exists, the branch and tag will be pushed.</value></data>
+  <data name="Publish_Date" xml:space="preserve"><value>Date</value></data>
+  <data name="Publish_Done" xml:space="preserve"><value>Edition published:
+{0}</value></data>
+  <data name="Publish_Explanation" xml:space="preserve"><value>Updates the edition, builds PDF and HTML help, commits and tags on the main branch. Pushes the branch and tag if origin exists.</value></data>
+  <data name="Publish_Header" xml:space="preserve"><value>{0} {1} · current edition {2}</value></data>
+  <data name="Publish_NewVersion" xml:space="preserve"><value>New version</value></data>
+  <data name="Publish_NoProblems" xml:space="preserve"><value>No problems.</value></data>
+  <data name="Publish_Offline" xml:space="preserve"><value>No GitLab release will be created.</value></data>
+  <data name="Publish_Publish" xml:space="preserve"><value>Publish</value></data>
+  <data name="Publish_Title" xml:space="preserve"><value>Publish release on GitLab</value></data>
+  <data name="Review_NoPending" xml:space="preserve"><value>NO OPEN MERGE REQUESTS</value></data>
+  <data name="Review_NoServer" xml:space="preserve"><value>The project has no server on GitLab.</value></data>
+  <data name="Review_NoSession" xml:space="preserve"><value>Not signed in to GitLab.</value></data>
+  <data name="Review_Pending" xml:space="preserve"><value>MERGE REQUESTS ({0})</value></data>
+  <data name="Review_Review" xml:space="preserve"><value>Review</value></data>
+  <data name="Review_Title" xml:space="preserve"><value>MERGE REQUESTS</value></data>
+  <data name="Reviews_Approve" xml:space="preserve"><value>Approve</value></data>
+  <data name="Reviews_Approved" xml:space="preserve"><value>Approved</value></data>
+  <data name="Reviews_ApprovedBy" xml:space="preserve"><value>Approved by {0}</value></data>
+  <data name="Reviews_ApprovedMessage" xml:space="preserve"><value>Merge request !{0} approved.</value></data>
+  <data name="Reviews_ChangedFiles" xml:space="preserve"><value>Changed files</value></data>
+  <data name="Reviews_ChangesTitle" xml:space="preserve"><value>Changes: {0}</value></data>
+  <data name="Reviews_Comment" xml:space="preserve"><value>Comment</value></data>
+  <data name="Reviews_CommentAction" xml:space="preserve"><value>Comment…</value></data>
+  <data name="Reviews_CommentField" xml:space="preserve"><value>Comment</value></data>
+  <data name="Reviews_Comments" xml:space="preserve"><value>Comments</value></data>
+  <data name="Reviews_FileField" xml:space="preserve"><value>File</value></data>
+  <data name="Reviews_GeneralComment" xml:space="preserve"><value>(general comment)</value></data>
+  <data name="Reviews_Line" xml:space="preserve"><value>line {0}</value></data>
+  <data name="Editor_FullWidth" xml:space="preserve"><value>Toggle full-width visual editor</value></data>
+  <data name="Diff_Split" xml:space="preserve"><value>Side-by-side comparison</value></data>
+  <data name="Diff_ConflictPreview" xml:space="preserve"><value>Preview merge (changes are not saved)</value></data>
+  <data name="Diff_Loading" xml:space="preserve"><value>Loading comparison…</value></data>
+  <data name="Diff_LoadFailed" xml:space="preserve"><value>Could not display the comparison.</value></data>
+  <data name="Reviews_Loading" xml:space="preserve"><value>Loading…</value></data>
+  <data name="Reviews_Merge" xml:space="preserve"><value>Merge</value></data>
+  <data name="Reviews_MergeMessage" xml:space="preserve"><value>The branch's commits will go into main.</value></data>
+  <data name="Reviews_NoComments" xml:space="preserve"><value>No comments.</value></data>
+  <data name="Reviews_None" xml:space="preserve"><value>There are no pending merge requests.</value></data>
+  <data name="Reviews_NotApproved" xml:space="preserve"><value>Not approved</value></data>
+  <data name="Reviews_OpenInBrowser" xml:space="preserve"><value>Open in browser</value></data>
+  <data name="Reviews_ParagraphTitle" xml:space="preserve"><value>Paragraph to comment on</value></data>
+  <data name="Reviews_Reply" xml:space="preserve"><value>Reply</value></data>
+  <data name="Reviews_ReplyAction" xml:space="preserve"><value>Reply…</value></data>
+  <data name="Reviews_ReplyField" xml:space="preserve"><value>Reply</value></data>
+  <data name="Reviews_Select" xml:space="preserve"><value>Select a merge request.</value></data>
+  <data name="Reviews_Title" xml:space="preserve"><value>Pending merge requests</value></data>
+  <data name="Reviews_ViewChanges" xml:space="preserve"><value>View changes</value></data>
+  <data name="Reviews_ViewChangesOf" xml:space="preserve"><value>View changes in {0}</value></data>
+  <data name="Search_NoResults" xml:space="preserve"><value>No results</value></data>
+  <data name="Search_Results_One" xml:space="preserve"><value>1 result in 1 topic</value></data>
+  <data name="Search_Results_OneTopic" xml:space="preserve"><value>{0} results in 1 topic</value></data>
+  <data name="Search_Results_Other" xml:space="preserve"><value>{0} results in {1} topics</value></data>
+  <data name="Search_Truncated" xml:space="preserve"><value>{0} (showing the first 500)</value></data>
+  <data name="Settings_Accent" xml:space="preserve"><value>Accent color</value></data>
+  <data name="Settings_AccentCustom" xml:space="preserve"><value>Your own color:</value></data>
+  <data name="Settings_AccentFromTheme" xml:space="preserve"><value>Use the theme's accent color</value></data>
+  <data name="Settings_AccentSelection" xml:space="preserve"><value>Use the accent color for text selection</value></data>
+  <data name="Settings_ColorName" xml:space="preserve"><value>Color name (optional)</value></data>
+  <data name="Settings_AccentHelp" xml:space="preserve"><value>Each theme has its own accent. Saved colors are available in every theme. Right-click a custom color to delete it.</value></data>
+  <data name="Settings_Account" xml:space="preserve"><value>Account</value></data>
+  <data name="Settings_Advanced" xml:space="preserve"><value>Advanced options</value></data>
+  <data name="Settings_Ai" xml:space="preserve"><value>Artificial intelligence</value></data>
+  <data name="Settings_AiKeywords" xml:space="preserve"><value>artificial intelligence claude codex chatgpt openai plugin mcp assistant</value></data>
+  <data name="Settings_Appearance" xml:space="preserve"><value>Appearance</value></data>
+  <data name="Settings_AppearanceKeywords" xml:space="preserve"><value>theme accent colour color dark light black density compact size font language</value></data>
+  <data name="Settings_AutoSave" xml:space="preserve"><value>Auto save</value></data>
+  <data name="Settings_AutoSaveAfter" xml:space="preserve"><value>After {0} s without typing</value></data>
+  <data name="Settings_AutoSaveImmediate" xml:space="preserve"><value>Almost immediately</value></data>
+  <data name="Settings_CheckingSource" xml:space="preserve"><value>Checking…</value></data>
+  <data name="Settings_CheckSource" xml:space="preserve"><value>Check</value></data>
+  <data name="Settings_CopyCommand" xml:space="preserve"><value>Copy command</value></data>
+  <data name="Settings_DarkPreview" xml:space="preserve"><value>Dark preview</value></data>
+  <data name="Settings_DarkPreviewDark" xml:space="preserve"><value>Always dark</value></data>
+  <data name="Settings_DarkPreviewFollow" xml:space="preserve"><value>Same as the app</value></data>
+  <data name="Settings_DarkPreviewHelp" xml:space="preserve"><value>The help that is delivered is always light.</value></data>
+  <data name="Settings_DarkPreviewLight" xml:space="preserve"><value>Always light</value></data>
+  <data name="Settings_Density" xml:space="preserve"><value>Density</value></data>
+  <data name="Settings_DensityCompact" xml:space="preserve"><value>Compact</value></data>
+  <data name="Settings_DensityNormal" xml:space="preserve"><value>Normal</value></data>
+  <data name="Settings_Diagnostics" xml:space="preserve"><value>Problems marked in the text</value></data>
+  <data name="Settings_DiagnosticsAll" xml:space="preserve"><value>Errors, warnings and suggestions</value></data>
+  <data name="Settings_DiagnosticsErrors" xml:space="preserve"><value>Errors only</value></data>
+  <data name="Settings_DiagnosticsWarnings" xml:space="preserve"><value>Errors and warnings</value></data>
+  <data name="Settings_Editor" xml:space="preserve"><value>Editor</value></data>
+  <data name="Settings_EditorKeywords" xml:space="preserve"><value>mode markdown visual vim spell checker spelling language diagnostics problems autosave saving width line</value></data>
+  <data name="Settings_FontExtraLarge" xml:space="preserve"><value>Extra large</value></data>
+  <data name="Settings_FontLarge" xml:space="preserve"><value>Large</value></data>
+  <data name="Settings_FontNormal" xml:space="preserve"><value>Normal</value></data>
+  <data name="Settings_FontSize" xml:space="preserve"><value>Editor font size</value></data>
+  <data name="Settings_FontSmall" xml:space="preserve"><value>Small</value></data>
+  <data name="Settings_Git" xml:space="preserve"><value>Git and GitLab</value></data>
+  <data name="Settings_GitKeywords" xml:space="preserve"><value>git gitlab token server project sign in session oauth credentials application</value></data>
+  <data name="Settings_InlineBlame" xml:space="preserve"><value>Who changed the line (inline blame)</value></data>
+  <data name="Settings_InlineBlameHelp" xml:space="preserve"><value>Faint at the end of the paragraph with the cursor: author, date and commit message. Never part of the text.</value></data>
+  <data name="Settings_Language" xml:space="preserve"><value>Interface language</value></data>
+  <data name="Settings_LanguageRestart" xml:space="preserve"><value>The new language applies after restarting the app.</value></data>
+  <data name="Settings_LastCheck" xml:space="preserve"><value>Last checked</value></data>
+  <data name="Settings_LineWidth" xml:space="preserve"><value>Line width</value></data>
+  <data name="Settings_McpProjectPlaceholder" xml:space="preserve"><value>&lt;project folder&gt;</value></data>
+  <data name="Settings_McpServer" xml:space="preserve"><value>MCP server for other assistants</value></data>
+  <data name="Settings_McpServerHelp" xml:space="preserve"><value>For an MCP-capable assistant without a plugin: this command starts the server for this project.</value></data>
+  <data name="Settings_MissingOAuthClient" xml:space="preserve"><value>The id of the application registered on {0} is missing: enter it in Settings, Account.</value></data>
+  <data name="Settings_NeverChecked" xml:space="preserve"><value>Not yet</value></data>
+  <data name="Settings_NoShortcut" xml:space="preserve"><value>No shortcut</value></data>
+  <data name="Settings_NotSignedInTo" xml:space="preserve"><value>Not signed in to {0}.</value></data>
+  <data name="Settings_OAuthApplication" xml:space="preserve"><value>GitLab application used to sign in to {0}</value></data>
+  <data name="Settings_OAuthApplicationHelp" xml:space="preserve"><value>Leave it empty to use the built-in one. For another: in GitLab, Preferences, Applications, a non-confidential application with the redirect address {0} and the scopes api, read_user and write_repository.</value></data>
+  <data name="Settings_OAuthClientBuiltIn" xml:space="preserve"><value>The one built into the app</value></data>
+  <data name="Settings_OAuthClientPlaceholder" xml:space="preserve"><value>Application ID of the registered application</value></data>
+  <data name="Settings_OAuthPort" xml:space="preserve"><value>Local sign-in port</value></data>
+  <data name="Settings_OAuthPortHelp" xml:space="preserve"><value>After signing in, the browser returns to the app on this port. It must match the redirect address registered in GitLab.</value></data>
+  <data name="Settings_OpenMode" xml:space="preserve"><value>Mode when opening a topic</value></data>
+  <data name="Settings_Preview" xml:space="preserve"><value>Preview</value></data>
+  <data name="Settings_PreviewKeywords" xml:space="preserve"><value>preview dark pdf web</value></data>
+  <data name="Settings_ProfileKeywords" xml:space="preserve"><value>account name user avatar session sign in</value></data>
+  <data name="Settings_ProfileNote" xml:space="preserve"><value>The name and picture are those of the GitLab account; commits and reviews are signed with them.</value></data>
+  <data name="Settings_RecordShortcutTip" xml:space="preserve"><value>Click and type the new shortcut. Esc cancels, Delete removes it.</value></data>
+  <data name="Settings_RestartNow" xml:space="preserve"><value>Restart now</value></data>
+  <data name="Settings_RestoreDefault" xml:space="preserve"><value>Restore default</value></data>
+  <data name="Settings_RestoreShortcut" xml:space="preserve"><value>Original shortcut</value></data>
+  <data name="Settings_Search" xml:space="preserve"><value>Search settings</value></data>
+  <data name="Settings_SearchShortcut" xml:space="preserve"><value>Search command or keyboard shortcut</value></data>
+  <data name="Settings_SessionNote" xml:space="preserve"><value>Textra uses your operating system’s secure storage. If secure storage is unavailable, you’ll need to sign in again after closing Textra. Git uses the same credentials for push and pull. GITLAB_TOKEN takes precedence.</value></data>
+  <data name="Settings_ShortcutTaken" xml:space="preserve"><value>{0} was assigned to "{1}", which is left without a shortcut.</value></data>
+  <data name="Settings_ShortcutsKeywords" xml:space="preserve"><value>shortcuts keyboard keys record keybindings</value></data>
+  <data name="Settings_ShowPreview" xml:space="preserve"><value>Show the preview</value></data>
+  <data name="Settings_ShowPreviewHelp" xml:space="preserve"><value>The preview follows the editor's cursor and the editor follows clicks in the preview.</value></data>
+  <data name="Settings_SignedInBrowser" xml:space="preserve"><value>Signed in to {0} in the browser</value></data>
+  <data name="Settings_SignedInToken" xml:space="preserve"><value>Connected to {0} with a personal access token</value></data>
+  <data name="Settings_Spelling" xml:space="preserve"><value>Spell checker</value></data>
+  <data name="Settings_SpellingHelp" xml:space="preserve"><value>Uses the Windows dictionary for the manual's language (language: es or en in manual.yml) and the project's, dictionary.txt. Unknown words are underlined and listed in Problems, with suggestions.</value></data>
+  <data name="Settings_Theme" xml:space="preserve"><value>Theme</value></data>
+  <data name="Settings_ThemeSystem" xml:space="preserve"><value>System</value></data>
+  <data name="Settings_TypeShortcut" xml:space="preserve"><value>Type…</value></data>
+  <data name="Settings_Updates" xml:space="preserve"><value>Updates</value></data>
+  <data name="Settings_UpdatesHelp" xml:space="preserve"><value>The app looks for new versions when it starts, once a day, and lets you know when there is one.</value></data>
+  <data name="Settings_UpdatesKeywords" xml:space="preserve"><value>update updates version installer packages</value></data>
+  <data name="Settings_UpdatesSource" xml:space="preserve"><value>Where updates come from</value></data>
+  <data name="Settings_UpdatesSourceHelp" xml:space="preserve"><value>By default, the editor's project on GitLab. Change it only if you are told to; "Restore default" puts it back.</value></data>
+  <data name="Settings_UseToken" xml:space="preserve"><value>Use a personal access token…</value></data>
+  <data name="Settings_Version" xml:space="preserve"><value>Version</value></data>
+  <data name="Settings_Vim" xml:space="preserve"><value>Vim mode</value></data>
+  <data name="Settings_VimCursorBlink" xml:space="preserve"><value>Blink Vim cursor when idle</value></data>
+  <data name="Settings_VimCursorBlinkHelp" xml:space="preserve"><value>The block cursor in the Avalonia editor starts blinking after one second of inactivity.</value></data>
+  <data name="Settings_VimHelp" xml:space="preserve"><value>Vim keys in the visual editor and in Markdown mode; Esc goes back to normal mode, :w saves.</value></data>
+  <data name="Settings_WidthFull" xml:space="preserve"><value>All the space</value></data>
+  <data name="Settings_WidthNarrow" xml:space="preserve"><value>Narrow</value></data>
+  <data name="Settings_WidthNormal" xml:space="preserve"><value>Normal</value></data>
+  <data name="Settings_WidthWide" xml:space="preserve"><value>Wide</value></data>
+  <data name="Shared_Chapters" xml:space="preserve"><value>Shared chapters</value></data>
+  <data name="Shared_ChaptersHint" xml:space="preserve"><value>A whole chapter, with its subtopics, that several manuals include in their contents.</value></data>
+  <data name="Shared_DeleteConfirm" xml:space="preserve"><value>«{0}» is not used in any topic. Delete it?</value></data>
+  <data name="Shared_DeleteTitle" xml:space="preserve"><value>Delete Reusable Snippet</value></data>
+  <data name="Shared_Images" xml:space="preserve"><value>Shared images</value></data>
+  <data name="Shared_ImagesHint" xml:space="preserve"><value>Images every manual of the project can use (shared/images).</value></data>
+  <data name="Shared_IncludeHere" xml:space="preserve"><value>Include in this manual</value></data>
+  <data name="Shared_InsertHere" xml:space="preserve"><value>Insert in this topic</value></data>
+  <data name="Shared_Intro" xml:space="preserve"><value>What is here is written once and used in several places: a change shows in all of them. Right-click an item to see where it is used.</value></data>
+  <data name="Shared_NewSnippet" xml:space="preserve"><value>New reusable snippet</value></data>
+  <data name="Shared_NewSnippetTitle" xml:space="preserve"><value>New Reusable Snippet</value></data>
+  <data name="Shared_NoSnippets" xml:space="preserve"><value>There are no reusable snippets yet. Create one with +, then insert it in a topic with Insert › Reusable snippet.</value></data>
+  <data name="Shared_NotInThisManual" xml:space="preserve"><value>Not in this manual: click to include it.</value></data>
+  <data name="Shared_ShowImages" xml:space="preserve"><value>Show in Images</value></data>
+  <data name="Shared_ShowInIndex" xml:space="preserve"><value>Show in the contents</value></data>
+  <data name="Shared_Snippets" xml:space="preserve"><value>Reusable snippets</value></data>
+  <data name="Shared_SnippetsHint" xml:space="preserve"><value>A piece of text (a warning, some steps) that several topics insert. It is edited here, once.</value></data>
+  <data name="Shared_SnippetTitle" xml:space="preserve"><value>What it is (for example: Warning before deleting)</value></data>
+  <data name="Shared_Unused" xml:space="preserve"><value>not used</value></data>
+  <data name="Shared_UsedIn" xml:space="preserve"><value>in {0} topics</value></data>
+  <data name="Shared_UsedInManuals" xml:space="preserve"><value>in {0} topics of {1} manuals</value></data>
+  <data name="Shared_UsedInOne" xml:space="preserve"><value>in 1 topic</value></data>
+  <data name="Shared_WhereUsed" xml:space="preserve"><value>Where it is used</value></data>
+  <data name="Shell_Application" xml:space="preserve"><value>Application</value></data>
+  <data name="Shell_Back" xml:space="preserve"><value>Back</value></data>
+  <data name="Shell_BlameOff" xml:space="preserve"><value>Inline blame off</value></data>
+  <data name="Shell_BlameOn" xml:space="preserve"><value>Inline blame on</value></data>
+  <data name="Shell_ChangeToken" xml:space="preserve"><value>Change token…</value></data>
+  <data name="Shell_CheckingToken" xml:space="preserve"><value>Checking the token…</value></data>
+  <data name="Shell_CollapsePanel" xml:space="preserve"><value>Collapse panel</value></data>
+  <data name="Shell_Copied" xml:space="preserve"><value>Copied</value></data>
+  <data name="Shell_CouldNotComplete" xml:space="preserve"><value>Could not complete</value></data>
+  <data name="Shell_CreateToken" xml:space="preserve"><value>Create the token on GitLab</value></data>
+  <data name="Shell_CurrentBranch" xml:space="preserve"><value>Current branch</value></data>
+  <data name="Shell_CursorLine" xml:space="preserve"><value>Cursor line</value></data>
+  <data name="Shell_DiagramErrorAtLine" xml:space="preserve"><value>Line {0}: {1}</value></data>
+  <data name="Shell_DownloadManualMenu" xml:space="preserve"><value>Download a manual…</value></data>
+  <data name="Shell_DragToResize" xml:space="preserve"><value>Drag to change the height</value></data>
+  <data name="Shell_EditorDidNotStart" xml:space="preserve"><value>The editor did not start. It needs Microsoft Edge's WebView2 component.</value></data>
+  <data name="Shell_ExpandPanel" xml:space="preserve"><value>Expand panel</value></data>
+  <data name="Shell_Figures_One" xml:space="preserve"><value>{0} figure</value></data>
+  <data name="Shell_Figures_Other" xml:space="preserve"><value>{0} figures</value></data>
+  <data name="Shell_FilterIndex" xml:space="preserve"><value>Filter the index</value></data>
+  <data name="Shell_FixAllTip" xml:space="preserve"><value>Apply an automatic fix to several topics</value></data>
+  <data name="Shell_Forward" xml:space="preserve"><value>Forward</value></data>
+  <data name="Shell_GitLabAccount" xml:space="preserve"><value>GitLab account</value></data>
+  <data name="Shell_GitLabSession" xml:space="preserve"><value>GitLab session</value></data>
+  <data name="Shell_LanguageEnglish" xml:space="preserve"><value>English</value></data>
+  <data name="Shell_LanguageSpanish" xml:space="preserve"><value>Spanish</value></data>
+  <data name="Shell_LastChange" xml:space="preserve"><value>{0}, {1}</value></data>
+  <data name="Shell_LastChangeTip" xml:space="preserve"><value>Last change to this topic: «{0}» ({1}, {2}). Click for its history.</value></data>
+  <data name="Shell_Line" xml:space="preserve"><value>Line {0}</value></data>
+  <data name="Shell_ManualAndProject" xml:space="preserve"><value>Manual and project</value></data>
+  <data name="Shell_ManualDataMenu" xml:space="preserve"><value>Manual details…</value></data>
+  <data name="Shell_ManualSummary" xml:space="preserve"><value>{0}, {1}</value></data>
+  <data name="Shell_Maximize" xml:space="preserve"><value>Maximize</value></data>
+  <data name="Shell_Minimize" xml:space="preserve"><value>Minimize</value></data>
+  <data name="Shell_ModeVisual" xml:space="preserve"><value>Visual</value></data>
+  <data name="Shell_NewProjectMenu" xml:space="preserve"><value>New project…</value></data>
+  <data name="Shell_NoProject" xml:space="preserve"><value>No project</value></data>
+  <data name="Shell_NoProjectHint" xml:space="preserve"><value>No project: use the selector in the title bar to open or download one.</value></data>
+  <data name="Shell_NotSignedIn" xml:space="preserve"><value>Not signed in to GitLab</value></data>
+  <data name="Shell_OAuthApplicationId" xml:space="preserve"><value>ID of the application registered on {0} ("Application ID")</value></data>
+  <data name="Shell_OAuthWaiting" xml:space="preserve"><value>GitLab has opened in the browser. When you authorize access on {0}, the session starts here.</value></data>
+  <data name="Shell_OpenHere" xml:space="preserve"><value>Open here</value></data>
+  <data name="Shell_OpenInNewWindow" xml:space="preserve"><value>Open in another window</value></data>
+  <data name="Shell_OpenProjectFolderMenu" xml:space="preserve"><value>Open project folder…</value></data>
+  <data name="Shell_OpenProjectInGitLab" xml:space="preserve"><value>Open the project in GitLab</value></data>
+  <data name="Shell_ProblemsHeader" xml:space="preserve"><value>PROBLEMS</value></data>
+  <data name="Shell_ProblemsUngrouped" xml:space="preserve"><value>Group problems: not grouped</value></data>
+  <data name="Shell_ProjectNotInGitLab" xml:space="preserve"><value>The project is not on GitLab</value></data>
+  <data name="Shell_PublishToGitLabMenu" xml:space="preserve"><value>Upload the project to GitLab…</value></data>
+  <data name="Shell_SavedAt" xml:space="preserve"><value>Saved {0}</value></data>
+  <data name="Shell_ShowErrors" xml:space="preserve"><value>Show errors</value></data>
+  <data name="Shell_ShowNotes" xml:space="preserve"><value>Show suggestions and notes</value></data>
+  <data name="Shell_ShowSpelling" xml:space="preserve"><value>Show words that are not in the dictionary</value></data>
+  <data name="Shell_ShowWarnings" xml:space="preserve"><value>Show warnings</value></data>
+  <data name="Shell_SideCommits" xml:space="preserve"><value>COMMITS</value></data>
+  <data name="Shell_SideImages" xml:space="preserve"><value>IMAGES</value></data>
+  <data name="Shell_SideIndex" xml:space="preserve"><value>INDEX</value></data>
+  <data name="Shell_SideMergeRequests" xml:space="preserve"><value>MERGE REQUESTS</value></data>
+  <data name="Shell_SideSearch" xml:space="preserve"><value>SEARCH</value></data>
+  <data name="Shell_SideShared" xml:space="preserve"><value>SHARED</value></data>
+  <data name="Shell_SideWork" xml:space="preserve"><value>GIT</value></data>
+  <data name="Shell_SignedInAs" xml:space="preserve"><value>Signed in as {0} (@{1}).</value></data>
+  <data name="Shell_SignInWithGitLab" xml:space="preserve"><value>Sign in with GitLab</value></data>
+  <data name="Shell_SignInWithGitLabMenu" xml:space="preserve"><value>Sign in with GitLab…</value></data>
+  <data name="Shell_SignInWithToken" xml:space="preserve"><value>Sign in with a token…</value></data>
+  <data name="Shell_SignOut" xml:space="preserve"><value>Sign out</value></data>
+  <data name="Shell_SpellingLanguage" xml:space="preserve"><value>Spell checker language</value></data>
+  <data name="Shell_SwitchAccount" xml:space="preserve"><value>Switch account…</value></data>
+  <data name="Shell_TokenField" xml:space="preserve"><value>Personal access token (starts with glpat-)</value></data>
+  <data name="Shell_TokenHelp" xml:space="preserve"><value>The app talks to GitLab with a personal access token of yours. Create it on GitLab with the "api" scope (the button opens the page with the name and scope already filled in), copy it and paste it here. It is kept encrypted with your Windows account.</value></data>
+  <data name="Shell_TokenRejected" xml:space="preserve"><value>GitLab does not accept the token: {0}</value></data>
+  <data name="Shell_Topics_One" xml:space="preserve"><value>{0} topic</value></data>
+  <data name="Shell_Topics_Other" xml:space="preserve"><value>{0} topics</value></data>
+  <data name="Shell_UpdateAndRestart" xml:space="preserve"><value>Update and restart</value></data>
+  <data name="Shell_UpdateLater" xml:space="preserve"><value>Later</value></data>
+  <data name="Shell_ViewProfile" xml:space="preserve"><value>View profile in GitLab</value></data>
+  <data name="Shell_VimMode" xml:space="preserve"><value>Vim mode</value></data>
+  <data name="Shell_VimOff" xml:space="preserve"><value>Vim mode off</value></data>
+  <data name="Shell_VimOn" xml:space="preserve"><value>Vim mode on (in Markdown mode)</value></data>
+  <data name="Shell_WorkInProgress" xml:space="preserve"><value>Work in progress</value></data>
+  <data name="Switcher_OpenEntry" xml:space="preserve"><value>Open {0}</value></data>
+  <data name="Switcher_OpenTopics" xml:space="preserve"><value>Open Topics</value></data>
+  <data name="Switcher_SeparateWindow" xml:space="preserve"><value>Separate window</value></data>
+  <data name="Tabs_CloseGroup" xml:space="preserve"><value>Close Group</value></data>
+  <data name="Tabs_CloseOthers" xml:space="preserve"><value>Close Others</value></data>
+  <data name="Tabs_CopyPath" xml:space="preserve"><value>Copy Path</value></data>
+  <data name="Tabs_Home" xml:space="preserve"><value>Home</value></data>
+  <data name="Tabs_MoveBackToMainWindow" xml:space="preserve"><value>Move Back to Main Window</value></data>
+  <data name="Tabs_MoveIntoNewWindow" xml:space="preserve"><value>Move into New Window</value></data>
+  <data name="Tabs_MoveIntoNextGroup" xml:space="preserve"><value>Move into Next Group</value></data>
+  <data name="Tabs_NoTopicOpen" xml:space="preserve"><value>No topic open</value></data>
+  <data name="Tabs_NoTopicOpenHint" xml:space="preserve"><value>A topic from the contents, or {0} to search for it</value></data>
+  <data name="Tabs_OpenBelow" xml:space="preserve"><value>Open Below</value></data>
+  <data name="Tabs_OpenToTheRight" xml:space="preserve"><value>Open to the Right</value></data>
+  <data name="Tabs_PinTab" xml:space="preserve"><value>Pin Tab</value></data>
+  <data name="Tabs_PinnedTab" xml:space="preserve"><value>Pinned tab</value></data>
+  <data name="Tabs_RevealInContents" xml:space="preserve"><value>Reveal in Contents</value></data>
+  <data name="Tabs_TabName" xml:space="preserve"><value>Tab {0}</value></data>
+  <data name="Tabs_TipAddedSinceCommit" xml:space="preserve"><value>{0}
+New since the last commit</value></data>
+  <data name="Tabs_TipModifiedSinceCommit" xml:space="preserve"><value>{0}
+Modified since the last commit</value></data>
+  <data name="Tabs_UnpinTab" xml:space="preserve"><value>Unpin Tab</value></data>
+  <data name="Team_AccountAndServer" xml:space="preserve"><value>Account and server</value></data>
+  <data name="Team_AccountLocalProject" xml:space="preserve"><value>{0} · local project</value></data>
+  <data name="Team_AlreadyOnServer" xml:space="preserve"><value>The project is already on a server: {0}</value></data>
+  <data name="Team_AppVersion" xml:space="preserve"><value>Application version</value></data>
+  <data name="Team_ApprovedBy" xml:space="preserve"><value>Approved by</value></data>
+  <data name="Team_AuthorizedBy" xml:space="preserve"><value>Authorized by</value></data>
+  <data name="Team_BranchCreated" xml:space="preserve"><value>Branch created: {0}</value></data>
+  <data name="Team_BranchFrom" xml:space="preserve"><value>Start from</value></data>
+  <data name="Team_BranchName" xml:space="preserve"><value>Branch name (fix/typo) or what it is for, in words</value></data>
+  <data name="Team_BranchUncommitted" xml:space="preserve"><value>{0} · {1} uncommitted</value></data>
+  <data name="Team_ChangesBeforeGitLabMessage" xml:space="preserve"><value>Changes before uploading the project to GitLab</value></data>
+  <data name="Team_ChooseFolder" xml:space="preserve"><value>Choose Folder…</value></data>
+  <data name="Team_Classification" xml:space="preserve"><value>Classification</value></data>
+  <data name="Team_Code" xml:space="preserve"><value>Code</value></data>
+  <data name="Team_Commit" xml:space="preserve"><value>Commit</value></data>
+  <data name="Team_CommitMessageField" xml:space="preserve"><value>Commit message: what has changed (one line)</value></data>
+  <data name="Team_CommitToNewBranch" xml:space="preserve"><value>Commit to a New Branch</value></data>
+  <data name="Team_CommittedOnBranch" xml:space="preserve"><value>Committed on branch {0}</value></data>
+  <data name="Team_Committing" xml:space="preserve"><value>Committing…</value></data>
+  <data name="Team_ConflictsResolved" xml:space="preserve"><value>Conflicts resolved and merge pushed.</value></data>
+  <data name="Team_Conflicts_One" xml:space="preserve"><value>Conflicts in 1 file</value></data>
+  <data name="Team_Conflicts_Other" xml:space="preserve"><value>Conflicts in {0} files</value></data>
+  <data name="Team_CreateMergeRequest" xml:space="preserve"><value>Create Merge Request</value></data>
+  <data name="Team_CreatePrivateProject" xml:space="preserve"><value>Create Private Project</value></data>
+  <data name="Team_CreatingInGitLab" xml:space="preserve"><value>Creating the project in GitLab…</value></data>
+  <data name="Team_Date" xml:space="preserve"><value>Date</value></data>
+  <data name="Team_DefaultGitLabName" xml:space="preserve"><value>Manuals {0}</value></data>
+  <data name="Team_DefaultManualTitle" xml:space="preserve"><value>User Manual</value></data>
+  <data name="Team_Dossier" xml:space="preserve"><value>Dossier</value></data>
+  <data name="Team_DownloadManual" xml:space="preserve"><value>Download Manual</value></data>
+  <data name="Team_DownloadedRepoHasNoProject" xml:space="preserve"><value>The downloaded repository does not contain project.yml.</value></data>
+  <data name="Team_Downloading" xml:space="preserve"><value>Downloading…</value></data>
+  <data name="Team_FirstCommitMessage" xml:space="preserve"><value>New project</value></data>
+  <data name="Team_FirstManualTitle" xml:space="preserve"><value>Title of the first manual</value></data>
+  <data name="Team_FolderForManuals" xml:space="preserve"><value>Folder to save the manuals in</value></data>
+  <data name="Team_FolderForProject" xml:space="preserve"><value>Folder to create the project in</value></data>
+  <data name="Team_FolderHasNoProject" xml:space="preserve"><value>The folder does not contain project.yml.</value></data>
+  <data name="Team_FolderWithProject" xml:space="preserve"><value>Folder with project.yml</value></data>
+  <data name="Team_FromCurrent" xml:space="preserve"><value>The current commit of {0}</value></data>
+  <data name="Team_FromMain" xml:space="preserve"><value>{0} (updated from the server)</value></data>
+  <data name="Team_GenericTemplate" xml:space="preserve"><value>Generic</value></data>
+  <data name="Team_HelpTitle" xml:space="preserve"><value>Help title</value></data>
+  <data name="Team_InternalCode" xml:space="preserve"><value>Internal code</value></data>
+  <data name="Team_MainBranch" xml:space="preserve"><value>Main branch (main)</value></data>
+  <data name="Team_ManualDetails" xml:space="preserve"><value>Manual Details</value></data>
+  <data name="Team_MergeRequestCreated" xml:space="preserve"><value>Merge Request Created</value></data>
+  <data name="Team_MergeRequestCreatedNumber" xml:space="preserve"><value>Merge request created: !{0}</value></data>
+  <data name="Team_MergeRequestNeedsBranch" xml:space="preserve"><value>A merge request comes from a branch other than main. Create one with «New Branch».</value></data>
+  <data name="Team_MoveToGitLab" xml:space="preserve"><value>Upload the project to GitLab</value></data>
+  <data name="Team_NameInGitLab" xml:space="preserve"><value>Name in GitLab</value></data>
+  <data name="Team_NewBranch" xml:space="preserve"><value>New Branch</value></data>
+  <data name="Team_NewProject" xml:space="preserve"><value>New Project</value></data>
+  <data name="Team_NoGitLabConnection" xml:space="preserve"><value>No connection to GitLab. A project with a server and a signed-in session are needed (Settings, Git and GitLab).</value></data>
+  <data name="Team_NoVersionControl" xml:space="preserve"><value>No version control</value></data>
+  <data name="Team_NotSignedIn" xml:space="preserve"><value>Not signed in to GitLab</value></data>
+  <data name="Team_NotSignedInShort" xml:space="preserve"><value>Not signed in to GitLab.</value></data>
+  <data name="Team_NotSignedInSignIn" xml:space="preserve"><value>Not signed in to GitLab. Sign in first (Settings, Git and GitLab).</value></data>
+  <data name="Team_OpenProjectTemplate" xml:space="preserve"><value>The open project's</value></data>
+  <data name="Team_PdfTemplate" xml:space="preserve"><value>PDF document template</value></data>
+  <data name="Team_PreparedBy" xml:space="preserve"><value>Prepared by</value></data>
+  <data name="Team_PrivateProjectCreated" xml:space="preserve"><value>Private project created in GitLab: {0}</value></data>
+  <data name="Team_PrivateProjectNote" xml:space="preserve"><value>The project is private: only the members added in GitLab can see it.
+{0}</value></data>
+  <data name="Team_Project" xml:space="preserve"><value>Project</value></data>
+  <data name="Team_ProjectCreatedIn" xml:space="preserve"><value>Project created in {0}</value></data>
+  <data name="Team_ProjectInGitLab" xml:space="preserve"><value>Project in GitLab</value></data>
+  <data name="Team_ProjectName" xml:space="preserve"><value>Project name</value></data>
+  <data name="Team_ProjectPath" xml:space="preserve"><value>Address (project path)</value></data>
+  <data name="Team_PublishEdition" xml:space="preserve"><value>Publish release on GitLab</value></data>
+  <data name="Team_PublishFromMain" xml:space="preserve"><value>Releases are published from main. The app will switch to that branch and pull its commits from the server.</value></data>
+  <data name="Team_Pushing" xml:space="preserve"><value>Pushing…</value></data>
+  <data name="Team_PushingMain" xml:space="preserve"><value>Pushing main…</value></data>
+  <data name="Team_RepositoryAddress" xml:space="preserve"><value>Address of the manuals repository</value></data>
+  <data name="Team_ShortName" xml:space="preserve"><value>Short name (page footer)</value></data>
+  <data name="Team_Subtitle" xml:space="preserve"><value>Subtitle</value></data>
+  <data name="Team_SwitchToMain" xml:space="preserve"><value>Switch to main</value></data>
+  <data name="Team_ToPull" xml:space="preserve"><value>{0} to pull</value></data>
+  <data name="Team_ToPush" xml:space="preserve"><value>{0} to push</value></data>
+  <data name="Team_UncommittedChanges" xml:space="preserve"><value>There are uncommitted changes. Use «Commit» first.</value></data>
+  <data name="Team_UpdateCanceled" xml:space="preserve"><value>Update canceled.</value></data>
+  <data name="Team_UpdateUnfinished" xml:space="preserve"><value>The update is still unfinished: there are conflicts left to resolve.</value></data>
+  <data name="Team_Updating" xml:space="preserve"><value>Updating…</value></data>
+  <data name="Team_Version" xml:space="preserve"><value>Version</value></data>
+  <data name="Theme_AccentBlue" xml:space="preserve"><value>Blue</value></data>
+  <data name="Theme_AccentRed" xml:space="preserve"><value>Red</value></data>
+  <data name="Theme_AccentGray" xml:space="preserve"><value>Gray</value></data>
+  <data name="Theme_AccentGreen" xml:space="preserve"><value>Green</value></data>
+  <data name="Theme_AccentOrange" xml:space="preserve"><value>Orange</value></data>
+  <data name="Theme_AccentPurple" xml:space="preserve"><value>Purple</value></data>
+  <data name="Theme_AccentTeal" xml:space="preserve"><value>Teal</value></data>
+  <data name="Theme_Black" xml:space="preserve"><value>Black</value></data>
+  <data name="Theme_Dark" xml:space="preserve"><value>Dark</value></data>
+  <data name="Theme_Light" xml:space="preserve"><value>Light</value></data>
+  <data name="Tiling_GroupSplitter" xml:space="preserve"><value>Group splitter</value></data>
+  <data name="Tools_Anchor" xml:space="preserve"><value>Anchor</value></data>
+  <data name="Tools_AnchorName" xml:space="preserve"><value>Name (links to «topic.md#name» lead to this point)</value></data>
+  <data name="Tools_AnchorPlace" xml:space="preserve"><value>Anchor «{0}»</value></data>
+  <data name="Tools_ConditionalBlock" xml:space="preserve"><value>Conditional Block</value></data>
+  <data name="Tools_FigureCaption" xml:space="preserve"><value>Figure caption</value></data>
+  <data name="Tools_FigureNumber" xml:space="preserve"><value>Figure {0}: {1}</value></data>
+  <data name="Tools_FigureReference" xml:space="preserve"><value>Figure Reference</value></data>
+  <data name="Tools_FiguresGoInTopics" xml:space="preserve"><value>Figures are inserted in topics, not in reusable snippets.</value></data>
+  <data name="Tools_ImageForFigure" xml:space="preserve"><value>Image for the Figure</value></data>
+  <data name="Tools_Images" xml:space="preserve"><value>Images</value></data>
+  <data name="Tools_InsertAndDraw" xml:space="preserve"><value>Insert and Draw</value></data>
+  <data name="Tools_LinkToPlace" xml:space="preserve"><value>Link to «{0}»</value></data>
+  <data name="Tools_LinkToTopic" xml:space="preserve"><value>Link to a Topic</value></data>
+  <data name="Tools_NewFigure" xml:space="preserve"><value>New Figure</value></data>
+  <data name="Tools_NewImage" xml:space="preserve"><value>New Image</value></data>
+  <data name="Tools_NoVariables" xml:space="preserve"><value>No variables are defined. Add them in «Manual Details».</value></data>
+  <data name="Tools_SharedContent" xml:space="preserve"><value>Reusable Snippets</value></data>
+  <data name="Tools_TopicStart" xml:space="preserve"><value>Start of the topic</value></data>
+  <data name="Tools_Variable" xml:space="preserve"><value>Variable</value></data>
+  <data name="Tools_Variables" xml:space="preserve"><value>Variables</value></data>
+  <data name="TopicNode_AddedSinceCommit" xml:space="preserve"><value>New since the last commit</value></data>
+  <data name="TopicNode_Approved" xml:space="preserve"><value>Approved</value></data>
+  <data name="TopicNode_ChangesInside" xml:space="preserve"><value>Has changes inside</value></data>
+  <data name="TopicNode_DeletedSinceCommit" xml:space="preserve"><value>Deleted since the last commit</value></data>
+  <data name="TopicNode_Draft" xml:space="preserve"><value>Draft</value></data>
+  <data name="TopicNode_Excluded" xml:space="preserve"><value>Not published in this manual (its conditions are not active)</value></data>
+  <data name="TopicNode_Hidden" xml:space="preserve"><value>Hidden</value></data>
+  <data name="TopicNode_InReview" xml:space="preserve"><value>In review</value></data>
+  <data name="TopicNode_ModifiedSinceCommit" xml:space="preserve"><value>Modified since the last commit</value></data>
+  <data name="TopicNode_NoStatus" xml:space="preserve"><value>No status</value></data>
+  <data name="TopicNode_SharedChapter" xml:space="preserve"><value>Shared chapter: shared/{0}</value></data>
+  <data name="Tree_AlreadyIncluded" xml:space="preserve"><value>already in this manual</value></data>
+  <data name="Tree_CollapseAll" xml:space="preserve"><value>Collapse All</value></data>
+  <data name="Tree_Conditions" xml:space="preserve"><value>Conditions…</value></data>
+  <data name="Tree_CopyLink" xml:space="preserve"><value>Copy Link to Topic</value></data>
+  <data name="Tree_Delete" xml:space="preserve"><value>Delete…</value></data>
+  <data name="Tree_DeleteBrokenLinks" xml:space="preserve"><value>{0}
+
+Links that will break, from:
+{1}</value></data>
+  <data name="Tree_DeleteConfirm" xml:space="preserve"><value>“{0}” will be deleted.</value></data>
+  <data name="Tree_DeleteConfirmBranch_One" xml:space="preserve"><value>“{0}” and its subtopic will be deleted.</value></data>
+  <data name="Tree_DeleteConfirmBranch_Other" xml:space="preserve"><value>“{0}” and its {1} subtopics will be deleted.</value></data>
+  <data name="Tree_DeleteTitle" xml:space="preserve"><value>Delete Topic</value></data>
+  <data name="Tree_EditShared" xml:space="preserve"><value>Edit Reusable Snippet…</value></data>
+  <data name="Tree_ExpandAll" xml:space="preserve"><value>Expand All</value></data>
+  <data name="Tree_Home" xml:space="preserve"><value>Home</value></data>
+  <data name="Tree_IncludeButton" xml:space="preserve"><value>Include</value></data>
+  <data name="Tree_IncludeChapter" xml:space="preserve"><value>Include Shared Chapter…</value></data>
+  <data name="Tree_IncludeChapterTitle" xml:space="preserve"><value>Include Shared Chapter</value></data>
+  <data name="Tree_MoveDown" xml:space="preserve"><value>Move Down</value></data>
+  <data name="Tree_MoveUp" xml:space="preserve"><value>Move Up</value></data>
+  <data name="Tree_NewSubtopic" xml:space="preserve"><value>New Subtopic</value></data>
+  <data name="Tree_NewTopic" xml:space="preserve"><value>New Topic</value></data>
+  <data name="Tree_NoSharedChapters" xml:space="preserve"><value>The project has no shared chapters yet. To create one, right-click a chapter of a manual and choose «Make Shared Chapter».</value></data>
+  <data name="Tree_NoStatus" xml:space="preserve"><value>No status</value></data>
+  <data name="Tree_Rename" xml:space="preserve"><value>Rename…</value></data>
+  <data name="Tree_RenameButton" xml:space="preserve"><value>Rename</value></data>
+  <data name="Tree_RenameTitle" xml:space="preserve"><value>Rename Topic</value></data>
+  <data name="Tree_ShareChapter" xml:space="preserve"><value>Make Shared Chapter</value></data>
+  <data name="Tree_ShareChapterButton" xml:space="preserve"><value>Make Shared</value></data>
+  <data name="Tree_ShareChapterConfirm" xml:space="preserve"><value>«{0}» ({1} topics with its subtopics) moves to the project's shared folder, with its images. Other manuals can then include it with «Include Shared Chapter…», and a change made in one manual shows in all of them.</value></data>
+  <data name="Tree_ShareChapterTitle" xml:space="preserve"><value>Make Shared Chapter</value></data>
+  <data name="Tree_ShowHistory" xml:space="preserve"><value>Show History</value></data>
+  <data name="Tree_Status" xml:space="preserve"><value>Status</value></data>
+  <data name="Tree_StatusApproved" xml:space="preserve"><value>Approved</value></data>
+  <data name="Tree_StatusDraft" xml:space="preserve"><value>Draft</value></data>
+  <data name="Tree_StatusReview" xml:space="preserve"><value>In review</value></data>
+  <data name="Tree_SubtopicOf" xml:space="preserve"><value>Subtopic of “{0}”</value></data>
+  <data name="Tree_TitleField" xml:space="preserve"><value>Title</value></data>
+  <data name="Update_Available" xml:space="preserve"><value>A new version is available ({0})</value></data>
+  <data name="Update_CheckFailed" xml:space="preserve"><value>Couldn't check for updates: {0}</value></data>
+  <data name="Update_Confirm" xml:space="preserve"><value>A new version is available: {0} (you have {1}). It will be downloaded, then the app closes and the new version opens.</value></data>
+  <data name="Update_Downloading" xml:space="preserve"><value>Downloading version {0}…</value></data>
+  <data name="Update_NoSession" xml:space="preserve"><value>Sign in to GitLab to check for updates</value></data>
+  <data name="Update_NoSource" xml:space="preserve"><value>No update source</value></data>
+  <data name="Update_OnlyInstalled" xml:space="preserve"><value>Only the installed app can be updated</value></data>
+  <data name="Update_SourceFolderEmpty" xml:space="preserve"><value>The folder exists but has no update packages.</value></data>
+  <data name="Update_SourceFolderOk" xml:space="preserve"><value>OK: it has update packages.</value></data>
+  <data name="Update_SourceNotFound" xml:space="preserve"><value>It is not a GitLab project, a folder or an address that exists.</value></data>
+  <data name="Update_SourceNoVersions" xml:space="preserve"><value>The project answers but has no editor versions published.</value></data>
+  <data name="Update_SourceResponded" xml:space="preserve"><value>The address has no update packages (response {0}).</value></data>
+  <data name="Update_SourceVersions" xml:space="preserve"><value>OK: {0} versions published, the latest is {1}.</value></data>
+  <data name="Update_Title" xml:space="preserve"><value>Update</value></data>
+  <data name="Update_UpToDate" xml:space="preserve"><value>The app is up to date (version {0})</value></data>
+  <data name="Variables_Add" xml:space="preserve"><value>Add variable</value></data>
+  <data name="Variables_BadDefault" xml:space="preserve"><value>The default value of {0} does not suit its type.</value></data>
+  <data name="Variables_BadName" xml:space="preserve"><value>«{0}» is not a valid name: use letters, numbers, dots, hyphens or underscores, without spaces.</value></data>
+  <data name="Variables_Default" xml:space="preserve"><value>Default value</value></data>
+  <data name="Variables_DefaultHint" xml:space="preserve"><value>The value of the manuals that do not set their own.</value></data>
+  <data name="Variables_DescriptionPlaceholder" xml:space="preserve"><value>What it is for (optional)</value></data>
+  <data name="Variables_Hint" xml:space="preserve"><value>Write {{name}} in a topic to show a variable's value, or test it in a condition (platform = pda). Every manual has these variables: it takes the default value unless it sets its own.</value></data>
+  <data name="Variables_NamePlaceholder" xml:space="preserve"><value>for example platform</value></data>
+  <data name="Variables_NoName" xml:space="preserve"><value>A variable has no name.</value></data>
+  <data name="Variables_NoOptions" xml:space="preserve"><value>The variable {0} has no options.</value></data>
+  <data name="Variables_Options" xml:space="preserve"><value>Options</value></data>
+  <data name="Variables_OptionsHint" xml:space="preserve"><value>The values it can take: each manual chooses one from a list.</value></data>
+  <data name="Variables_OptionsPlaceholder" xml:space="preserve"><value>Type an option and press Enter…</value></data>
+  <data name="Variables_ProjectConditions" xml:space="preserve"><value>Conditions active in every manual</value></data>
+  <data name="Variables_ProjectConditionsHint" xml:space="preserve"><value>The conditional text and topics for these conditions are published in all the manuals of the project.</value></data>
+  <data name="Variables_Repeated" xml:space="preserve"><value>There are two variables named {0}.</value></data>
+  <data name="Variables_Title" xml:space="preserve"><value>Project Variables</value></data>
+  <data name="Variables_Type" xml:space="preserve"><value>Type</value></data>
+  <data name="Variables_TypeChoice" xml:space="preserve"><value>Options</value></data>
+  <data name="Variables_TypeDate" xml:space="preserve"><value>Date</value></data>
+  <data name="Variables_TypeNumber" xml:space="preserve"><value>Number</value></data>
+  <data name="Variables_TypeText" xml:space="preserve"><value>Text</value></data>
+  <data name="Variables_TypeVersion" xml:space="preserve"><value>Version</value></data>
+  <data name="StartScreen_ChooseProject" xml:space="preserve"><value>Choose one to download it to a folder on this computer.</value></data>
+  <data name="StartScreen_Download" xml:space="preserve"><value>Download…</value></data>
+  <data name="StartScreen_DownloadFromGitLab" xml:space="preserve"><value>Browse GitLab</value></data>
+  <data name="StartScreen_FilterProjects" xml:space="preserve"><value>Filter projects</value></data>
+  <data name="StartScreen_GitLabError" xml:space="preserve"><value>Could not reach GitLab: {0}</value></data>
+  <data name="StartScreen_GitLabProjects" xml:space="preserve"><value>PROJECTS ON GITLAB</value></data>
+  <data name="StartScreen_LoadingProjects" xml:space="preserve"><value>Loading GitLab projects…</value></data>
+  <data name="StartScreen_NewProject" xml:space="preserve"><value>Create a project</value></data>
+  <data name="StartScreen_NoProjects" xml:space="preserve"><value>This account has no projects on GitLab.</value></data>
+  <data name="StartScreen_NotSignedIn" xml:space="preserve"><value>Sign in to browse your projects or enter a repository URL.</value></data>
+  <data name="StartScreen_OpenFolder" xml:space="preserve"><value>Open project folder</value></data>
+  <data name="StartScreen_Recent" xml:space="preserve"><value>Recent projects</value></data>
+  <data name="StartScreen_SignIn" xml:space="preserve"><value>Sign in with GitLab</value></data>
+  <data name="Work_AheadBehind" xml:space="preserve"><value>↑{0} ↓{1}</value></data>
+  <data name="Work_Behind_One" xml:space="preserve"><value>1 new version on the server</value></data>
+  <data name="Work_Behind_Other" xml:space="preserve"><value>{0} new versions on the server</value></data>
+  <data name="Work_BranchDeleted" xml:space="preserve"><value>Branch {0} deleted.</value></data>
+  <data name="Work_Branches" xml:space="preserve"><value>BRANCHES</value></data>
+  <data name="Work_BranchGone" xml:space="preserve"><value>deleted on the server</value></data>
+  <data name="Work_ChangesTitle" xml:space="preserve"><value>CHANGES</value></data>
+  <data name="Work_Commit" xml:space="preserve"><value>Commit</value></data>
+  <data name="Work_CommitAll" xml:space="preserve"><value>Commit all changes</value></data>
+  <data name="Work_CommitAndPush" xml:space="preserve"><value>Commit and push</value></data>
+  <data name="Work_CommitPlaceholder" xml:space="preserve"><value>Commit message (Ctrl+Enter commits)</value></data>
+  <data name="Work_CommitStaged" xml:space="preserve"><value>Commit ({0})</value></data>
+  <data name="Work_Committed" xml:space="preserve"><value>Commit done.</value></data>
+  <data name="Work_CopyCommitId" xml:space="preserve"><value>Copy the commit id</value></data>
+  <data name="Work_CurrentBranch" xml:space="preserve"><value>CURRENT BRANCH</value></data>
+  <data name="Work_CurrentBranchIs" xml:space="preserve"><value>Current branch: {0}</value></data>
+  <data name="Work_CurrentBranchMark" xml:space="preserve"><value>current</value></data>
+  <data name="Work_DeleteAnyway" xml:space="preserve"><value>Delete anyway</value></data>
+  <data name="Work_DeleteBranch" xml:space="preserve"><value>Delete branch</value></data>
+  <data name="Work_DeleteBranchConfirm" xml:space="preserve"><value>Delete the local branch {0}? The branch on the server, if any, stays.</value></data>
+  <data name="Work_DeleteUnmergedConfirm" xml:space="preserve"><value>{0} has commits that are in no other branch and they would be lost. Delete it anyway?</value></data>
+  <data name="Work_Detached" xml:space="preserve"><value>Detached HEAD</value></data>
+  <data name="Work_Fetch" xml:space="preserve"><value>Fetch</value></data>
+  <data name="Work_Fetched" xml:space="preserve"><value>Fetch done.</value></data>
+  <data name="Work_Fetching" xml:space="preserve"><value>Fetching from the server…</value></data>
+  <data name="Work_HistoryTitle" xml:space="preserve"><value>LATEST COMMITS</value></data>
+  <data name="Work_HowItWorks" xml:space="preserve"><value>How it works</value></data>
+  <data name="Work_LoadingHistory" xml:space="preserve"><value>Reading the commits…</value></data>
+  <data name="Work_LoadingMergeRequests" xml:space="preserve"><value>Checking merge requests on GitLab…</value></data>
+  <data name="Work_LoadingRepository" xml:space="preserve"><value>Reading the repository…</value></data>
+  <data name="Work_LoadingServer" xml:space="preserve"><value>Checking GitLab…</value></data>
+  <data name="Work_LoadingTeam" xml:space="preserve"><value>Asking GitLab…</value></data>
+  <data name="Work_LocalOnly" xml:space="preserve"><value>The project is only on this computer. Upload it to GitLab so that others can edit it and review the changes.</value></data>
+  <data name="Work_Member" xml:space="preserve"><value>member</value></data>
+  <data name="Work_MergeButton" xml:space="preserve"><value>Merge</value></data>
+  <data name="Work_MergeConfirm" xml:space="preserve"><value>Merge {0} into {1} (git merge)? If they change the same lines, the conflicts window opens.</value></data>
+  <data name="Work_MergeInProgress" xml:space="preserve"><value>MERGE IN PROGRESS</value></data>
+  <data name="Work_MergeInProgressNote" xml:space="preserve"><value>Commits from the server conflict with your own. Until they are resolved you can't commit or push.</value></data>
+  <data name="Work_MergeInto" xml:space="preserve"><value>Merge into {0}</value></data>
+  <data name="Work_MergeRequest" xml:space="preserve"><value>Merge request !{0}</value></data>
+  <data name="Work_MergeRequestBy" xml:space="preserve"><value>{0} · merge request !{1}</value></data>
+  <data name="Work_MergeRequestChip" xml:space="preserve"><value>MR !{0}</value></data>
+  <data name="Work_MergeTitle" xml:space="preserve"><value>Merge branch</value></data>
+  <data name="Work_MoreCommit" xml:space="preserve"><value>More ways to commit</value></data>
+  <data name="Work_NoBranches" xml:space="preserve"><value>No branches yet: the first commit creates main.</value></data>
+  <data name="Work_NoChanges" xml:space="preserve"><value>No changes since the last commit</value></data>
+  <data name="Work_NoCommits" xml:space="preserve"><value>No commits yet.</value></data>
+  <data name="Work_NoMembers" xml:space="preserve"><value>No visible members.</value></data>
+  <data name="Work_NothingStagedConfirm" xml:space="preserve"><value>No change is staged. Commit all the changes ({0})?</value></data>
+  <data name="Work_NothingStagedTitle" xml:space="preserve"><value>Nothing staged</value></data>
+  <data name="Work_NoTopicCommits" xml:space="preserve"><value>No commits of this topic yet.</value></data>
+  <data name="Work_NotVersioned" xml:space="preserve"><value>The project isn't under version control.</value></data>
+  <data name="Work_NoUpstream" xml:space="preserve"><value>branch not on the server yet</value></data>
+  <data name="Work_OpenChip" xml:space="preserve"><value>Open</value></data>
+  <data name="Work_OpenInGitLab" xml:space="preserve"><value>Open in GitLab</value></data>
+  <data name="Work_OpenProjectInGitLab" xml:space="preserve"><value>Open the Project in GitLab</value></data>
+  <data name="Work_ProjectHistory" xml:space="preserve"><value>History of the project</value></data>
+  <data name="Work_Pull" xml:space="preserve"><value>Pull</value></data>
+  <data name="Work_Push" xml:space="preserve"><value>Push</value></data>
+  <data name="Work_Pushed" xml:space="preserve"><value>Push done: the server has this branch's commits.</value></data>
+  <data name="Work_ReleaseNote" xml:space="preserve"><value>Release the current commit or prepare and publish a new edition from the main branch.</value></data>
+  <data name="Work_ReleaseTitle" xml:space="preserve"><value>RELEASES</value></data>
+  <data name="Work_RemoteBranches" xml:space="preserve"><value>Only on the server (origin)</value></data>
+  <data name="Work_RestoreCommit" xml:space="preserve"><value>Restore This Commit</value></data>
+  <data name="Work_RestoreCommitTitle" xml:space="preserve"><value>Restore commit: {0}</value></data>
+  <data name="Work_SeeAllChanges" xml:space="preserve"><value>See changes</value></data>
+  <data name="Work_Server" xml:space="preserve"><value>SERVER</value></data>
+  <data name="Work_ServerError" xml:space="preserve"><value>Could not reach GitLab: {0}</value></data>
+  <data name="Work_Stage" xml:space="preserve"><value>Stage (git add)</value></data>
+  <data name="Work_StageAll" xml:space="preserve"><value>Stage all (git add)</value></data>
+  <data name="Work_StagedCount" xml:space="preserve"><value>{0} staged</value></data>
+  <data name="Work_StagedTitle" xml:space="preserve"><value>Staged ({0})</value></data>
+  <data name="Work_StageItem" xml:space="preserve"><value>Stage {0}</value></data>
+  <data name="Work_SwitchBranch" xml:space="preserve"><value>Switch to This Branch</value></data>
+  <data name="Work_SwitchNeedsCommit" xml:space="preserve"><value>There are uncommitted changes. Commit them before switching branches.</value></data>
+  <data name="Work_Team" xml:space="preserve"><value>TEAM</value></data>
+  <data name="Work_TeamNeedsGitLab" xml:space="preserve"><value>The people on the project show here once it is on GitLab.</value></data>
+  <data name="Work_TipBehind_One" xml:space="preserve"><value>Someone saved a version on the server. Bring it before you go on, so that you work on the latest.</value></data>
+  <data name="Work_TipBehind_Other" xml:space="preserve"><value>Others saved {0} versions on the server. Bring them before you go on, so that you work on the latest.</value></data>
+  <data name="Work_TipDraft_One" xml:space="preserve"><value>«{0}» changed and is still a draft. Change its status when it is ready.</value></data>
+  <data name="Work_TipDrafts_Other" xml:space="preserve"><value>{0} topics changed and are still drafts. Change their status when they are ready.</value></data>
+  <data name="Work_TipErrors_One" xml:space="preserve"><value>The manual has 1 error. Fix it before sending it for review.</value></data>
+  <data name="Work_TipErrors_Other" xml:space="preserve"><value>The manual has {0} errors. Fix them before sending it for review.</value></data>
+  <data name="Work_TipInReview" xml:space="preserve"><value>Your proposal !{0} is in review: the comments appear on GitLab.</value></data>
+  <data name="Work_TipOpen" xml:space="preserve"><value>Open</value></data>
+  <data name="Work_TipPush_One" xml:space="preserve"><value>1 version saved here is not in the proposal yet: the reviewers do not see it.</value></data>
+  <data name="Work_TipPush_Other" xml:space="preserve"><value>{0} versions saved here are not in the proposal yet: the reviewers do not see them.</value></data>
+  <data name="Work_TipReviews_One" xml:space="preserve"><value>A proposal is waiting for your review.</value></data>
+  <data name="Work_TipReviews_Other" xml:space="preserve"><value>{0} proposals are waiting for your review.</value></data>
+  <data name="Work_TipSee" xml:space="preserve"><value>See</value></data>
+  <data name="Work_UncommittedTitle" xml:space="preserve"><value>UNCOMMITTED CHANGES ({0})</value></data>
+  <data name="Work_Uncommitted_One" xml:space="preserve"><value>1 uncommitted change</value></data>
+  <data name="Work_Uncommitted_Other" xml:space="preserve"><value>{0} uncommitted changes</value></data>
+  <data name="Work_Unpushed_One" xml:space="preserve"><value>1 commit not pushed</value></data>
+  <data name="Work_Unpushed_Other" xml:space="preserve"><value>{0} commits not pushed</value></data>
+  <data name="Work_Unstage" xml:space="preserve"><value>Unstage (git restore --staged)</value></data>
+  <data name="Work_UnstageAll" xml:space="preserve"><value>Unstage all (git restore --staged)</value></data>
+  <data name="Work_UnstagedTitle" xml:space="preserve"><value>Changes ({0})</value></data>
+  <data name="Work_UnstageItem" xml:space="preserve"><value>Unstage {0}</value></data>
+  <data name="Work_ViewAsList" xml:space="preserve"><value>View as a list</value></data>
+  <data name="Work_ViewAsTree" xml:space="preserve"><value>View as a tree by folder</value></data>
+  <data name="Work_ViewChanges" xml:space="preserve"><value>View Changes</value></data>
+  <data name="Work_ViewCommit" xml:space="preserve"><value>View the commit's changes</value></data>
+  <data name="Work_ViewSinceCommit" xml:space="preserve"><value>View Changes Since This Commit</value></data>
+  <data name="Workflow_BeforeYouStart" xml:space="preserve"><value>Before you start</value></data>
+  <data name="Workflow_BranchText" xml:space="preserve"><value>You create a branch: a working copy separate from main, the main branch. Nobody else sees it until you push it.</value></data>
+  <data name="Workflow_BranchTitle" xml:space="preserve"><value>Branch</value></data>
+  <data name="Workflow_CommitsText" xml:space="preserve"><value>You write in the topics and, every so often, you commit: a checkpoint with a message that says what has changed.</value></data>
+  <data name="Workflow_CommitsTitle" xml:space="preserve"><value>Commits</value></data>
+  <data name="Workflow_GitLabWords" xml:space="preserve"><value>The words are GitLab's, so you will recognize them on the web too. In the editor, “/” opens the list of what you can insert: figures, tables, notices, links.</value></data>
+  <data name="Workflow_GotIt" xml:space="preserve"><value>Got it</value></data>
+  <data name="Workflow_HowItWorks" xml:space="preserve"><value>How it works</value></data>
+  <data name="Workflow_Intro" xml:space="preserve"><value>The manual lives in GitLab and is written by a team. Every change goes through these four steps:</value></data>
+  <data name="Workflow_LabelBranch" xml:space="preserve"><value>branch</value></data>
+  <data name="Workflow_LabelCommits" xml:space="preserve"><value>commits</value></data>
+  <data name="Workflow_LabelMerge" xml:space="preserve"><value>merge</value></data>
+  <data name="Workflow_MergeRequestText" xml:space="preserve"><value>The branch is pushed to GitLab with a merge request. Someone else on the team reviews the changes and approves it.</value></data>
+  <data name="Workflow_MergeRequestTitle" xml:space="preserve"><value>Merge request</value></data>
+  <data name="Workflow_MergeText" xml:space="preserve"><value>Once approved, the branch is merged into main. Editions of the manual are published from main.</value></data>
+  <data name="Workflow_MergeTitle" xml:space="preserve"><value>Merge into main</value></data>
+  <data name="Workflow_Step" xml:space="preserve"><value>Step {0}: {1}</value></data>
+  <data name="Workflow_StepCurrent" xml:space="preserve"><value>Step {0}: {1} (current)</value></data>
+  <data name="Workflow_WorkPanel" xml:space="preserve"><value>The Git panel shows which step you are at and the next action. This guide is also in the account menu, under “How it works”.</value></data>
+<data name="Vim_Index" xml:space="preserve"><value>Toggle index</value></data>
+  <data name="Vim_Hints" xml:space="preserve"><value>Show key hints after 300 ms</value></data>
+  <data name="Vim_Conflict" xml:space="preserve"><value>This sequence conflicts with another command.</value></data>
+  <data name="Vim_Help" xml:space="preserve"><value>Enter keys after the leader. Use ␣ for Space. Clear a sequence to unbind it.</value></data>
+  <data name="Vim_Leader" xml:space="preserve"><value>Leader key</value></data>
+  <data name="Vim_Reset" xml:space="preserve"><value>Restore Vim defaults</value></data>
+  <data name="Vim_Apply" xml:space="preserve"><value>Apply</value></data>
+<data name="Vim_PaneHelp" xml:space="preserve"><value>After the leader, press w then h / j / k / l to move left / down / up / right. Press w twice to cycle through visible panes.</value></data>
+  <data name="Vim_Panes" xml:space="preserve"><value>Panes</value></data>
+  <data name="Vim_Left" xml:space="preserve"><value>Focus left</value></data>
+  <data name="Vim_Right" xml:space="preserve"><value>Focus right</value></data>
+  <data name="Vim_Up" xml:space="preserve"><value>Focus above</value></data>
+  <data name="Vim_Down" xml:space="preserve"><value>Focus below</value></data>
+  <data name="Vim_Next" xml:space="preserve"><value>Next pane</value></data>
+  <data name="Editor_Find" xml:space="preserve"><value>Find in topic</value></data>
+  <data name="Editor_Replace" xml:space="preserve"><value>Replace</value></data>
+  <data name="Editor_All" xml:space="preserve"><value>Replace all</value></data>
+  <data name="Editor_Case" xml:space="preserve"><value>Match case</value></data>
+  <data name="Editor_Previous" xml:space="preserve"><value>Previous</value></data>
+  <data name="Pdf_Contents" xml:space="preserve"><value>Table of contents</value></data>
+  <data name="Pdf_Fit" xml:space="preserve"><value>Fit width</value></data>
+  <data name="Pdf_In" xml:space="preserve"><value>Zoom in</value></data>
+  <data name="Pdf_Out" xml:space="preserve"><value>Zoom out</value></data>
+  <data name="Pdf_Page" xml:space="preserve"><value>Page</value></data>
+  <data name="Export_Pdf" xml:space="preserve"><value>Export PDF</value></data>
+  <data name="Export_Help" xml:space="preserve"><value>Export HTML help (ZIP)</value></data>
+  <data name="Prepare_Title" xml:space="preserve"><value>Prepare edition</value></data>
+  <data name="Prepare_Save" xml:space="preserve"><value>Save edition</value></data>
+  <data name="Prepare_Explanation" xml:space="preserve"><value>Updates the version, date and history in manual.yml. Review and commit the changes when ready.</value></data>
+  <data name="Release_Current" xml:space="preserve"><value>Release current commit…</value></data>
+  <data name="Release_NoCommit" xml:space="preserve"><value>Commit the manual before releasing it.</value></data>
+  <data name="Release_Confirm" xml:space="preserve"><value>Build PDF and HTML help and tag commit {1} as {0}? {2} The branch will stay unchanged.</value></data>
+  <data name="Release_Local" xml:space="preserve"><value>The tag will stay local.</value></data>
+  <data name="Release_Push" xml:space="preserve"><value>The tag will be pushed to origin without creating a GitLab release.</value></data>
+  <data name="Release_GitLab" xml:space="preserve"><value>The tag will be pushed to origin and the files published on GitLab.</value></data>
+  <data name="Recovery_Title" xml:space="preserve"><value>Local history</value></data>
+  <data name="Recovery_SaveFailed" xml:space="preserve"><value>Could not save. Keep the editor open and retry.</value></data>
+  <data name="Recovery_Changed" xml:space="preserve"><value>File changed on disk. Review before saving.</value></data>
+  <data name="Recovery_Keep" xml:space="preserve"><value>Save my version</value></data>
+  <data name="Recovery_Discard" xml:space="preserve"><value>Reload from disk and keep your draft in local history?</value></data>
+  <data name="Recovery_Reload" xml:space="preserve"><value>Reload</value></data>
+  <data name="Recovery_Pending" xml:space="preserve"><value>Recover interrupted work</value></data>
+  <data name="Recovery_Confirm" xml:space="preserve"><value>Restore {2} file(s) to their state at {0:G}? This can replace or remove files. Current versions will be saved in local history.&#10;&#10;{1}</value></data>
+  <data name="Recovery_Restore" xml:space="preserve"><value>Restore</value></data>
+  <data name="Recovery_Empty" xml:space="preserve"><value>No local history yet.</value></data>
+  <data name="Release_Retry" xml:space="preserve"><value>Retry publication</value></data>
+  <data name="Studio_Outline" xml:space="preserve"><value>Outline</value></data>
+  <data name="Studio_References" xml:space="preserve"><value>References</value></data>
+  <data name="Studio_Back" xml:space="preserve"><value>Referenced by</value></data>
+  <data name="Studio_Links" xml:space="preserve"><value>Links and images</value></data>
+  <data name="Studio_Data" xml:space="preserve"><value>Variables and snippets</value></data>
+  <data name="Studio_Empty" xml:space="preserve"><value>No entries for this topic</value></data>
+  <data name="Studio_Output" xml:space="preserve"><value>Output</value></data>
+  <data name="Studio_Activity" xml:space="preserve"><value>Activity</value></data>
+  <data name="Studio_Import" xml:space="preserve"><value>Import…</value></data>
+  <data name="Studio_Export" xml:space="preserve"><value>Export…</value></data>
+  <data name="Studio_Again" xml:space="preserve"><value>Export again</value></data>
+  <data name="Studio_ImportHint" xml:space="preserve"><value>Help &amp; Manual, Markdown or another project</value></data>
+  <data name="Studio_Guide" xml:space="preserve"><value>Explore a sample manual</value></data>
+  <data name="Studio_GuideHint" xml:space="preserve"><value>Practice in a fresh, editable copy</value></data>
+  <data name="Studio_Language" xml:space="preserve"><value>Document language</value></data>
+  <data name="Studio_Template" xml:space="preserve"><value>Insert a writing template…</value></data>
+  <data name="Studio_Focus" xml:space="preserve"><value>Toggle writing focus</value></data>
+  <data name="Studio_Procedure" xml:space="preserve"><value>Procedure</value></data>
+  <data name="Studio_Prereq" xml:space="preserve"><value>Prerequisites</value></data>
+  <data name="Studio_Result" xml:space="preserve"><value>Expected result</value></data>
+  <data name="Studio_Trouble" xml:space="preserve"><value>Troubleshooting</value></data>
+  <data name="Studio_Cause" xml:space="preserve"><value>Cause</value></data>
+  <data name="Studio_Fix" xml:space="preserve"><value>Solution</value></data>
+  <data name="Studio_Setting" xml:space="preserve"><value>Parameter</value></data>
+  <data name="Studio_Default" xml:space="preserve"><value>Default</value></data>
+  <data name="Studio_Value" xml:space="preserve"><value>Description</value></data>
+  <data name="Studio_Key" xml:space="preserve"><value>Keyboard shortcut</value></data>
+  <data name="Studio_Warning" xml:space="preserve"><value>Warning</value></data>
+  <data name="Studio_Step" xml:space="preserve"><value>Step</value></data>
+  <data name="Studio_All" xml:space="preserve"><value>All</value></data>
+  <data name="Transfer_Format" xml:space="preserve"><value>Formats</value></data>
+  <data name="Transfer_Folder" xml:space="preserve"><value>Destination folder</value></data>
+  <data name="Transfer_Chapter" xml:space="preserve"><value>Current chapter</value></data>
+  <data name="Transfer_Topic" xml:space="preserve"><value>Current topic</value></data>
+  <data name="Transfer_Open" xml:space="preserve"><value>Open folder when finished</value></data>
+  <data name="Transfer_Preview" xml:space="preserve"><value>Preview</value></data>
+  <data name="Transfer_Export" xml:space="preserve"><value>Export</value></data>
+  <data name="Transfer_Choose" xml:space="preserve"><value>Choose…</value></data>
+  <data name="Transfer_Conditions" xml:space="preserve"><value>Manual conditions, separated by commas</value></data>
+  <data name="Transfer_Empty" xml:space="preserve"><value>Choose a format and a valid destination.</value></data>
+  <data name="Transfer_Excluded" xml:space="preserve"><value>The selection has no publishable topics.</value></data>
+  <data name="Transfer_Overwrite" xml:space="preserve"><value>Replace these existing files?</value></data>
+  <data name="Transfer_Summary" xml:space="preserve"><value>{0} topics · {1} errors · {2} warnings</value></data>
+  <data name="Transfer_Scope" xml:space="preserve"><value>Content</value></data>
+  <data name="Transfer_Review" xml:space="preserve"><value>Review issues</value></data>
+  <data name="Transfer_PreviewHint" xml:space="preserve"><value>Preview generates PDF or HTML in a temporary folder.</value></data>
+  <data name="Transfer_Help" xml:space="preserve"><value>HTML help (ZIP)</value></data>
+  <data name="Transfer_New" xml:space="preserve"><value>Create a new project</value></data>
+  <data name="Transfer_Add" xml:space="preserve"><value>Add a manual to this project</value></data>
+  <data name="Transfer_AsChapter" xml:space="preserve"><value>Add a chapter to this manual</value></data>
+  <data name="Transfer_Source" xml:space="preserve"><value>Choose a source</value></data>
+  <data name="Transfer_Markdown" xml:space="preserve"><value>Markdown folder</value></data>
+  <data name="Transfer_File" xml:space="preserve"><value>Markdown file</value></data>
+  <data name="Transfer_Studio" xml:space="preserve"><value>Manual from another Textra project</value></data>
+  <data name="Transfer_Import" xml:space="preserve"><value>Import</value></data>
+  <data name="Transfer_Check" xml:space="preserve"><value>Review import</value></data>
+  <data name="Transfer_Report" xml:space="preserve"><value>Save report</value></data>
+  <data name="Transfer_Select" xml:space="preserve"><value>Select manual</value></data>
+  <data name="Transfer_Conflict" xml:space="preserve"><value>Destination already exists. Choose another name.</value></data>
+  <data name="Transfer_Move" xml:space="preserve"><value>Choose destination</value></data>
+  <data name="Transfer_Invalid" xml:space="preserve"><value>Choose a folder outside the source and a valid name.</value></data>
+  <data name="Transfer_Analyze" xml:space="preserve"><value>Analyze</value></data>
+  <data name="Transfer_ReviewTip" xml:space="preserve"><value>Check references, shared files and project variables after import.</value></data>
+  <data name="Transfer_Running" xml:space="preserve"><value>Generating {0}…</value></data>
+  <data name="Transfer_Template" xml:space="preserve"><value>Template</value></data>
+  <data name="Transfer_Links" xml:space="preserve"><value>Links to topics outside this selection may not work.</value></data>
+  <data name="Studio_Branches" xml:space="preserve"><value>Search branches…</value></data>
+  <data name="Studio_Rename" xml:space="preserve"><value>Rename local branch</value></data>
+  <data name="Studio_CreateFrom" xml:space="preserve"><value>Create branch from here</value></data>
+  <data name="Studio_DeleteRemote" xml:space="preserve"><value>Delete remote branch</value></data>
+  <data name="Studio_PublishBranch" xml:space="preserve"><value>Publish branch to origin</value></data>
+  <data name="Studio_RemoteWarning" xml:space="preserve"><value>This removes the branch for everyone. Local copies remain.</value></data>
+  <data name="Studio_FetchFirst" xml:space="preserve"><value>Fetch and check the remote branch first.</value></data>
+  <data name="Studio_DirtyPull" xml:space="preserve"><value>Local changes before pulling</value></data>
+  <data name="Studio_Review" xml:space="preserve"><value>Review changes first</value></data>
+  <data name="Studio_CommitPull" xml:space="preserve"><value>Commit all changes and pull</value></data>
+  <data name="Studio_StashPull" xml:space="preserve"><value>Stash changes and pull · restore later from commands</value></data>
+  <data name="Studio_Restore" xml:space="preserve"><value>Apply latest stash</value></data>
+  <data name="Studio_KeepStash" xml:space="preserve"><value>Apply stash@{0} and keep the backup in Git?</value></data>
+  <data name="Studio_Sync" xml:space="preserve"><value>Synchronize branch</value></data>
+  <data name="Studio_Counts" xml:space="preserve"><value>{0} · Pull {1} incoming commits, then push {2} outgoing commits.</value></data>
+  <data name="Rules_Title" xml:space="preserve"><value>Project validation rules</value></data>
+  <data name="Rules_Ignore" xml:space="preserve"><value>Ignore this occurrence in the project…</value></data>
+  <data name="Rules_Reason" xml:space="preserve"><value>Reason shared with the team (required)</value></data>
+  <data name="Rules_Restore" xml:space="preserve"><value>Restore warning</value></data>
+  <data name="Rules_Caption" xml:space="preserve"><value>Figure without a caption</value></data>
+  <data name="Rules_Image" xml:space="preserve"><value>Unused image</value></data>
+  <data name="Rules_Draft" xml:space="preserve"><value>Topic still in draft</value></data>
+  <data name="Rules_Note" xml:space="preserve"><value>Internal note</value></data>
+  <data name="Rules_Emphasis" xml:space="preserve"><value>Emphasis formatting</value></data>
+  <data name="Rules_TitleStyle" xml:space="preserve"><value>Bold paragraph used as a heading</value></data>
+  <data name="Rules_List" xml:space="preserve"><value>List numbering</value></data>
+  <data name="Rules_Levels" xml:space="preserve"><value>Default/Error/Warning/Suggestion/Off</value></data>
+  <data name="Studio_ImageUses" xml:space="preserve"><value>{0} direct uses in {1} topics · choose where to replace</value></data>
+  <data name="Studio_AllImages" xml:space="preserve"><value>Replace everywhere, including shared uses</value></data>
+  <data name="Studio_PdfTemplate" xml:space="preserve"><value>PDF template</value></data>
+  <data name="Studio_Unmerged" xml:space="preserve"><value>Merge into local {0} has not been verified. Remote branches will remain unchanged.</value></data>
+  <data name="Transfer_Differences" xml:space="preserve"><value>This chapter will use the destination’s values. Review these missing or different variables</value></data>
+  <data name="Transfer_Assets" xml:space="preserve"><value>{0} images · {1} conditions · {2} variables</value></data>
+  <data name="Studio_Properties" xml:space="preserve"><value>Topic properties</value></data>
+  <data name="Studio_Fields" xml:space="preserve"><value>Changed fields</value></data>
+  <data name="Studio_SharedImpact" xml:space="preserve"><value>Shared content · check dependent manuals</value></data>
+  <data name="Native_slash.quote.label" xml:space="preserve"><value>Blockquote</value></data>
+  <data name="Native_slash.codeBlock.label" xml:space="preserve"><value>Code block</value></data>
+  <data name="Native_slash.details.label" xml:space="preserve"><value>Collapsible section</value></data>
+  <data name="Native_table.mergeLeft" xml:space="preserve"><value>Merge with the cell on the left</value></data>
+  <data name="Native_table.mergeUp" xml:space="preserve"><value>Merge with the cell above</value></data>
+  <data name="Native_table.split" xml:space="preserve"><value>Split the cell</value></data>
+  <data name="Native_slash.anchor.label" xml:space="preserve"><value>Anchor</value></data>
+  <data name="Native_slash.paragraph.label" xml:space="preserve"><value>Paragraph</value></data>
+  <data name="Native_slash.heading1.label" xml:space="preserve"><value>Title</value></data>
+  <data name="Native_slash.heading2.label" xml:space="preserve"><value>Section</value></data>
+  <data name="Native_slash.heading3.label" xml:space="preserve"><value>Subsection</value></data>
+  <data name="Native_slash.heading4.label" xml:space="preserve"><value>Level 4</value></data>
+  <data name="Native_slash.heading5.label" xml:space="preserve"><value>Level 5</value></data>
+  <data name="Native_slash.heading6.label" xml:space="preserve"><value>Level 6</value></data>
+  <data name="Native_slash.bulletList.label" xml:space="preserve"><value>Bulleted list</value></data>
+  <data name="Native_slash.numberedList.label" xml:space="preserve"><value>Numbered list</value></data>
+  <data name="Native_slash.table.label" xml:space="preserve"><value>Table</value></data>
+  <data name="Native_slash.figure.label" xml:space="preserve"><value>Figure</value></data>
+  <data name="Native_slash.reference.label" xml:space="preserve"><value>Figure reference</value></data>
+  <data name="Native_slash.link.label" xml:space="preserve"><value>Link to a topic</value></data>
+  <data name="Native_slash.note.label" xml:space="preserve"><value>Note</value></data>
+  <data name="Native_slash.tip.label" xml:space="preserve"><value>Tip</value></data>
+  <data name="Native_slash.important.label" xml:space="preserve"><value>Important</value></data>
+  <data name="Native_slash.warning.label" xml:space="preserve"><value>Warning</value></data>
+  <data name="Native_slash.caution.label" xml:space="preserve"><value>Caution</value></data>
+  <data name="Native_slash.variable.label" xml:space="preserve"><value>Variable</value></data>
+  <data name="Native_slash.shared.label" xml:space="preserve"><value>Reusable snippet</value></data>
+  <data name="Native_slash.conditional.label" xml:space="preserve"><value>Conditional block</value></data>
+  <data name="Native_slash.internal.label" xml:space="preserve"><value>Internal note</value></data>
+  <data name="Native_tb.blockType" xml:space="preserve"><value>Block type</value></data>
+  <data name="Native_tb.undo" xml:space="preserve"><value>Undo</value></data>
+  <data name="Native_tb.redo" xml:space="preserve"><value>Redo</value></data>
+  <data name="Native_tb.bold" xml:space="preserve"><value>Bold</value></data>
+  <data name="Native_tb.italic" xml:space="preserve"><value>Italic</value></data>
+  <data name="Native_tb.code" xml:space="preserve"><value>Code</value></data>
+  <data name="Native_tb.outdent" xml:space="preserve"><value>Decrease indent</value></data>
+  <data name="Native_tb.indent" xml:space="preserve"><value>Increase indent</value></data>
+  <data name="Native_tb.shiftTab" xml:space="preserve"><value>Shift+Tab</value></data>
+  <data name="Native_tb.insertTable" xml:space="preserve"><value>Insert table</value></data>
+  <data name="Native_tb.figureFromFile" xml:space="preserve"><value>Figure from file</value></data>
+  <data name="Native_tb.callout" xml:space="preserve"><value>Callout</value></data>
+  <data name="Native_tb.blame" xml:space="preserve"><value>Who changed each paragraph (inline blame)</value></data>
+  <data name="Native_tb.more" xml:space="preserve"><value>More</value></data>
+  <data name="Native_tb.viewMarkdown" xml:space="preserve"><value>View Markdown</value></data>
+  <data name="Native_tb.backToVisual" xml:space="preserve"><value>Back to the visual editor</value></data>
+  <data name="Native_ctx.editDrawing" xml:space="preserve"><value>Edit the drawing</value></data>
+  <data name="Native_ctx.editCaption" xml:space="preserve"><value>Edit the figure caption</value></data>
+  <data name="Native_ctx.copyReference" xml:space="preserve"><value>Copy the reference</value></data>
+  <data name="Native_ctx.size" xml:space="preserve"><value>Toggle half width or automatic</value></data>
+  <data name="Native_ctx.openImage" xml:space="preserve"><value>Open original image</value></data>
+  <data name="Native_ctx.locateImage" xml:space="preserve"><value>Locate in image library</value></data>
+  <data name="Native_ctx.copyImage" xml:space="preserve"><value>Copy image</value></data>
+  <data name="Native_ctx.showUsages" xml:space="preserve"><value>Show where it is referenced</value></data>
+  <data name="Native_ctx.replaceImage" xml:space="preserve"><value>Replace the image…</value></data>
+  <data name="Native_ctx.removeFigure" xml:space="preserve"><value>Remove the figure</value></data>
+  <data name="Native_ctx.openTarget" xml:space="preserve"><value>Open the target</value></data>
+  <data name="Native_ctx.ctrlClick" xml:space="preserve"><value>Ctrl+click</value></data>
+  <data name="Native_ctx.cut" xml:space="preserve"><value>Cut</value></data>
+  <data name="Native_ctx.copy" xml:space="preserve"><value>Copy</value></data>
+  <data name="Native_ctx.paste" xml:space="preserve"><value>Paste</value></data>
+  <data name="Native_ctx.insertFigure" xml:space="preserve"><value>Insert figure…</value></data>
+  <data name="Native_ctx.figureReference" xml:space="preserve"><value>Figure reference…</value></data>
+  <data name="Native_ctx.linkToTopic" xml:space="preserve"><value>Link to a topic…</value></data>
+  <data name="Native_ctx.visualEditor" xml:space="preserve"><value>Visual editor</value></data>
+  <data name="Native_figure.number" xml:space="preserve"><value>Figure {0}:</value></data>
+  <data name="Native_figure.noCaption" xml:space="preserve"><value>No caption:</value></data>
+  <data name="Native_figure.caption" xml:space="preserve"><value>Figure caption</value></data>
+  <data name="Native_figure.captionPlaceholder" xml:space="preserve"><value>Type the figure caption</value></data>
+  <data name="Native_figure.captionTitle" xml:space="preserve"><value>Figure caption. Enter to accept, Esc to discard</value></data>
+  <data name="Native_figure.referenceText" xml:space="preserve"><value>Figure</value></data>
+  <data name="Native_figure.resizeHandle" xml:space="preserve"><value>Drag to change the width. Double-click: automatic width</value></data>
+  <data name="Native_table.row" xml:space="preserve"><value>Row</value></data>
+  <data name="Native_table.column" xml:space="preserve"><value>Column</value></data>
+  <data name="Native_table.addRow" xml:space="preserve"><value>Add a row</value></data>
+  <data name="Native_table.addColumn" xml:space="preserve"><value>Add a column</value></data>
+  <data name="Native_table.rowAbove" xml:space="preserve"><value>Insert row above</value></data>
+  <data name="Native_table.rowBelow" xml:space="preserve"><value>Insert row below</value></data>
+  <data name="Native_table.columnLeft" xml:space="preserve"><value>Insert column to the left</value></data>
+  <data name="Native_table.columnRight" xml:space="preserve"><value>Insert column to the right</value></data>
+  <data name="Native_table.alignLeft" xml:space="preserve"><value>Align left</value></data>
+  <data name="Native_table.center" xml:space="preserve"><value>Center</value></data>
+  <data name="Native_table.alignRight" xml:space="preserve"><value>Align right</value></data>
+  <data name="Native_table.deleteRow" xml:space="preserve"><value>Delete row</value></data>
+  <data name="Native_table.deleteColumn" xml:space="preserve"><value>Delete column</value></data>
+  <data name="Native_table.deleteTable" xml:space="preserve"><value>Delete table</value></data>
+  <data name="Native_table.moveRowUp" xml:space="preserve"><value>Move row up</value></data>
+  <data name="Native_table.moveRowDown" xml:space="preserve"><value>Move row down</value></data>
+  <data name="Native_table.deleteTheRow" xml:space="preserve"><value>Delete the row</value></data>
+  <data name="Native_table.moveLeft" xml:space="preserve"><value>Move left</value></data>
+  <data name="Native_table.moveRight" xml:space="preserve"><value>Move right</value></data>
+  <data name="Native_table.deleteTheColumn" xml:space="preserve"><value>Delete the column</value></data>
+  <data name="Native_tpl.flowchart.label" xml:space="preserve"><value>Flowchart</value></data>
+  <data name="Native_tpl.flowchart.caption" xml:space="preserve"><value>Process flow</value></data>
+  <data name="Native_tpl.flowchart.code" xml:space="preserve"><value>flowchart LR
+  A[Start] --&gt; B{Condition?}
+  B --&gt;|Yes| C[Step]
+  B --&gt;|No| D[End]</value></data>
+  <data name="Native_tpl.sequence.label" xml:space="preserve"><value>Sequence diagram</value></data>
+  <data name="Native_tpl.sequence.caption" xml:space="preserve"><value>Message sequence</value></data>
+  <data name="Native_tpl.sequence.code" xml:space="preserve"><value>sequenceDiagram
+  participant U as User
+  participant S as System
+  U-&gt;&gt;S: Request
+  S--&gt;&gt;U: Response</value></data>
+  <data name="Native_tpl.state.label" xml:space="preserve"><value>State diagram</value></data>
+  <data name="Native_tpl.state.caption" xml:space="preserve"><value>States</value></data>
+  <data name="Native_tpl.state.code" xml:space="preserve"><value>stateDiagram-v2
+  [*] --&gt; Draft
+  Draft --&gt; Published: Publish
+  Published --&gt; [*]</value></data>
+  <data name="Native_tpl.class.label" xml:space="preserve"><value>Class diagram</value></data>
+  <data name="Native_tpl.class.caption" xml:space="preserve"><value>Classes</value></data>
+  <data name="Native_tpl.class.code" xml:space="preserve"><value>classDiagram
+  class Manual {
+    +String title
+    +publish()
+  }
+  Manual "1" --&gt; "*" Topic</value></data>
+  <data name="Native_tpl.er.label" xml:space="preserve"><value>Entity-relationship diagram</value></data>
+  <data name="Native_tpl.er.caption" xml:space="preserve"><value>Data model</value></data>
+  <data name="Native_tpl.er.code" xml:space="preserve"><value>erDiagram
+  MANUAL ||--o{ TOPIC : contains
+  TOPIC ||--o{ FIGURE : shows</value></data>
+  <data name="Native_tpl.gantt.label" xml:space="preserve"><value>Gantt chart</value></data>
+  <data name="Native_tpl.gantt.caption" xml:space="preserve"><value>Schedule</value></data>
+  <data name="Native_tpl.gantt.code" xml:space="preserve"><value>gantt
+  title Schedule
+  dateFormat YYYY-MM-DD
+  section Writing
+  Draft :a1, 2026-01-05, 10d
+  Review :after a1, 5d</value></data>
+  <data name="Native_tpl.mindmap.label" xml:space="preserve"><value>Mind map</value></data>
+  <data name="Native_tpl.mindmap.caption" xml:space="preserve"><value>Content map</value></data>
+  <data name="Native_tpl.mindmap.code" xml:space="preserve"><value>mindmap
+  root((Manual))
+    Installation
+    Use
+      Main screen</value></data>
+  <data name="Native_tpl.timeline.label" xml:space="preserve"><value>Timeline</value></data>
+  <data name="Native_tpl.timeline.caption" xml:space="preserve"><value>Timeline</value></data>
+  <data name="Native_tpl.timeline.code" xml:space="preserve"><value>timeline
+  title Versions
+  2025 : Version 1.0
+  2026 : Version 2.0</value></data>
+  <data name="Native_tpl.pie.label" xml:space="preserve"><value>Pie chart</value></data>
+  <data name="Native_tpl.pie.caption" xml:space="preserve"><value>Breakdown</value></data>
+  <data name="Native_tpl.pie.code" xml:space="preserve"><value>pie title Breakdown
+  "One" : 40
+  "Two" : 60</value></data>
+  <data name="Native_diagram.description" xml:space="preserve"><value>Mermaid diagram editable as text</value></data>
+  <data name="Native_slash.paragraph.description" xml:space="preserve"><value>Normal text</value></data>
+  <data name="Native_slash.paragraph.keywords" xml:space="preserve"><value>paragraph text</value></data>
+  <data name="Native_slash.heading1.description" xml:space="preserve"><value>Topic title</value></data>
+  <data name="Native_slash.heading1.keywords" xml:space="preserve"><value>title heading h1</value></data>
+  <data name="Native_slash.heading2.description" xml:space="preserve"><value>Second-level heading</value></data>
+  <data name="Native_slash.heading2.keywords" xml:space="preserve"><value>section heading h2</value></data>
+  <data name="Native_slash.heading3.description" xml:space="preserve"><value>Third-level heading</value></data>
+  <data name="Native_slash.heading3.keywords" xml:space="preserve"><value>subsection heading h3</value></data>
+  <data name="Native_slash.heading4.description" xml:space="preserve"><value>Fourth-level heading</value></data>
+  <data name="Native_slash.heading4.keywords" xml:space="preserve"><value>level four heading h4</value></data>
+  <data name="Native_slash.heading5.description" xml:space="preserve"><value>Fifth-level heading</value></data>
+  <data name="Native_slash.heading5.keywords" xml:space="preserve"><value>level five heading h5</value></data>
+  <data name="Native_slash.heading6.description" xml:space="preserve"><value>Sixth-level heading</value></data>
+  <data name="Native_slash.heading6.keywords" xml:space="preserve"><value>level six heading h6</value></data>
+  <data name="Native_slash.bulletList.description" xml:space="preserve"><value>Items in no particular order</value></data>
+  <data name="Native_slash.bulletList.keywords" xml:space="preserve"><value>list bullets</value></data>
+  <data name="Native_slash.numberedList.description" xml:space="preserve"><value>Steps in order</value></data>
+  <data name="Native_slash.numberedList.keywords" xml:space="preserve"><value>numbered list steps</value></data>
+  <data name="Native_slash.codeBlock.description" xml:space="preserve"><value>Insert code with syntax highlighting</value></data>
+  <data name="Native_slash.codeBlock.keywords" xml:space="preserve"><value>code block fence snippet</value></data>
+  <data name="Native_slash.quote.description" xml:space="preserve"><value>Quoted text</value></data>
+  <data name="Native_slash.quote.keywords" xml:space="preserve"><value>quote blockquote citation</value></data>
+  <data name="Native_slash.table.description" xml:space="preserve"><value>Three rows and two columns</value></data>
+  <data name="Native_slash.table.keywords" xml:space="preserve"><value>table grid</value></data>
+  <data name="Native_slash.figure.description" xml:space="preserve"><value>Screenshot from a file</value></data>
+  <data name="Native_slash.figure.keywords" xml:space="preserve"><value>figure image screenshot</value></data>
+  <data name="Native_slash.reference.description" xml:space="preserve"><value>Its number updates automatically</value></data>
+  <data name="Native_slash.reference.keywords" xml:space="preserve"><value>reference figure</value></data>
+  <data name="Native_slash.link.description" xml:space="preserve"><value>Another topic of the manual</value></data>
+  <data name="Native_slash.link.keywords" xml:space="preserve"><value>link topic</value></data>
+  <data name="Native_slash.anchor.description" xml:space="preserve"><value>A point in the topic that links can lead to</value></data>
+  <data name="Native_slash.anchor.keywords" xml:space="preserve"><value>anchor bookmark id link</value></data>
+  <data name="Native_slash.note.description" xml:space="preserve"><value>Informational callout</value></data>
+  <data name="Native_slash.note.keywords" xml:space="preserve"><value>callout note</value></data>
+  <data name="Native_slash.tip.description" xml:space="preserve"><value>Recommendation</value></data>
+  <data name="Native_slash.tip.keywords" xml:space="preserve"><value>callout tip</value></data>
+  <data name="Native_slash.important.description" xml:space="preserve"><value>Something not to be overlooked</value></data>
+  <data name="Native_slash.important.keywords" xml:space="preserve"><value>callout important</value></data>
+  <data name="Native_slash.warning.description" xml:space="preserve"><value>Risk of error</value></data>
+  <data name="Native_slash.warning.keywords" xml:space="preserve"><value>callout warning</value></data>
+  <data name="Native_slash.caution.description" xml:space="preserve"><value>Risk of loss or damage</value></data>
+  <data name="Native_slash.caution.keywords" xml:space="preserve"><value>callout caution</value></data>
+  <data name="Native_slash.details.description" xml:space="preserve"><value>A section the reader opens and closes; open in the PDF</value></data>
+  <data name="Native_slash.details.keywords" xml:space="preserve"><value>collapsible fold accordion details show hide expand</value></data>
+  <data name="Native_slash.variable.description" xml:space="preserve"><value>A value of the manual, such as the version</value></data>
+  <data name="Native_slash.variable.keywords" xml:space="preserve"><value>variable</value></data>
+  <data name="Native_slash.shared.description" xml:space="preserve"><value>Text that several topics insert</value></data>
+  <data name="Native_slash.shared.keywords" xml:space="preserve"><value>snippet reusable shared include</value></data>
+  <data name="Native_slash.conditional.description" xml:space="preserve"><value>Only in some editions</value></data>
+  <data name="Native_slash.conditional.keywords" xml:space="preserve"><value>condition conditional if</value></data>
+  <data name="Native_slash.internal.description" xml:space="preserve"><value>Not published</value></data>
+  <data name="Native_slash.internal.keywords" xml:space="preserve"><value>internal note</value></data>
+  <data name="Native_tpl.flowchart.keywords" xml:space="preserve"><value>flow process steps decision</value></data>
+  <data name="Native_tpl.sequence.keywords" xml:space="preserve"><value>sequence messages interaction</value></data>
+  <data name="Native_tpl.state.keywords" xml:space="preserve"><value>states transitions</value></data>
+  <data name="Native_tpl.class.keywords" xml:space="preserve"><value>classes uml</value></data>
+  <data name="Native_tpl.er.keywords" xml:space="preserve"><value>entity relationship data tables</value></data>
+  <data name="Native_tpl.gantt.keywords" xml:space="preserve"><value>gantt plan calendar tasks</value></data>
+  <data name="Native_tpl.mindmap.keywords" xml:space="preserve"><value>mind map ideas</value></data>
+  <data name="Native_tpl.timeline.keywords" xml:space="preserve"><value>timeline chronology versions</value></data>
+  <data name="Native_tpl.pie.keywords" xml:space="preserve"><value>pie chart breakdown</value></data>
+  <data name="Merge_Result" xml:space="preserve"><value>Merged result</value></data>
+  <data name="Merge_Remaining" xml:space="preserve"><value>{0} unresolved</value></data>
+  <data name="Merge_Mark" xml:space="preserve"><value>Accept my edit</value></data>
+  <data name="Merge_Previous" xml:space="preserve"><value>Previous conflict</value></data>
+  <data name="Merge_Next" xml:space="preserve"><value>Next conflict</value></data>
+  <data name="Merge_Preview" xml:space="preserve"><value>Preview Markdown</value></data>
+  <data name="Merge_Base" xml:space="preserve"><value>Common ancestor</value></data>
+  <data name="Merge_Help" xml:space="preserve"><value>Whole file replaces the entire result with one revision.&#10;&#10;For a single conflict, use the down arrow beside the version you want. The plus beside the result combines both versions, yours first. After typing inside a conflict, choose Accept my edit.&#10;&#10;Finish merge saves and stages all resolved files and creates one local commit. Pushing is optional. Closing before finishing discards draft choices.</value></data>
+  <data name="Merge_Incoming" xml:space="preserve"><value>Incoming</value></data>
+  <data name="Merge_Yours" xml:space="preserve"><value>Yours</value></data>
+  <data name="Merge_Both" xml:space="preserve"><value>Both</value></data>
+  <data name="Merge_Confirm" xml:space="preserve"><value>Finish merge</value></data>
+  <data name="Merge_ConfirmBody" xml:space="preserve"><value>Save all resolved files, stage them, and create a local merge commit? This includes any changes already staged in Git.</value></data>
+  <data name="Merge_Push" xml:space="preserve"><value>Also push to the server</value></data>
+  <data name="Merge_Abort" xml:space="preserve"><value>Abort merge</value></data>
+  <data name="Merge_Local" xml:space="preserve"><value>Merge committed locally.</value></data>
+  <data name="Merge_PushFailed" xml:space="preserve"><value>The merge was committed locally, but the push failed. Retry from the Git panel.</value></data>
+  <data name="Merge_Selected" xml:space="preserve"><value>Conflict {0}</value></data>
+  <data name="Merge_Ready" xml:space="preserve"><value>Resolved</value></data>
+  <data name="Merge_Saved" xml:space="preserve"><value>Staged</value></data>
+  <data name="Merge_Files" xml:space="preserve"><value>Conflicted files</value></data>
+  <data name="Merge_Pending" xml:space="preserve"><value>Unresolved conflicts · {0}   /   Files left · {1}</value></data>
+  <data name="Merge_MarkTip" xml:space="preserve"><value>Accept the current text for this conflict without replacing it.</value></data>
+  <data name="Merge_FileCount" xml:space="preserve"><value>{0} of {1} files resolved</value></data>
+  <data name="Merge_One" xml:space="preserve"><value>1 unresolved</value></data>
+  <data name="Merge_File" xml:space="preserve"><value>Whole file</value></data>
+  <data name="Merge_ReplaceFile" xml:space="preserve"><value>Replace the entire result with this revision? This replaces all edits in the result, including automatically merged changes outside conflicts. You can review it before saving.</value></data>
+  <data name="Merge_FileMine" xml:space="preserve"><value>Use my entire file</value></data>
+  <data name="Merge_FileIncoming" xml:space="preserve"><value>Use the entire incoming file</value></data>
+  <data name="Merge_Guide" xml:space="preserve"><value>Resolution guide</value></data>
+  <data name="Merge_SyncEditors" xml:space="preserve"><value>Sync editors</value></data>
+  <data name="Merge_SyncPreview" xml:space="preserve"><value>Sync preview</value></data>
+  <data name="Merge_Discard" xml:space="preserve"><value>Discard draft choices</value></data>
+  <data name="Merge_DiscardBody" xml:space="preserve"><value>Closing discards your uncommitted choices in this window. The Git merge stays open. Choose Keep resolving to return and finish it.</value></data>
+  <data name="Merge_Changed" xml:space="preserve"><value>The merge changed outside this window. Reopen the resolver to review the current files.</value></data>
+  <data name="Merge_None" xml:space="preserve"><value>No merge is in progress.</value></data>
+  <data name="Gutter_Toggle" xml:space="preserve"><value>Toggle Git change markers</value></data>
+  <data name="Gutter_Help" xml:space="preserve"><value>Show additions, edits and deletions since the last commit in both editors. Select a marker to review or revert a change.</value></data>
+  <data name="Gutter_Added" xml:space="preserve"><value>Added</value></data>
+  <data name="Gutter_Modified" xml:space="preserve"><value>Modified</value></data>
+  <data name="Gutter_Deleted" xml:space="preserve"><value>Deleted</value></data>
+  <data name="Gutter_Revert" xml:space="preserve"><value>Revert this change</value></data>
+  <data name="Gutter_Before" xml:space="preserve"><value>Last commit</value></data>
+  <data name="Gutter_After" xml:space="preserve"><value>Current text</value></data>
+  <data name="Git_EditorOptions" xml:space="preserve"><value>Git display options</value></data>
+  <data name="Git_Markers" xml:space="preserve"><value>Git change markers</value></data>
+  <data name="Git_DiscardFile" xml:space="preserve"><value>Discard file changes</value></data>
+  <data name="Git_DiscardPart" xml:space="preserve"><value>Discard individual change</value></data>
+  <data name="Git_OpenCommit" xml:space="preserve"><value>Open commit in browser</value></data>
+  <data name="Git_Stale" xml:space="preserve"><value>The file or commit changed. Reopen the comparison.</value></data>
+  <data name="Git_ConfirmFile" xml:space="preserve"><value>Discard all changes to {0}, including staged changes?</value></data>
+  <data name="Git_ConfirmPart" xml:space="preserve"><value>Revert this change in the working file? Staged changes will be preserved.</value></data>
+  <data name="Git_Blank" xml:space="preserve"><value>Blank line</value></data>
+  <data name="Settings_AppIcon" xml:space="preserve"><value>App icon</value></data>
+  <data name="Settings_IconFollow" xml:space="preserve"><value>Follow theme</value></data>
+  <data name="StartScreen_Empty" xml:space="preserve"><value>Projects you open will appear here.</value></data>
+  <data name="StartScreen_GitHub" xml:space="preserve"><value>Browse GitHub</value></data>
+  <data name="StartScreen_Import" xml:space="preserve"><value>Import files</value></data>
+  <data name="StartScreen_Url" xml:space="preserve"><value>Clone from URL</value></data>
+  <data name="StartScreen_Heading" xml:space="preserve"><value>Start here</value></data>
+  <data name="StartScreen_GitHubAddress" xml:space="preserve"><value>GitHub URL or owner/repository</value></data>
+  <data name="StartScreen_OpenHint" xml:space="preserve"><value>Choose a folder containing project.yml.</value></data>
+  <data name="StartScreen_NewHint" xml:space="preserve"><value>Set a name, language and template.</value></data>
+  <data name="StartScreen_GitHubHint" xml:space="preserve"><value>Sign in to browse your repositories.</value></data>
+  <data name="StartScreen_ImportHint" xml:space="preserve"><value>From Markdown, Help &amp; Manual or Textra.</value></data>
+  <data name="StartScreen_GitLabHint" xml:space="preserve"><value>Use GitLab.com or your own server.</value></data>
+  <data name="Transfer_HelpHint" xml:space="preserve"><value>Open a .hmxz archive or a .hmxp project.</value></data>
+  <data name="Transfer_FileHint" xml:space="preserve"><value>Import one Markdown document (.md).</value></data>
+  <data name="Transfer_FolderHint" xml:space="preserve"><value>Bring in a folder of Markdown documents.</value></data>
+  <data name="Transfer_ProjectHint" xml:space="preserve"><value>Choose a project folder, then select a manual.</value></data>
+  <data name="StartScreen_Opening" xml:space="preserve"><value>Opening project…</value></data>
+  <data name="StartScreen_Creating" xml:space="preserve"><value>Creating project…</value></data>
+  <data name="StartScreen_Importing" xml:space="preserve"><value>Preparing import…</value></data>
+  <data name="StartScreen_Analyzing" xml:space="preserve"><value>Checking files and references…</value></data>
+  <data name="StartScreen_Installing" xml:space="preserve"><value>Importing files…</value></data>
+  <data name="StartScreen_ImportSteps" xml:space="preserve"><value>Select a source, then choose where to save your project. You can review the files before importing.</value></data>
+  <data name="StartScreen_DownloadSteps" xml:space="preserve"><value>Choose a parent folder. Textra will download the repository into a new subfolder and open its project.yml.</value></data>
+  <data name="StartScreen_UrlHint" xml:space="preserve"><value>Use an HTTPS or SSH repository address.</value></data>
+  <data name="StartScreen_Address" xml:space="preserve"><value>Repository URL (HTTPS or SSH)</value></data>
+  <data name="StartScreen_Custom" xml:space="preserve"><value>Use a self-managed GitLab server</value></data>
+  <data name="StartScreen_HostHint" xml:space="preserve"><value>Enter the HTTPS address of your GitLab server.</value></data>
+  <data name="StartScreen_GitHubLogin" xml:space="preserve"><value>Sign in with GitHub</value></data>
+  <data name="StartScreen_ConnectionFailed" xml:space="preserve"><value>Could not connect to {0}. Check your sign-in and network connection.</value></data>
+  <data name="StartScreen_EmptyRemote" xml:space="preserve"><value>No repositories found.</value></data>
+  <data name="StartScreen_Timeout" xml:space="preserve"><value>Sign-in canceled or timed out.</value></data>
+  <data name="StartScreen_Device" xml:space="preserve"><value>Enter {0} at github.com/login/device to finish signing in.</value></data>
+  <data name="StartScreen_ChangeServer" xml:space="preserve"><value>Switch server</value></data>
+  <data name="StartScreen_GitHubIntro" xml:space="preserve"><value>Connect your GitHub account to find and download a project.</value></data>
+  <data name="StartScreen_GitLabIntro" xml:space="preserve"><value>Connect to GitLab.com or choose your own GitLab server.</value></data>
+  <data name="StartScreen_Token" xml:space="preserve"><value>Personal access token</value></data>
+  <data name="StartScreen_GetToken" xml:space="preserve"><value>Create a token in your browser</value></data>
+  <data name="StartScreen_GitHubToken" xml:space="preserve"><value>Select the repositories to include and grant read access to Contents.</value></data>
+  <data name="StartScreen_Connect" xml:space="preserve"><value>Connect</value></data>
+  <data name="StartScreen_GitLabToken" xml:space="preserve"><value>The api scope grants full API read and write access so Textra can push changes and create merge requests. Choose an expiry date in GitLab, then paste the token above.</value></data>
+  <data name="StartScreen_DeviceFailed" xml:space="preserve"><value>GitHub authorization failed. Check device flow is enabled and try again.</value></data>
+</root>

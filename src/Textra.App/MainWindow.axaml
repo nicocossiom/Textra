@@ -1,0 +1,358 @@
+<Window
+  xmlns="https://github.com/avaloniaui"
+  xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+  xmlns:a="using:Textra.App"
+  xmlns:l="using:Textra.App"
+  x:Class="Textra.App.MainWindow"
+  Title="Textra"
+  Icon="{DynamicResource TextraWindowIcon}"
+  Width="1440" Height="900" MinWidth="900" MinHeight="560"
+  WindowStartupLocation="CenterScreen"
+  ExtendClientAreaToDecorationsHint="True"
+  WindowDecorations="BorderOnly"
+  Background="{DynamicResource Canvas}"
+  Foreground="{DynamicResource Ink}"
+  FontFamily="fonts:Inter#Inter"
+  FontSize="13"
+>
+  <Grid>
+  <Grid Name="Workspace" RowDefinitions="Auto,*,Auto,Auto">
+    <!-- title bar: project, search, branch, sync and account -->
+    <Border Name="TitleBar" Classes="zone" Height="{StaticResource TitleBarHeight}" BorderThickness="0,0,0,1">
+      <!-- the sides take what they need; the search shrinks in the middle, so the window buttons never fall off -->
+      <Grid ColumnDefinitions="Auto,*,Auto">
+        <StackPanel Orientation="Horizontal" Spacing="8" Margin="14,0,12,0" VerticalAlignment="Center">
+          <Image Name="AppIcon" Source="{DynamicResource TextraLogo}" Width="24" Height="24"
+                 IsHitTestVisible="False" RenderOptions.BitmapInterpolationMode="HighQuality" />
+          <a:Wordmark Name="AppName" Width="65" Height="21" VerticalAlignment="Center" IsHitTestVisible="False" />
+          <Border Width="1" Height="18" Background="{DynamicResource Line}" Margin="4,0,0,0" />
+          <Button Name="ProjectButton" Classes="tool" ToolTip.Tip="{l:T Shell_ManualAndProject}">
+            <StackPanel Orientation="Horizontal" Spacing="8">
+              <PathIcon Data="{StaticResource Mdi.Book}" Classes="small" />
+              <TextBlock Name="ManualName" Text="{l:T Shell_NoProject}" FontWeight="SemiBold" MaxWidth="260" TextTrimming="CharacterEllipsis" />
+              <PathIcon Data="{StaticResource Mdi.Down}" Classes="small muted" />
+            </StackPanel>
+          </Button>
+        </StackPanel>
+
+        <Button Grid.Column="1" Name="SearchButton" Classes="search" MaxWidth="380" HorizontalAlignment="Stretch" VerticalAlignment="Center" Margin="0,0,12,0">
+          <DockPanel>
+            <TextBlock DockPanel.Dock="Right" Name="SearchShortcut" Classes="muted small" Text="Ctrl+K" />
+            <PathIcon DockPanel.Dock="Left" Data="{StaticResource Mdi.Search}" Classes="small muted" Margin="0,0,8,0" />
+            <TextBlock Classes="muted" Text="{l:T Command_SearchAll}" TextTrimming="CharacterEllipsis" />
+          </DockPanel>
+        </Button>
+
+        <StackPanel Grid.Column="2" Orientation="Horizontal" HorizontalAlignment="Right">
+          <Button Name="WorkItemChip" Classes="chipbutton" ToolTip.Tip="{l:T Shell_CurrentBranch}" VerticalAlignment="Center">
+            <StackPanel Orientation="Horizontal" Spacing="6">
+              <PathIcon Data="{StaticResource Mdi.Work}" Classes="small" />
+              <TextBlock Name="WorkItem" Classes="small" MaxWidth="200" TextTrimming="CharacterEllipsis" />
+            </StackPanel>
+          </Button>
+          <Button Name="UpdateButton" Classes="tool icon" Margin="4,0,0,0" VerticalAlignment="Center">
+            <PathIcon Data="{StaticResource Mdi.Sync}" />
+          </Button>
+          <Button Name="AccountButton" Classes="tool icon" VerticalAlignment="Center" Margin="0,0,8,0">
+            <Border Name="Avatar" Width="24" Height="24" CornerRadius="12" Background="{DynamicResource Raised}" ClipToBounds="True">
+              <Panel>
+                <PathIcon Name="AvatarEmpty" Data="{StaticResource Mdi.User}" />
+                <TextBlock Name="AvatarInitials" FontSize="10" FontWeight="Bold" HorizontalAlignment="Center" VerticalAlignment="Center" />
+                <Image Name="AvatarImage" Stretch="UniformToFill" />
+              </Panel>
+            </Border>
+          </Button>
+          <Button Name="MinimizeButton" Classes="caption" ToolTip.Tip="{l:T Shell_Minimize}"><TextBlock Classes="caption" Text="&#xE921;" /></Button>
+          <Button Name="MaximizeButton" Classes="caption" ToolTip.Tip="{l:T Shell_Maximize}"><TextBlock Name="MaximizeGlyph" Classes="caption" Text="&#xE922;" /></Button>
+          <Button Name="CloseButton" Classes="caption close" ToolTip.Tip="{l:T Common_Close}"><TextBlock Classes="caption" Text="&#xE8BB;" /></Button>
+        </StackPanel>
+      </Grid>
+    </Border>
+
+    <Grid Grid.Row="1" Name="Body" ColumnDefinitions="44,260,Auto,*,Auto,0.8*">
+      <!-- activity bar -->
+      <Border Classes="zone" BorderThickness="0,0,1,0">
+        <DockPanel Margin="0,4">
+          <StackPanel DockPanel.Dock="Bottom" Spacing="2">
+            <Button Name="ActSettings" Classes="activity"><PathIcon Data="{StaticResource Mdi.Settings}" /></Button>
+          </StackPanel>
+          <StackPanel Spacing="2">
+            <ToggleButton Name="ActTopics" Classes="activity"><Panel><PathIcon Data="{StaticResource Mdi.Topics}" /></Panel></ToggleButton>
+            <ToggleButton Name="ActSearch" Classes="activity"><Panel><PathIcon Data="{StaticResource Mdi.SearchFiles}" /></Panel></ToggleButton>
+            <ToggleButton Name="ActWork" Classes="activity"><Panel><PathIcon Data="{StaticResource Mdi.Work}" /><Border Name="WorkBadge" Classes="badge" IsVisible="False"><TextBlock Name="WorkBadgeText" /></Border></Panel></ToggleButton>
+            <ToggleButton Name="ActReview" Classes="activity"><Panel><PathIcon Data="{StaticResource Mdi.Pending}" /><Border Name="ReviewBadge" Classes="badge" IsVisible="False"><TextBlock Name="ReviewBadgeText" /></Border></Panel></ToggleButton>
+            <ToggleButton Name="ActHistory" Classes="activity"><Panel><PathIcon Data="{StaticResource Mdi.History}" /></Panel></ToggleButton>
+            <ToggleButton Name="ActImages" Classes="activity"><Panel><PathIcon Data="{StaticResource Mdi.Images}" /></Panel></ToggleButton>
+            <ToggleButton Name="ActShared" Classes="activity"><Panel><PathIcon Data="{StaticResource Mdi.Shared}" /></Panel></ToggleButton>
+            <Border Classes="divider" Margin="10,4" />
+            <ToggleButton Name="ActProblems" Classes="activity"><Panel><PathIcon Data="{StaticResource Mdi.Problems}" /><Border Name="ProblemsBadge" Classes="badge" IsVisible="False"><TextBlock Name="ProblemsBadgeText" /></Border></Panel></ToggleButton>
+          </StackPanel>
+        </DockPanel>
+      </Border>
+
+      <!-- side bar -->
+      <Border Grid.Column="1" Name="Sidebar" Classes="zone">
+        <Border.Resources>
+          <ControlTheme x:Key="{x:Type ScrollViewer}" TargetType="ScrollViewer" BasedOn="{StaticResource PaneScrollViewer}" />
+        </Border.Resources>
+        <DockPanel>
+          <DockPanel DockPanel.Dock="Top" Height="32" Margin="12,0,4,0">
+            <StackPanel Name="SidebarCommands" DockPanel.Dock="Right" Orientation="Horizontal" />
+            <TextBlock Name="SideTitle" Classes="label" VerticalAlignment="Center" />
+          </DockPanel>
+          <Panel>
+            <DockPanel Name="TopicsPanel">
+              <TextBox DockPanel.Dock="Top" Name="FilterTopics" Classes="filter" PlaceholderText="{l:T Shell_FilterIndex}" Margin="8,0,8,4" />
+              <TreeView Name="Tree" Background="Transparent" ScrollViewer.HorizontalScrollBarVisibility="Disabled">
+                <TreeView.ItemTemplate>
+                  <TreeDataTemplate ItemsSource="{Binding Children}" x:DataType="a:TopicNode">
+                    <Panel>
+                    <ItemsControl ItemsSource="{Binding Guides}" Margin="{Binding GuidesMargin}" HorizontalAlignment="Left" IsHitTestVisible="False">
+                      <ItemsControl.ItemsPanel><ItemsPanelTemplate><StackPanel Orientation="Horizontal" /></ItemsPanelTemplate></ItemsControl.ItemsPanel>
+                      <ItemsControl.ItemTemplate><DataTemplate><Border Width="16" BorderThickness="1,0,0,0" BorderBrush="{DynamicResource Line}" /></DataTemplate></ItemsControl.ItemTemplate>
+                    </ItemsControl>
+                    <Grid ColumnDefinitions="Auto,*,Auto" ColumnSpacing="7" Background="Transparent" ToolTip.Tip="{Binding Detail}">
+                      <Panel Width="18" Height="18">
+                        <PathIcon Data="{Binding Icon}" Classes="small muted" />
+                        <Border Classes="dot status" Classes.pass="{Binding Approved}" Classes.review="{Binding InReview}" IsVisible="{Binding WithStatus}" HorizontalAlignment="Right" VerticalAlignment="Bottom" />
+                      </Panel>
+                      <TextBlock Grid.Column="1" Text="{Binding Title}" Opacity="{Binding Opacity}" VerticalAlignment="Center" TextTrimming="CharacterEllipsis"
+                                 Classes.change-M="{Binding IsModified}" Classes.change-A="{Binding IsAdded}" Classes.change-D="{Binding IsDeleted}" />
+                      <TextBlock Grid.Column="2" Classes="change-letter" Text="{Binding Marker}" Margin="0,0,8,0"
+                                 Classes.change-M="{Binding IsModified}" Classes.change-A="{Binding IsAdded}" Classes.change-D="{Binding IsDeleted}" />
+                    </Grid>
+                    </Panel>
+                  </TreeDataTemplate>
+                </TreeView.ItemTemplate>
+              </TreeView>
+            </DockPanel>
+            <DockPanel Name="WorkPanel" IsVisible="False">
+              <ProgressBar Name="WorkLoading" DockPanel.Dock="Top" Classes="loading" IsIndeterminate="True" IsVisible="False" />
+              <ScrollViewer HorizontalScrollBarVisibility="Disabled">
+                <StackPanel Name="Work" Margin="12,4,12,16" Spacing="8" />
+              </ScrollViewer>
+            </DockPanel>
+            <DockPanel Name="ImagesPanel" IsVisible="False">
+              <DockPanel DockPanel.Dock="Top" Margin="8,0,8,4">
+                <ToggleButton DockPanel.Dock="Right" Name="Unused" Classes="filter" Margin="4,0,0,0" ToolTip.Tip="{l:T Images_OnlyUnused}"><PathIcon Data="{StaticResource Mdi.Filter}" Classes="small" /></ToggleButton>
+                <TextBox Name="FilterImages" Classes="filter" PlaceholderText="{l:T Images_Filter}" />
+              </DockPanel>
+              <DockPanel DockPanel.Dock="Top" Margin="8,0,8,4">
+                <StackPanel DockPanel.Dock="Left" Orientation="Horizontal">
+                  <ToggleButton Name="ListView" Classes="filter" IsChecked="True" ToolTip.Tip="{l:T Images_List}"><PathIcon Data="{StaticResource Mdi.List}" Classes="small" /></ToggleButton>
+                  <ToggleButton Name="GridView" Classes="filter" ToolTip.Tip="{l:T Images_Grid}"><PathIcon Data="{StaticResource Mdi.Grid}" Classes="small" /></ToggleButton>
+                </StackPanel>
+                <Slider Name="ThumbnailSize" Minimum="64" Maximum="220" Value="110" Margin="10,-8,0,-8" ToolTip.Tip="{l:T Images_ThumbnailSize}" />
+              </DockPanel>
+              <ListBox Name="Images" Margin="4,0" />
+            </DockPanel>
+            <DockPanel Name="SearchPanel" IsVisible="False">
+              <TextBox DockPanel.Dock="Top" Name="SearchText" Classes="filter" PlaceholderText="{l:T Command_SearchProject}" Margin="8,0,8,4" />
+              <TextBlock DockPanel.Dock="Top" Name="SearchSummary" Classes="muted small" Margin="12,0,12,4" />
+              <ListBox Name="SearchResults" Margin="4,0" />
+            </DockPanel>
+            <DockPanel Name="ReviewPanel" IsVisible="False">
+              <ProgressBar Name="ReviewLoading" DockPanel.Dock="Top" Classes="loading" IsIndeterminate="True" IsVisible="False" />
+              <ScrollViewer>
+                <StackPanel Name="ReviewList" Margin="12,4,12,16" Spacing="6" />
+              </ScrollViewer>
+            </DockPanel>
+            <DockPanel Name="SharedPanel" IsVisible="False">
+              <ScrollViewer>
+                <StackPanel Name="SharedList" Margin="12,4,14,16" Spacing="6" />
+              </ScrollViewer>
+            </DockPanel>
+            <DockPanel Name="HistoryPanel" IsVisible="False">
+              <ListBox Name="History" Margin="4,0" />
+            </DockPanel>
+          </Panel>
+        </DockPanel>
+      </Border>
+      <GridSplitter Grid.Column="2" Name="SideSplitter" Width="4" ResizeDirection="Columns" />
+
+      <!-- centre: tabs, editor and problems -->
+      <Grid Grid.Column="3" Name="Center" RowDefinitions="0,*,Auto,170">
+        <!-- each editor group has its own tab bar; the preview button moves to the top-right group's -->
+        <Border IsVisible="False">
+          <DockPanel>
+            <StackPanel DockPanel.Dock="Right" Orientation="Horizontal" Margin="0,0,4,0">
+              <Button Name="ShowPreview" Classes="tool icon mini"><PathIcon Data="{StaticResource Mdi.PanelRight}" /></Button>
+            </StackPanel>
+            <ScrollViewer HorizontalScrollBarVisibility="Hidden" VerticalScrollBarVisibility="Disabled">
+              <StackPanel Name="Tabs" Orientation="Horizontal" />
+            </ScrollViewer>
+          </DockPanel>
+        </Border>
+        <Panel Grid.Row="1" Name="Editors" />
+        <!-- the splitter must sit directly in the grid: inside another panel, dragging it changes nothing -->
+        <GridSplitter Grid.Row="2" Name="ProblemsSplitter" Height="6" ResizeDirection="Rows" ToolTip.Tip="{l:T Shell_DragToResize}" />
+        <Border Grid.Row="2" Name="ProblemsGrip" Classes="grip" IsHitTestVisible="False" />
+        <Border Grid.Row="3" Name="ProblemsArea" Classes="zone" BorderThickness="0,1,0,0">
+        <Border.Resources>
+          <ControlTheme x:Key="{x:Type ScrollViewer}" TargetType="ScrollViewer" BasedOn="{StaticResource PaneScrollViewer}" />
+        </Border.Resources>
+          <DockPanel>
+            <DockPanel Name="ProblemsToolbar" DockPanel.Dock="Top" Margin="4,1">
+              <StackPanel DockPanel.Dock="Right" Orientation="Horizontal" Spacing="2" Margin="4,0,0,0" Height="34" VerticalAlignment="Top">
+                <Button Name="OutputButton" Classes="tool icon mini" ToolTip.Tip="{l:T Studio_Output}" AutomationProperties.Name="{l:T Studio_Output}"><PathIcon Data="{StaticResource Mdi.History}" /></Button>
+                <Button Name="GroupBy" Classes="tool icon mini" ToolTip.Tip="{l:T Shell_ProblemsUngrouped}" AutomationProperties.Name="{l:T Shell_ProblemsUngrouped}">
+                  <PathIcon Data="{StaticResource Mdi.List}" Classes="small" />
+                </Button>
+                <Button Name="FixAll" Classes="tool icon mini" ToolTip.Tip="{l:T Shell_FixAllTip}" AutomationProperties.Name="{l:T Shell_FixAllTip}">
+                  <PathIcon Data="{StaticResource Mdi.Fix}" Classes="small" />
+                </Button>
+                <Button Name="CloseProblems" Classes="tool icon mini"><PathIcon Name="ProblemsChevron" Data="{StaticResource Mdi.Down}" /></Button>
+              </StackPanel>
+              <WrapPanel Orientation="Horizontal" ItemHeight="34">
+                <WrapPanel.Styles>
+                  <Style Selector="ToggleButton.filter">
+                    <Setter Property="VerticalAlignment" Value="Center" />
+                    <Setter Property="Height" Value="26" />
+                    <Setter Property="Padding" Value="5,1" />
+                    <Setter Property="Margin" Value="0,0,4,0" />
+                  </Style>
+                </WrapPanel.Styles>
+                <Button Name="ProblemsHeader" Classes="tool mini" Padding="4,1" Margin="0,0,4,0" VerticalAlignment="Center">
+                  <StackPanel Orientation="Horizontal" Spacing="4"><PathIcon Name="ProblemsArrow" Data="{StaticResource Mdi.Down}" Classes="small muted" /><TextBlock Text="{l:T Shell_ProblemsHeader}" Classes="label" /></StackPanel>
+                </Button>
+                <ToggleButton Name="FilterErrors" Classes="filter" IsChecked="True" ToolTip.Tip="{l:T Shell_ShowErrors}">
+                  <StackPanel Orientation="Horizontal" Spacing="5"><PathIcon Data="{StaticResource Mdi.Error}" Classes="small fail" /><TextBlock Name="NumErrors" Classes="small" /></StackPanel>
+                </ToggleButton>
+                <ToggleButton Name="FilterWarnings" Classes="filter" IsChecked="True" ToolTip.Tip="{l:T Shell_ShowWarnings}">
+                  <StackPanel Orientation="Horizontal" Spacing="5"><PathIcon Data="{StaticResource Mdi.Warning}" Classes="small busy" /><TextBlock Name="NumWarnings" Classes="small" /></StackPanel>
+                </ToggleButton>
+                <ToggleButton Name="FilterNotes" Classes="filter" IsChecked="True" ToolTip.Tip="{l:T Shell_ShowNotes}">
+                  <StackPanel Orientation="Horizontal" Spacing="5"><PathIcon Data="{StaticResource Mdi.Info}" Classes="small muted" /><TextBlock Name="NumNotes" Classes="small" /></StackPanel>
+                </ToggleButton>
+                <ToggleButton Name="FilterSpelling" Classes="filter" IsChecked="False" ToolTip.Tip="{l:T Shell_ShowSpelling}">
+                  <StackPanel Orientation="Horizontal" Spacing="5"><PathIcon Data="{StaticResource Mdi.Spelling}" Classes="small muted" /><TextBlock Name="NumSpelling" Classes="small" /></StackPanel>
+                </ToggleButton>
+                <ComboBox Name="Scope" AutomationProperties.Name="{l:T Problems_Scope}" Classes="mini" Margin="2,0,0,0" VerticalAlignment="Center" />
+              </WrapPanel>
+            </DockPanel>
+            <Panel>
+              <ListBox Name="Problems" Margin="4,0" Grid.IsSharedSizeScope="True" />
+              <DockPanel Name="OutputPanel" IsVisible="False" Background="{DynamicResource Panel}" Margin="6,0">
+                <Button DockPanel.Dock="Right" Name="CloseOutput" Classes="tool icon mini" VerticalAlignment="Top" ToolTip.Tip="{l:T Common_Close}" AutomationProperties.Name="{l:T Common_Close}"><PathIcon Data="{StaticResource Mdi.Close}" /></Button>
+                <ComboBox DockPanel.Dock="Left" Name="OutputFilter" VerticalAlignment="Top" Classes="mini" AutomationProperties.Name="{l:T Studio_Output}" />
+                <TextBox Name="OutputLog" Classes="bare" IsReadOnly="True" AcceptsReturn="True" TextWrapping="Wrap" AutomationProperties.Name="{l:T Studio_Output}" />
+              </DockPanel>
+            </Panel>
+          </DockPanel>
+        </Border>
+      </Grid>
+      <GridSplitter Grid.Column="4" Name="PreviewSplitter" Width="4" ResizeDirection="Columns" />
+
+      <!-- preview -->
+      <DockPanel Grid.Column="5" Name="PreviewArea">
+        <Expander DockPanel.Dock="Bottom" Name="TopicProperties" Header="{l:T Studio_Properties}" ExpandDirection="Up" HorizontalAlignment="Stretch">
+          <ScrollViewer MaxHeight="200" HorizontalScrollBarVisibility="Disabled">
+            <StackPanel Name="PropertyItems" Spacing="6" Margin="10,4" />
+          </ScrollViewer>
+        </Expander>
+        <Border DockPanel.Dock="Top" Classes="zone" BorderThickness="0,0,0,1" Padding="12,0">
+          <DockPanel Height="31">
+            <!-- the PDF is generated on its own; this is for when one wants it again now -->
+            <Button DockPanel.Dock="Right" Name="PdfButton" Classes="tool icon mini" IsVisible="False" ToolTip.Tip="{l:T Preview_RegeneratePdf}" AutomationProperties.Name="{l:T Preview_RegeneratePdf}">
+              <PathIcon Name="PdfButtonIcon" Data="{StaticResource Mdi.Refresh}" />
+            </Button>
+            <ToggleButton DockPanel.Dock="Right" Name="PreviewFollow" Classes="filter" VerticalAlignment="Center" Margin="0,0,6,0" ToolTip.Tip="{l:T Preview_FollowTip}" AutomationProperties.Name="{l:T Preview_Follow}">
+              <StackPanel Orientation="Horizontal" Spacing="6"><PathIcon Data="{StaticResource Mdi.Sync}" Classes="small" /><TextBlock Name="PreviewFollowText" Classes="small" Text="{l:T Preview_Follow}" /></StackPanel>
+            </ToggleButton>
+            <ToggleButton DockPanel.Dock="Right" Name="SitePreview" Classes="filter" VerticalAlignment="Center" ToolTip.Tip="{l:T Preview_FullHelpTip}" AutomationProperties.Name="{l:T Preview_FullHelp}">
+              <StackPanel Orientation="Horizontal" Spacing="6"><PathIcon Data="{StaticResource Mdi.Web}" Classes="small" /><TextBlock Name="SitePreviewText" Classes="small" Text="{l:T Preview_FullHelp}" /></StackPanel>
+            </ToggleButton>
+            <StackPanel DockPanel.Dock="Left" Orientation="Horizontal" Margin="-6,0,8,0">
+              <Button Name="PreviewBack" Classes="tool icon mini"><PathIcon Data="{StaticResource Mdi.Back}" /></Button>
+              <Button Name="PreviewForward" Classes="tool icon mini"><PathIcon Data="{StaticResource Mdi.Forward}" /></Button>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal">
+              <RadioButton Name="WebTab" Classes="tab" GroupName="preview" IsChecked="True">
+                <StackPanel Orientation="Horizontal" Spacing="6"><PathIcon Data="{StaticResource Mdi.Web}" Classes="small" /><TextBlock Text="Web" /></StackPanel>
+              </RadioButton>
+              <RadioButton Name="PdfTab" Classes="tab" GroupName="preview">
+                <StackPanel Orientation="Horizontal" Spacing="6"><PathIcon Data="{StaticResource Mdi.Pdf}" Classes="small" /><TextBlock Text="PDF" /></StackPanel>
+              </RadioButton>
+            </StackPanel>
+          </DockPanel>
+        </Border>
+        <Panel>
+          <Panel Name="WebSlot" />
+          <!-- while the PDF is generated: a turning icon before there are pages, a thin bar above the pages after -->
+          <Grid Name="PdfSlot" IsVisible="False" RowDefinitions="Auto,*,Auto">
+            <ProgressBar Name="PdfProgress" IsIndeterminate="True" Height="2" MinHeight="2" IsVisible="False" CornerRadius="0" />
+            <StackPanel Name="NoPdf" Grid.Row="1" Orientation="Horizontal" Spacing="10" HorizontalAlignment="Center" VerticalAlignment="Center">
+              <PathIcon Data="{StaticResource Mdi.Refresh}" Classes="small muted spin" />
+              <TextBlock Classes="muted" Text="{l:T Preview_NoPdf}" />
+            </StackPanel>
+          </Grid>
+        </Panel>
+      </DockPanel>
+    </Grid>
+
+    <!-- new version notice: a strip of its own, because the web views would cover an overlay; it does not block -->
+    <StackPanel Grid.Row="2">
+    <Border Name="GitWarning" IsVisible="False" Background="{DynamicResource AccentSoft}" BorderBrush="{DynamicResource Line}" BorderThickness="0,1,0,0" Padding="12,6">
+      <DockPanel>
+        <StackPanel DockPanel.Dock="Right" Orientation="Horizontal" Spacing="8">
+          <Button Name="GitWarningLater" Content="{l:T Git_Later}" />
+          <Button Name="GitWarningAction" Classes="primary" />
+        </StackPanel>
+        <TextBlock Name="GitWarningText" FontWeight="SemiBold" VerticalAlignment="Center" TextTrimming="CharacterEllipsis" />
+      </DockPanel>
+    </Border>
+    <Border Name="VersionWarning" IsVisible="False" Background="{DynamicResource AccentSoft}" BorderBrush="{DynamicResource Line}" BorderThickness="0,1,0,0" Padding="12,6">
+      <DockPanel>
+        <StackPanel DockPanel.Dock="Right" Orientation="Horizontal" Spacing="8">
+          <Button Name="WarningLater" Content="{l:T Shell_UpdateLater}" />
+          <Button Name="UpdateWarning" Classes="primary" Content="{l:T Shell_UpdateAndRestart}" />
+        </StackPanel>
+        <TextBlock Name="VersionWarningText" FontWeight="SemiBold" VerticalAlignment="Center" TextTrimming="CharacterEllipsis" />
+      </DockPanel>
+    </Border>
+    </StackPanel>
+
+    <!-- status bar -->
+    <Border Grid.Row="3" Classes="zone" BorderThickness="0,1,0,0" Height="24">
+      <DockPanel Margin="6,0">
+        <StackPanel DockPanel.Dock="Left" Orientation="Horizontal">
+          <Button Name="StatusWorkItem" Classes="status" ToolTip.Tip="{l:T Shell_WorkInProgress}">
+            <StackPanel Orientation="Horizontal" Spacing="5"><PathIcon Data="{StaticResource Mdi.Work}" Classes="mini" /><TextBlock Name="StatusBranch" /></StackPanel>
+          </Button>
+          <Button Name="StatusSync" Classes="status">
+            <StackPanel Orientation="Horizontal" Spacing="5"><PathIcon Name="SyncIcon" Data="{StaticResource Mdi.NoCloud}" Classes="mini" /><TextBlock Name="SyncText" /></StackPanel>
+          </Button>
+          <Button Name="StatusAi" Classes="status" IsVisible="False">
+            <StackPanel Orientation="Horizontal" Spacing="5"><Panel><PathIcon Data="{StaticResource Mdi.Assistant}" Classes="mini" /><Border Name="StatusAiDot" Classes="live" /></Panel><TextBlock Name="StatusAiText" /></StackPanel>
+          </Button>
+          <Button Name="StatusLastChange" Classes="status" IsVisible="False">
+            <StackPanel Orientation="Horizontal" Spacing="5"><PathIcon Data="{StaticResource Mdi.History}" Classes="mini" /><TextBlock Name="StatusLastChangeText" MaxWidth="260" TextTrimming="CharacterEllipsis" /></StackPanel>
+          </Button>
+          <Button Name="StatusProblems" Classes="status">
+            <StackPanel Orientation="Horizontal" Spacing="5">
+              <PathIcon Data="{StaticResource Mdi.Error}" Classes="mini" /><TextBlock Name="StatusErrors" />
+              <PathIcon Data="{StaticResource Mdi.Warning}" Classes="mini" Margin="4,0,0,0" /><TextBlock Name="StatusWarnings" />
+              <PathIcon Data="{StaticResource Mdi.Info}" Classes="mini" Margin="4,0,0,0" /><TextBlock Name="StatusNotes" />
+            </StackPanel>
+          </Button>
+        </StackPanel>
+        <StackPanel DockPanel.Dock="Right" Orientation="Horizontal">
+          <Button Name="StatusPosition" Classes="status" ToolTip.Tip="{l:T Shell_CursorLine}" />
+          <Border Name="StatusVim" Classes="vim" IsVisible="False" ToolTip.Tip="{l:T Shell_VimMode}"><TextBlock Name="StatusVimText" /></Border>
+          <Button Name="StatusMode" Classes="status" />
+          <Button Name="StatusLanguage" Classes="status" ToolTip.Tip="{l:T Shell_SpellingLanguage}" />
+        </StackPanel>
+        <TextBlock Name="StatusText" Classes="muted" FontSize="11.5" Margin="12,0" VerticalAlignment="Center" TextTrimming="CharacterEllipsis" />
+      </DockPanel>
+    </Border>
+  </Grid>
+    <ContentControl Name="StartHost" IsVisible="False" HorizontalContentAlignment="Stretch" VerticalContentAlignment="Stretch" />
+    <Popup Name="Notice" PlacementTarget="{Binding #Workspace}" Placement="AnchorAndGravity"
+           PlacementAnchor="BottomRight" PlacementGravity="TopLeft" HorizontalOffset="-4" VerticalOffset="-28"
+           ShouldUseOverlayLayer="False" TakesFocusFromNativeControl="False" IsHitTestVisible="False">
+      <Border Classes="floating-card" MaxWidth="420" Padding="16,10">
+        <TextBlock Name="NoticeText" TextWrapping="Wrap" MaxLines="4" TextTrimming="CharacterEllipsis" />
+      </Border>
+    </Popup>
+  </Grid>
+</Window>

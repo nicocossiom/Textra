@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Chm_CannotGenerate" xml:space="preserve"><value>The CHM could not be generated.</value></data>
+  <data name="Chm_NoCompiler" xml:space="preserve"><value>The CHM is compiled with hhc.exe from Microsoft HTML Help Workshop, which is not installed. Install it or set TEXTRA_HHC to its hhc.exe.</value></data>
+  <data name="Diagram_CannotDraw" xml:space="preserve"><value>The diagram could not be drawn: {0}</value></data>
+  <data name="Diagram_NotUnderstood" xml:space="preserve"><value>Cannot understand the diagram</value></data>
+  <data name="Diagram_NotUnderstoodLine" xml:space="preserve"><value>Cannot understand "{0}"</value></data>
+  <data name="Diff_Added_One" xml:space="preserve"><value>{0} block added</value></data>
+  <data name="Diff_Added_Other" xml:space="preserve"><value>{0} blocks added</value></data>
+  <data name="Diff_Before" xml:space="preserve"><value>Before</value></data>
+  <data name="Diff_After" xml:space="preserve"><value>After</value></data>
+  <data name="Diff_Count_One" xml:space="preserve"><value>{0} change</value></data>
+  <data name="Diff_Count_Other" xml:space="preserve"><value>{0} changes</value></data>
+  <data name="Diff_Keywords" xml:space="preserve"><value>Keywords</value></data>
+  <data name="Diff_SourceOnly" xml:space="preserve"><value>The rendered content looks the same. Open Markdown to see the source changes.</value></data>
+  <data name="Diff_Lines" xml:space="preserve"><value>{0} lines added · {1} removed</value></data>
+  <data name="Diff_Next" xml:space="preserve"><value>Next change</value></data>
+  <data name="Diff_NextTip" xml:space="preserve"><value>Next change (N)</value></data>
+  <data name="Diff_NoChanges" xml:space="preserve"><value>No changes in the text.</value></data>
+  <data name="Diff_OnlyChanges" xml:space="preserve"><value>Changes only</value></data>
+  <data name="Diff_Position" xml:space="preserve"><value>{0} of {1}</value></data>
+  <data name="Diff_Previous" xml:space="preserve"><value>Previous change</value></data>
+  <data name="Diff_PreviousTip" xml:space="preserve"><value>Previous change (Shift+N)</value></data>
+  <data name="Diff_Removed_One" xml:space="preserve"><value>{0} block removed</value></data>
+  <data name="Diff_Removed_Other" xml:space="preserve"><value>{0} blocks removed</value></data>
+  <data name="Diff_Rendered" xml:space="preserve"><value>Visual</value></data>
+  <data name="Diff_RenderedTip" xml:space="preserve"><value>The topic as readers will see it, with the changes marked</value></data>
+  <data name="Diff_Retouched_One" xml:space="preserve"><value>{0} block edited</value></data>
+  <data name="Diff_Retouched_Other" xml:space="preserve"><value>{0} blocks edited</value></data>
+  <data name="Diff_Source" xml:space="preserve"><value>Markdown</value></data>
+  <data name="Diff_SourceTip" xml:space="preserve"><value>The Markdown line by line, as in GitLab</value></data>
+  <data name="Diff_UnchangedBlocks_One" xml:space="preserve"><value>{0} unchanged block</value></data>
+  <data name="Diff_UnchangedBlocks_Other" xml:space="preserve"><value>{0} unchanged blocks</value></data>
+  <data name="Diff_UnchangedLines_One" xml:space="preserve"><value>Show {0} unchanged line</value></data>
+  <data name="Diff_UnchangedLines_Other" xml:space="preserve"><value>Show {0} unchanged lines</value></data>
+  <data name="Diff_WholeTopic" xml:space="preserve"><value>Whole topic</value></data>
+  <data name="Editing_AlreadyExists" xml:space="preserve"><value>{0} already exists.</value></data>
+  <data name="Editing_BadImageName" xml:space="preserve"><value>The name of the image is not valid.</value></data>
+  <data name="Editing_InsideSharedChapter" xml:space="preserve"><value>This topic belongs to a shared chapter: change it in shared/, where every manual that includes it sees the change. In this manual you can only move or remove the chapter as a whole.</value></data>
+  <data name="Editing_MoveIntoItself" xml:space="preserve"><value>A topic cannot be moved inside itself.</value></data>
+  <data name="Fix_CloseBold" xml:space="preserve"><value>Close the bold before the parenthesis</value></data>
+  <data name="Fix_ContinueNumbering" xml:space="preserve"><value>Continue the numbering of the list</value></data>
+  <data name="Fix_MakeSubsection" xml:space="preserve"><value>Turn into a subsection</value></data>
+  <data name="Git_AlreadyHasServer" xml:space="preserve"><value>The project already has a server.</value></data>
+  <data name="Git_AlreadyMerged" xml:space="preserve"><value>Already up to date: nothing to merge.</value></data>
+  <data name="Git_BranchNotMerged" xml:space="preserve"><value>The branch {0} has commits that are in no other branch.</value></data>
+  <data name="Git_BranchNotOnServer" xml:space="preserve"><value>The branch is not on the server yet.</value></data>
+  <data name="Git_CannotDeleteCurrent" xml:space="preserve"><value>The current branch cannot be deleted: switch to another one first.</value></data>
+  <data name="Git_CannotRun" xml:space="preserve"><value>Git could not be run.</value></data>
+  <data name="Git_Conflict" xml:space="preserve"><value>There are changes on the server that clash with the local ones.</value></data>
+  <data name="Git_ConflictsResolved" xml:space="preserve"><value>Updated: conflicts resolved and version pushed.</value></data>
+  <data name="Git_FilesToResolve" xml:space="preserve"><value>There are files left to resolve.</value></data>
+  <data name="Git_LocalChangesBeforeUpdate" xml:space="preserve"><value>Local changes before updating</value></data>
+  <data name="Git_LocalChangesClash" xml:space="preserve"><value>The local changes touch files that also change on the server.</value></data>
+  <data name="Git_Merged" xml:space="preserve"><value>{0} merged into {1}.</value></data>
+  <data name="Git_NoChanges" xml:space="preserve"><value>No changes.</value></data>
+  <data name="Git_NoNewChanges" xml:space="preserve"><value>No new changes.</value></data>
+  <data name="Git_NoServer" xml:space="preserve"><value>The project has no server set up.</value></data>
+  <data name="Git_NothingStaged" xml:space="preserve"><value>Nothing is staged for the commit.</value></data>
+  <data name="Git_NotInstalled" xml:space="preserve"><value>Git is not installed on this computer.</value></data>
+  <data name="Git_RemoteTimeout" xml:space="preserve"><value>The server did not answer.</value></data>
+  <data name="Git_Updated" xml:space="preserve"><value>Updated.</value></data>
+  <data name="Git_VersionSaved" xml:space="preserve"><value>Version saved.</value></data>
+  <data name="Git_VersionSavedAndPushed" xml:space="preserve"><value>Version saved and pushed.</value></data>
+  <data name="HM_Diagram" xml:space="preserve"><value>{0}: a diagram is exported as its text; add its picture in Help &amp; Manual.</value></data>
+  <data name="HM_ExportLink" xml:space="preserve"><value>{1}: the link {0} goes to no topic of the manual; it stays as text.</value></data>
+  <data name="HM_Html" xml:space="preserve"><value>{0}: HTML in the text has no equivalent and is left out.</value></data>
+  <data name="HM_ImpictWithoutCallouts" xml:space="preserve"><value>{0}: the Impict screenshot has no picture with its callouts; only its screenshot is kept.</value></data>
+  <data name="HM_ManualExists" xml:space="preserve"><value>The project already has a manual named {0}.</value></data>
+  <data name="HM_MissingImage" xml:space="preserve"><value>The image {0} was not found in the project's search path.</value></data>
+  <data name="HM_MissingLinkTopic" xml:space="preserve"><value>{1}: a link goes to the topic {0}, which is not in the project.</value></data>
+  <data name="HM_MissingTopic" xml:space="preserve"><value>The topic {0} is not in the project.</value></data>
+  <data name="HM_NestedTable" xml:space="preserve"><value>{0}: a table inside a table cell is kept as text.</value></data>
+  <data name="HM_NoProject" xml:space="preserve"><value>{0} is not a Help &amp; Manual project (.hmxz or .hmxp).</value></data>
+  <data name="HM_TopicTwice" xml:space="preserve"><value>The topic {0} is in the table of contents more than once: each place gets a copy.</value></data>
+  <data name="HM_UnknownVariable" xml:space="preserve"><value>{1}: the variable {0} is not defined; it stays as text.</value></data>
+  <data name="HM_UnreadableImpict" xml:space="preserve"><value>The Impict screenshot {0} could not be read; it is left out.</value></data>
+  <data name="HM_Unsupported" xml:space="preserve"><value>{1}: the element {0} has no equivalent; only its text is kept.</value></data>
+  <data name="HM_UnsupportedEntry" xml:space="preserve"><value>The table of contents has an entry of type {0} ({1}): it is left out.</value></data>
+  <data name="HM_UnsupportedLink" xml:space="preserve"><value>{2}: a link of type {0} ({1}) stays as text.</value></data>
+  <data name="HM_VariableCondition" xml:space="preserve"><value>{1}: the condition {0} tests a variable, which Help &amp; Manual builds cannot do; it is left out.</value></data>
+  <data name="Html_HiddenTopic" xml:space="preserve"><value>Hidden topic: it is not published.</value></data>
+  <data name="Manual_NewerFormat" xml:space="preserve"><value>The manual {0} uses a newer format ({1}); the application needs to be updated.</value></data>
+  <data name="OAuth_CannotListen" xml:space="preserve"><value>Cannot listen on port {0} for GitLab's redirect ({1}). The port can be changed in Settings, Account.</value></data>
+  <data name="OAuth_NoCode" xml:space="preserve"><value>GitLab did not return an authorization code.</value></data>
+  <data name="OAuth_NoToken" xml:space="preserve"><value>GitLab did not return an access token.</value></data>
+  <data name="OAuth_NotAuthorized" xml:space="preserve"><value>GitLab did not authorize access: {0}</value></data>
+  <data name="OAuth_PageNotSignedIn" xml:space="preserve"><value>Not signed in: {0}</value></data>
+  <data name="OAuth_PageSignedIn" xml:space="preserve"><value>Signed in. You can close this tab and go back to Textra.</value></data>
+  <data name="OAuth_Rejected" xml:space="preserve"><value>GitLab rejected the sign-in ({0}).</value></data>
+  <data name="OAuth_RejectedWithReason" xml:space="preserve"><value>GitLab rejected the sign-in ({0}): {1}</value></data>
+  <data name="OAuth_WrongState" xml:space="preserve"><value>The response does not belong to this request.</value></data>
+  <data name="Pdf_CannotGenerate" xml:space="preserve"><value>The PDF could not be generated.</value></data>
+  <data name="Pdf_CannotGeneratePages" xml:space="preserve"><value>The pages could not be generated.</value></data>
+  <data name="Pdf_MissingTemplate" xml:space="preserve"><value>The project has no template/manual.typ.</value></data>
+  <data name="Problem_BadBold" xml:space="preserve"><value>Badly closed bold: "{0}".</value></data>
+  <data name="Problem_BadReference" xml:space="preserve"><value>Reference to a figure that does not exist: {0}.</value></data>
+  <data name="Problem_BrokenAnchor" xml:space="preserve"><value>The section "{0}" does not exist: {1}.</value></data>
+  <data name="Problem_BrokenLink" xml:space="preserve"><value>Broken link: {0}.</value></data>
+  <data name="Problem_ConditionUnknownVariable" xml:space="preserve"><value>The condition tests the variable {0}, which the project does not declare</value></data>
+  <data name="Problem_ConditionWithoutValue" xml:space="preserve"><value>The condition on {0} has no value after «=»</value></data>
+  <data name="Problem_ConditionWrongValue" xml:space="preserve"><value>The variable {0} cannot be «{1}» (its options: {2})</value></data>
+  <data name="Problem_Diagram" xml:space="preserve"><value>Diagram: {0}</value></data>
+  <data name="Problem_Draft" xml:space="preserve"><value>"{0}" is a draft.</value></data>
+  <data name="Problem_DuplicateAnchor" xml:space="preserve"><value>The anchor "{0}" is repeated in the topic.</value></data>
+  <data name="Problem_DuplicateId" xml:space="preserve"><value>Duplicate identifier: "{0}" (also in {1}).</value></data>
+  <data name="Problem_ElseWithoutIf" xml:space="preserve"><value>"else" without a conditional block.</value></data>
+  <data name="Problem_EndIfWithoutIf" xml:space="preserve"><value>End of a conditional block without a start.</value></data>
+  <data name="Problem_FakeTitle" xml:space="preserve"><value>Bold paragraph used as a title: "{0}".</value></data>
+  <data name="Problem_IfWithoutConditions" xml:space="preserve"><value>Conditional block without conditions: write them after "if:".</value></data>
+  <data name="Problem_InternalNote" xml:space="preserve"><value>Internal note: {0}</value></data>
+  <data name="Problem_LinkToExcludedTopic" xml:space="preserve"><value>Link to a topic that is not in this manual (its conditions): {0}. It is published as text.</value></data>
+  <data name="Problem_LinkToHiddenTopic" xml:space="preserve"><value>Link to a topic that is not published: {0}.</value></data>
+  <data name="Problem_MissingCaption" xml:space="preserve"><value>Figure without a caption: {0}.</value></data>
+  <data name="Problem_MissingImage" xml:space="preserve"><value>Missing image {0}.</value></data>
+  <data name="Problem_MissingShared" xml:space="preserve"><value>The shared content "{0}" does not exist.</value></data>
+  <data name="Problem_MissingSharedChapter" xml:space="preserve"><value>The shared chapter "{0}" does not exist in shared/.</value></data>
+  <data name="Problem_NotInDictionary" xml:space="preserve"><value>"{0}" is not in the dictionary.</value></data>
+  <data name="Problem_NumberingRestarts" xml:space="preserve"><value>The numbered list starts again at 1.</value></data>
+  <data name="Problem_SecondElse" xml:space="preserve"><value>The conditional block already has an "else".</value></data>
+  <data name="Problem_SharedChapterTwice" xml:space="preserve"><value>The shared chapter "{0}" is included twice.</value></data>
+  <data name="Problem_UnclosedIf" xml:space="preserve"><value>Conditional block not closed.</value></data>
+  <data name="Problem_UnclosedInlineIf" xml:space="preserve"><value>Conditional text not closed in the same paragraph.</value></data>
+  <data name="Problem_UndefinedVariable" xml:space="preserve"><value>Undefined variable: {0}</value></data>
+  <data name="Problem_UnusedImage" xml:space="preserve"><value>Unused image: {0}.</value></data>
+  <data name="Project_NoProjectYml" xml:space="preserve"><value>There is no project.yml in {0}.</value></data>
+  <data name="Publishing_CommitNote" xml:space="preserve"><value>Edition {0} of {1}</value></data>
+  <data name="Publishing_GeneratingHtml" xml:space="preserve"><value>Generating the HTML help…</value></data>
+  <data name="Publishing_GeneratingPdf" xml:space="preserve"><value>Generating the PDF…</value></data>
+  <data name="Publishing_PublishingRelease" xml:space="preserve"><value>Publishing the release on the server…</value></data>
+  <data name="Publishing_SavingVersionAndTag" xml:space="preserve"><value>Saving the version and the tag…</value></data>
+  <data name="Publishing_UncommittedChanges" xml:space="preserve"><value>There are changes without a version.</value></data>
+  <data name="Publishing_VersionInHistory" xml:space="preserve"><value>Version {0} is already in the history.</value></data>
+  <data name="Publishing_WrongBranch" xml:space="preserve"><value>Editions are published from the {0} branch; the current one is {1}.</value></data>
+  <data name="Role_Developer" xml:space="preserve"><value>Developer</value></data>
+  <data name="Role_Guest" xml:space="preserve"><value>Guest</value></data>
+  <data name="Role_Maintainer" xml:space="preserve"><value>Maintainer</value></data>
+  <data name="Role_Owner" xml:space="preserve"><value>Owner</value></data>
+  <data name="Role_Reporter" xml:space="preserve"><value>Reporter</value></data>
+  <data name="Server_Forbidden" xml:space="preserve"><value>The account is not allowed to do this.</value></data>
+  <data name="Server_InvalidToken" xml:space="preserve"><value>The access token is not valid or has expired.</value></data>
+  <data name="Server_NotFound" xml:space="preserve"><value>Not found on the server.</value></data>
+  <data name="Server_ProjectNotPrivate" xml:space="preserve"><value>The project created is not private.</value></data>
+  <data name="Server_Responded" xml:space="preserve"><value>The server responded {0}.</value></data>
+  <data name="Spelling_DictionaryHeader" xml:space="preserve"><value># The project's own words that the spell checker must accept. One per line.</value></data>
+  <data name="Template_FolderNotEmpty" xml:space="preserve"><value>The folder {0} is not empty.</value></data>
+  <data name="Topic_Start" xml:space="preserve"><value>Home</value></data>
+  <data name="Variable_NotADate" xml:space="preserve"><value>The variable {0} is «{1}», which is not a date</value></data>
+  <data name="Variable_NotAnOption" xml:space="preserve"><value>The variable {0} is «{1}», which is not one of its options</value></data>
+  <data name="Variable_NotANumber" xml:space="preserve"><value>The variable {0} is «{1}», which is not a number</value></data>
+  <data name="Variable_NotAVersion" xml:space="preserve"><value>The variable {0} is «{1}», which is not a version (for example 2.1 or 3.0.4)</value></data>
+  <data name="Publishing_Required" xml:space="preserve"><value>Enter a version, date and changes.</value></data>
+  <data name="Publishing_RevisionChanged" xml:space="preserve"><value>The revision changed. Check the working tree and try again.</value></data>
+  <data name="Publishing_TagConflict" xml:space="preserve"><value>The tag or release {0} already exists with different content. Choose another version.</value></data>
+  <data name="Publishing_FileConflict" xml:space="preserve"><value>A different file named {0} is already published. No file was overwritten.</value></data>
+  <data name="Git_ProtectedTip" xml:space="preserve"><value>The default branch is protected or the remote tip has changed. Fetch and check the branch.</value></data>
+</root>

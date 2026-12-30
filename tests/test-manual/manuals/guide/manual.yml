@@ -1,0 +1,17 @@
+format: 1
+language: es
+help_title: "Guide"
+document:
+  project: "Textra"
+  classification: ""
+  title: "Guide"
+  subtitle: "Textra"
+  short_name: "Guide"
+  code: "GUIDE"
+  version: "1.0"
+  app_version: "1.0"
+  date: "30/12/2026"
+  history:
+    - version: "1.0"
+      date: "30/12/2026"
+      changes: Primera versión del documento.

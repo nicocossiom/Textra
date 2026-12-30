@@ -1,0 +1,8 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "textra",
+  "version": "0.1.0",
+  "description": "Write, review and check the manuals of a Textra project: read and edit topics, check problems and build the HTML help and the PDF.",
+  "author": { "name": "Textra" },
+  "keywords": ["manuals", "documentation", "typst", "textra"]
+}

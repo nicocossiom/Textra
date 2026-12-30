@@ -1,0 +1,19 @@
+{
+  "name": "editor-web",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.tools.json",
+    "build": "npm run typecheck && node build-pages.ts",
+    "test": "node test/diff.ts"
+  },
+  "dependencies": {
+    "@mdi/js": "^7.4.47"
+  },
+  "devDependencies": {
+    "@types/jsdom": "^21.1.7",
+    "@types/node": "^22.20.8",
+    "jsdom": "^22.1.0",
+    "typescript": "^5.9.3"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "textra",
+  "version": "0.1.0",
+  "displayName": "Textra",
+  "description": "Write, review and check the manuals of a Textra project: read and edit topics, check problems and build the HTML help and the PDF.",
+  "author": { "name": "Textra" },
+  "keywords": ["manuals", "documentation", "typst", "textra"],
+  "mcpServers": "./mcp.json"
+}

@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="xunit.v3.mtp-v2" Version="3.2.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Pure .NET editor protocol, tested without loading Avalonia or WebView2. -->
+    <Compile Include="../../src/Textra.App/EditorLayout.cs" Link="Layout/EditorLayout.cs" />
+    <Compile Include="../../src/Textra.App/BrowserScript.cs" Link="Protocol/BrowserScript.cs" />
+    <Compile Include="../../src/Textra.App/BrowserContracts.cs" Link="Protocol/BrowserContracts.cs" />
+    <Compile Include="../../src/Textra.App/EditorContracts.cs" Link="Protocol/EditorContracts.cs" />
+    <Compile Include="../../src/Textra.App/EditorMessage.cs" Link="Protocol/EditorMessage.cs" />
+    <Compile Include="../../src/Textra.App/DocumentReplica.cs" Link="Protocol/DocumentReplica.cs" />
+    <ProjectReference Include="..\..\src\Textra.Engine\Textra.Engine.csproj" />
+  </ItemGroup>
+
+</Project>

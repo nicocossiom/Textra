@@ -1,0 +1,96 @@
+/* Help of the manuals: Document theme (black and white, red only as an accent), 8 px radius. */
+:root { --background: #ffffff; --ink: #191919; --muted: #666666; --line: #e5e5e5; --raised: #f4f4f4; --selected: #e8e8e8; --accent: #df0024; color-scheme: light; }
+/* thin scrollbars in the help's colors, light or dark whatever Windows uses */
+::-webkit-scrollbar { width: 12px; height: 12px; }
+::-webkit-scrollbar-track, ::-webkit-scrollbar-corner { background: var(--background); }
+::-webkit-scrollbar-thumb { background: var(--line); border: 3px solid var(--background); border-radius: 8px; }
+::-webkit-scrollbar-thumb:hover { background: var(--muted); }
+html.dark { --background: #191919; --ink: #f2f2f2; --muted: #999999; --line: #333333; --raised: #222222; --selected: #2e2e2e; color-scheme: dark; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--background); color: var(--ink); font: 14px/1.6 "Segoe UI Variable Text", "Segoe UI", Verdana, sans-serif; display: grid; grid-template: "head head" 52px "nav main" 1fr / 290px minmax(0, 1fr); height: 100vh; }
+header { grid-area: head; display: flex; align-items: center; gap: 12px; padding: 0 16px; border-bottom: 1px solid var(--line); position: relative; }
+/* the logo with its clear space around it (half the height of the "g") and never below 40 px wide */
+header img.mark { height: 38px; width: auto; margin: 0 6px 0 2px; }
+header .title { font-weight: 600; }
+header .classification { font-size: 11px; color: var(--muted); border: 1px solid var(--line); border-radius: 8px; padding: 1px 8px; }
+#theme { width: 32px; height: 32px; padding: 7px; border: 0; border-radius: 8px; background: transparent; color: var(--ink); cursor: pointer; flex: none; }
+#theme:hover { background: var(--raised); }
+#theme svg { width: 18px; height: 18px; fill: currentColor; display: block; }
+#theme .sun, html.dark #theme .moon { display: none; }
+html.dark #theme .sun { display: block; }
+header input { margin-left: auto; width: 260px; padding: 6px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--background); color: var(--ink); font: inherit; }
+#results { position: absolute; right: 16px; top: 46px; width: 460px; max-height: 70vh; overflow: auto; margin: 0; padding: 4px; list-style: none; background: var(--background); border: 1px solid var(--line); border-radius: 8px; z-index: 2; }
+#results a { display: block; padding: 6px 8px; border-radius: 8px; text-decoration: none; color: var(--ink); }
+#results a:hover { background: var(--raised); }
+#results small { display: block; color: var(--muted); }
+nav { grid-area: nav; overflow: auto; border-right: 1px solid var(--line); padding: 12px 8px; font-size: 13px; }
+/* the contents as a tree: a thin guide line for each level, the open topic filled in */
+nav ul { list-style: none; margin: 0 0 0 13px; padding-left: 6px; border-left: 1px solid var(--line); }
+nav > ul { margin: 0; padding: 0; border: 0; }
+nav a { display: block; padding: 3px 8px; margin: 1px 0; color: var(--ink); text-decoration: none; border-radius: 8px; }
+nav a:hover { background: var(--raised); }
+nav a.current { background: var(--selected); font-weight: 600; }
+main { grid-area: main; overflow: auto; padding: 24px 40px 60px; }
+main > * { max-width: 900px; margin-left: auto; margin-right: auto; }
+.crumbs { font-size: 12.5px; color: var(--muted); margin-bottom: 14px; }
+.crumbs a { color: var(--muted); text-decoration: none; }
+.crumbs a:hover { color: var(--ink); text-decoration: underline; }
+.crumbs .sep { margin: 0 6px; opacity: .6; }
+.crumbs .here { color: var(--ink); }
+h1, h2, h3, h4, h5, h6 { line-height: 1.25; margin: 1.4em 0 .6em; }
+h1 { font-size: 24px; margin-top: 0; } h2 { font-size: 19px; } h3 { font-size: 16px; } h4 { font-size: 15px; } h5 { font-size: 14px; } h6 { font-size: 13px; }
+a { color: var(--accent); }
+img { max-width: 100%; }
+figure.figure { margin: 1.2em 0; text-align: center; }
+figure.figure img { border: 1px solid var(--line); }
+/* Mermaid diagrams: the colors follow the help's light or dark theme */
+.diagram { margin: 1.2em 0; text-align: center; overflow-x: auto; }
+.diagram svg { max-width: 100%; height: auto; --bg: var(--background) !important; --fg: var(--ink) !important; --line: var(--muted) !important; }
+.diagram.error { text-align: left; border-left: 3px solid var(--accent); background: var(--raised); border-radius: 0 8px 8px 0; padding: 8px 12px; }
+.diagram.error p { margin: .3em 0; }
+.diagram.error pre { margin: .5em 0 0; padding: 8px; overflow-x: auto; }
+figcaption { font-size: 12.5px; color: var(--muted); font-style: italic; }
+table { border-collapse: collapse; width: 100%; margin: 1em 0; }
+th, td { border: 1px solid var(--line); padding: 5px 9px; text-align: left; vertical-align: top; }
+th { background: var(--raised); }
+pre, code { font-family: "Cascadia Mono", Consolas, monospace; font-size: 12.5px; background: var(--raised); }
+pre { padding: 10px; border-radius: 8px; overflow: auto; }
+.callout { border-left: 3px solid #448aff; background: var(--raised); border-radius: 0 8px 8px 0; padding: 8px 12px; margin: 1em 0; }
+.callout p { margin: .3em 0; }
+.callout-title { font-weight: 700; }
+.callout.tip { border-left-color: #00a58c; }
+.callout.important { border-left-color: #7c4dff; }
+.callout.warning { border-left-color: #bf9000; }
+.callout.caution { border-left-color: var(--accent); }
+/* a callout that folds: the title opens and closes it */
+.callout.details { border-left-color: var(--muted); }
+details.callout > summary { cursor: pointer; list-style: none; display: flex; align-items: center; gap: 6px; margin: .3em 0; user-select: none; }
+details.callout > summary::-webkit-details-marker { display: none; }
+details.callout > summary::before { content: ""; width: 6px; height: 6px; border: solid currentColor; border-width: 0 2px 2px 0; transform: rotate(-45deg); transition: transform .12s; margin: 0 4px 0 2px; flex: none; }
+details.callout[open] > summary::before { transform: rotate(45deg); }
+details.callout:not([open]) { padding-bottom: 2px; padding-top: 2px; }
+/* previous and next: two buttons with arrows at the end of the page */
+main footer { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; border-top: 1px solid var(--line); margin-top: 40px; padding-top: 20px; }
+main footer a { display: flex; align-items: center; gap: 12px; padding: 10px 14px; border: 1px solid var(--line); border-radius: 8px; text-decoration: none; color: var(--ink); min-width: 0; }
+main footer a:hover { background: var(--raised); border-color: var(--muted); }
+main footer a.next { grid-column: 2; justify-content: flex-end; text-align: right; }
+main footer a span { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 600; }
+main footer small { display: block; color: var(--muted); font-weight: 400; }
+main footer svg { width: 20px; height: 20px; fill: var(--muted); flex: none; }
+main footer a:hover svg { fill: var(--ink); }
+html.preview body { display: block; height: auto; }
+html.preview main { padding: 20px 28px 60px; }
+.empty { color: var(--muted); }
+#open-contents { display: none; width: 32px; height: 32px; padding: 6px; border: 0; border-radius: 8px; background: transparent; color: var(--ink); cursor: pointer; }
+#open-contents:hover, #open-contents[aria-expanded="true"] { background: var(--raised); }
+#open-contents svg { width: 20px; height: 20px; fill: currentColor; display: block; }
+/* narrow: the contents open over the text with the header button */
+@media (max-width: 760px) {
+  body { grid-template: "head" 52px "main" 1fr / 1fr; }
+  header .classification, header .title { display: none; }
+  #open-contents { display: block; }
+  header input { width: auto; flex: 1; min-width: 0; }
+  #results { left: 16px; width: auto; }
+  nav { display: none; }
+  body.with-contents nav { display: block; position: fixed; top: 52px; left: 0; bottom: 0; width: min(320px, 85vw); z-index: 3; background: var(--background); box-shadow: 0 8px 24px rgba(0,0,0,.18); }
+}

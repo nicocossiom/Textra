@@ -1,0 +1,13 @@
+{
+  "name": "textra",
+  "owner": { "name": "Textra" },
+  "description": "Textra for coding assistants.",
+  "plugins": [
+    {
+      "name": "textra",
+      "source": "./textra",
+      "description": "Write, review and check the manuals of a Textra project: read and edit topics, check problems and build the HTML help and the PDF.",
+      "category": "productivity"
+    }
+  ]
+}

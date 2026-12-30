@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Textra.App/Textra.App.csproj" />
+    <Project Path="src/Textra.Cli/Textra.Cli.csproj" />
+    <Project Path="src/Textra.Engine/Textra.Engine.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Textra.App.HeadlessTests/Textra.App.HeadlessTests.csproj" />
+    <Project Path="tests/Textra.Engine.Tests/Textra.Engine.Tests.csproj" />
+  </Folder>
+</Solution>

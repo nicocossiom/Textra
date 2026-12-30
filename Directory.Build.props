@@ -1,0 +1,5 @@
+<Project>
+  <PropertyGroup>
+    <TesseraRoot Condition="'$(TesseraRoot)' == ''">$(MSBuildThisFileDirectory)../tessera</TesseraRoot>
+  </PropertyGroup>
+</Project>
